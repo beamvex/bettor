@@ -46,11 +46,19 @@ const funcy = async () => {
     const priceButtonsLoc = await runner.locator(`ours-price-button`).all();
 
     const unresolvedPromises = priceButtonsLoc.map(async (priceButtonLoc) => {
-      return await priceButtonLoc.evaluate((element) => {
-        if (element instanceof HTMLElement) {
-          return { priceAndSize: element.innerText };
-        }
-      });
+      return {
+        priceButtonLoc,
+        prices: await priceButtonLoc.evaluate((element) => {
+          if (element instanceof HTMLElement) {
+            const lables = element.getElementsByTagName("label");
+            return {
+              price: lables[0].innerText,
+              size: lables[1].innerText,
+              type: element.getAttribute("type"),
+            };
+          }
+        }),
+      };
     });
 
     const prices = await Promise.all(unresolvedPromises);
