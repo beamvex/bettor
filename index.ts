@@ -12,7 +12,7 @@ const funcy = async () => {
 
   await page.waitForLoadState("domcontentloaded");
 
-  await page.locator('a.race-link').first().waitFor();
+  await page.locator("a.race-link").first().waitFor();
 
   const links = await page.$$eval(`a.race-link`, (anchors) =>
     anchors.map((anchor) => {
@@ -22,27 +22,47 @@ const funcy = async () => {
     })
   );
 
-  links.sort((a, b) => a.text.localeCompare(b.text))
+  links.sort((a, b) => a.text.localeCompare(b.text));
 
   // Print the links
   console.log(links);
 
   const page1 = await browser.newPage();
 
-
   page1.goto(links[0].href);
 
-  await page1.locator('ours-price-button').first().waitFor();
+  await page1.locator("ours-price-button").first().waitFor();
 
-  const links1 = await page1.$$eval(`ours-price-button`, (buttons) =>
-    buttons.map((button) => {
-      if (button instanceof HTMLButtonElement) {
-        return { button };
+  const runners = await page1.locator(`tr.runner-line`).all();
+
+  const unresolvedPromises = runners.map(async (runner) => {
+    const runnerNameLoc = await runner.locator(`h3.runner-name`).first();
+    const runnerName = await runnerNameLoc.evaluate((element) => {
+      if (element instanceof HTMLElement) {
+        return { text: element.innerText };
       }
-    })
-  );
-  console.log(links1)
+    });
 
+    const priceButtonsLoc = await runner.locator(`ours-price-button`).all();
+
+    const unresolvedPromises = priceButtonsLoc.map(async (priceButtonLoc) => {
+      return await priceButtonLoc.evaluate((element) => {
+        if (element instanceof HTMLElement) {
+          return { priceAndSize: element.innerText };
+        }
+      });
+    });
+
+    const prices = await Promise.all(unresolvedPromises);
+
+    return {
+      runnerName,
+      prices,
+    };
+  });
+  const results = await Promise.all(unresolvedPromises);
+
+  console.log(JSON.stringify(results, null, 2));
 };
 
 funcy();
