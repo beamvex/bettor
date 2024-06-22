@@ -32,6 +32,16 @@ const funcy = async () => {
 
   page1.goto(links[0].href);
 
+  await page1.locator('ours-price-button').first().waitFor();
+
+  const links1 = await page1.$$eval(`ours-price-button`, (buttons) =>
+    buttons.map((button) => {
+      if (button instanceof HTMLButtonElement) {
+        return { button };
+      }
+    })
+  );
+  console.log(links1)
 
 };
 
