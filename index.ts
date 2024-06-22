@@ -1,4 +1,5 @@
 import { chromium } from "playwright";
+
 const funcy = async () => {
   const browser = await chromium.launchPersistentContext("./chrome-data", {
     headless: false,
