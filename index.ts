@@ -1,5 +1,7 @@
 import { chromium, Page, BrowserContext } from "playwright";
 
+const frames = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"];
+
 interface IRaceTime {
   href: string;
   text: string;
@@ -167,10 +169,8 @@ const mainFunc = async () => {
     }
     process.stdout.write("\r");
 
-    if (i < 5) {
-      for (let x = 0; x < i; x++) {
-        process.stdout.write(".");
-      }
+    process.stdout.write(frames[i]);
+    if (i < frames.length) {
       i++;
     } else {
       i = 0;
