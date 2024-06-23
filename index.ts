@@ -6,10 +6,11 @@ const launchBrowser = async (): Promise<BrowserContext> => {
     args: ["--window-size=1920,1080"],
   });
   return browser;
-}
+};
 
-const getRaces = async (browser: BrowserContext): Promise<{ page: Page, races: { href: string, text: string }[] }> => {
-
+const getRaces = async (
+  browser: BrowserContext
+): Promise<{ page: Page; races: { href: string; text: string }[] }> => {
   const page = await browser.newPage();
 
   page.goto("https://www.betfair.com/exchange/plus/en/horse-racing-betting-7");
@@ -21,18 +22,21 @@ const getRaces = async (browser: BrowserContext): Promise<{ page: Page, races: {
   const links = await page.$$eval(`a.race-link`, (anchors) =>
     anchors.map((anchor) => {
       if (anchor instanceof HTMLAnchorElement) {
-        return { href: anchor.href, text: anchor.text };
+        const [hours, minutes] = anchor.text.split(":").map(Number);
+        return { href: anchor.href, text: anchor.text, hours, minutes };
       }
     })
   );
 
   links.sort((a, b) => a.text.localeCompare(b.text));
 
-  return { page, races: links }
-}
+  return { page, races: links };
+};
 
-const playRace = async (browser: BrowserContext, race: { href: string, text: string }): Promise<void> => {
-
+const playRace = async (
+  browser: BrowserContext,
+  race: { href: string; text: string }
+): Promise<void> => {
   const page1 = await browser.newPage();
 
   page1.goto(race.href);
@@ -79,21 +83,21 @@ const playRace = async (browser: BrowserContext, race: { href: string, text: str
   console.log(JSON.stringify(results, null, 2));
 };
 
-const mainLooper = async (callback: () => boolean) => {
-
-  await new Promise((resolve) => setTimeout(async () => {
-    const finished = await callback();
-    if (finished) {
-      resolve({})
-    }
-  }
-    , 1000));
-
-
-}
+const mainLooper = async (callback: () => Promise<boolean>) => {
+  const wrapper = (resolve) => {
+    setTimeout(async () => {
+      const finished = await callback();
+      if (finished) {
+        resolve({});
+      } else {
+        wrapper(resolve);
+      }
+    }, 250);
+  };
+  await new Promise((resolve) => wrapper(resolve));
+};
 
 const mainFunc = async () => {
-
   const browser = await launchBrowser();
 
   const { page, races } = await getRaces(browser);
@@ -101,12 +105,41 @@ const mainFunc = async () => {
   // Print the links
   console.log(races);
 
+  let i = 0;
+
+  await mainLooper(async (): Promise<boolean> => {
+    const now = new Date();
+
+    // Custom options for time formatting
+    const options: Intl.DateTimeFormatOptions = {
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false, // 24-hour format
+    };
+
+    // Get the customized time part of the date
+    const customTimeString = now.toLocaleTimeString(undefined, options);
+
+    process.stdout.write("\r\t\t\t\t\t\t\t\t\t\r");
+
+    if (i < 5) {
+      for (let x = 0; x < i; x++) {
+        process.stdout.write(".");
+      }
+      i++;
+    } else {
+      i = 0;
+    }
+
+    process.stdout.write("\t\tThinking...");
+    process.stdout.write(customTimeString);
+    return false;
+  });
 
   page.close();
 
   browser.close();
-
-}
-
+};
 
 mainFunc();
