@@ -1,5 +1,15 @@
 import { chromium, Page, BrowserContext } from "playwright";
 
+interface IRaceTime {
+  href: string;
+  text: string;
+  hours: number;
+  minutes: number;
+  raceTime?: Date;
+  raceStartTime?: Date;
+  page?: Page;
+}
+
 const launchBrowser = async (): Promise<BrowserContext> => {
   const browser = await chromium.launchPersistentContext("./chrome-data", {
     headless: false,
@@ -10,7 +20,7 @@ const launchBrowser = async (): Promise<BrowserContext> => {
 
 const getRaces = async (
   browser: BrowserContext
-): Promise<{ page: Page; races: { href: string; text: string }[] }> => {
+): Promise<{ page: Page; races: IRaceTime[] }> => {
   const page = await browser.newPage();
 
   page.goto("https://www.betfair.com/exchange/plus/en/horse-racing-betting-7");
@@ -23,7 +33,20 @@ const getRaces = async (
     anchors.map((anchor) => {
       if (anchor instanceof HTMLAnchorElement) {
         const [hours, minutes] = anchor.text.split(":").map(Number);
-        return { href: anchor.href, text: anchor.text, hours, minutes };
+        const raceTime = new Date();
+
+        raceTime.setHours(hours, minutes, 0, 0);
+
+        const raceStartTime = new Date(raceTime.getTime() - 300000);
+
+        return {
+          href: anchor.href,
+          text: anchor.text,
+          hours,
+          minutes,
+          raceTime,
+          raceStartTime,
+        };
       }
     })
   );
@@ -35,7 +58,7 @@ const getRaces = async (
 
 const playRace = async (
   browser: BrowserContext,
-  race: { href: string; text: string }
+  race: IRaceTime
 ): Promise<void> => {
   const page1 = await browser.newPage();
 
@@ -97,18 +120,35 @@ const mainLooper = async (callback: () => Promise<boolean>) => {
   await new Promise((resolve) => wrapper(resolve));
 };
 
+const getNextRace = (
+  races: IRaceTime[],
+  startTime: Date
+): IRaceTime | undefined => {
+  const nextRace = races.filter((e) => {
+    if (e.raceStartTime.getTime() > startTime.getTime()) {
+      return true;
+    }
+  });
+
+  return nextRace.length > 0 ? nextRace[0] : undefined;
+};
+
 const mainFunc = async () => {
   const browser = await launchBrowser();
 
   const { page, races } = await getRaces(browser);
 
-  // Print the links
-  console.log(races);
-
   let i = 0;
 
   await mainLooper(async (): Promise<boolean> => {
     const now = new Date();
+
+    const nextRace = getNextRace(races, now);
+
+    if (!nextRace) {
+      console.log("no more races");
+      return true;
+    }
 
     // Custom options for time formatting
     const options: Intl.DateTimeFormatOptions = {
@@ -121,7 +161,11 @@ const mainFunc = async () => {
     // Get the customized time part of the date
     const customTimeString = now.toLocaleTimeString(undefined, options);
 
-    process.stdout.write("\r\t\t\t\t\t\t\t\t\t\r");
+    process.stdout.write("\r");
+    for (let x = 0; x < 80; x++) {
+      process.stdout.write(" ");
+    }
+    process.stdout.write("\r");
 
     if (i < 5) {
       for (let x = 0; x < i; x++) {
@@ -132,8 +176,14 @@ const mainFunc = async () => {
       i = 0;
     }
 
-    process.stdout.write("\t\tThinking...");
-    process.stdout.write(customTimeString);
+    const remainMillis = nextRace.raceStartTime.getTime() - now.getTime();
+    const remainSecs = Math.floor((remainMillis / 1000) % 60);
+    const remainMins = Math.floor(remainMillis / 1000 / 60);
+
+    process.stdout.write(
+      `\t\tThinking...\t${customTimeString}\tNext Race: ${nextRace.text} in ${remainMins}:${remainSecs} at ${nextRace.href}`
+    );
+
     return false;
   });
 
