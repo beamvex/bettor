@@ -1,13 +1,16 @@
-import { chromium } from "playwright";
+import { chromium, Page, BrowserContext } from "playwright";
 
-const funcy = async () => {
+const launchBrowser = async (): Promise<BrowserContext> => {
   const browser = await chromium.launchPersistentContext("./chrome-data", {
     headless: false,
     args: ["--window-size=1920,1080"],
   });
+  return browser;
+}
+
+const getRaces = async (browser: BrowserContext): Promise<{ page: Page, races: { href: string, text: string }[] }> => {
 
   const page = await browser.newPage();
-  await page.setViewportSize({ width: 920, height: 580 });
 
   page.goto("https://www.betfair.com/exchange/plus/en/horse-racing-betting-7");
 
@@ -25,12 +28,14 @@ const funcy = async () => {
 
   links.sort((a, b) => a.text.localeCompare(b.text));
 
-  // Print the links
-  console.log(links);
+  return { page, races: links }
+}
+
+const playRace = async (browser: BrowserContext, race: { href: string, text: string }): Promise<void> => {
 
   const page1 = await browser.newPage();
 
-  page1.goto(links[0].href);
+  page1.goto(race.href);
 
   await page1.locator("ours-price-button").first().waitFor();
 
@@ -74,4 +79,34 @@ const funcy = async () => {
   console.log(JSON.stringify(results, null, 2));
 };
 
-funcy();
+const mainLooper = async (callback: () => boolean) => {
+
+  await new Promise((resolve) => setTimeout(async () => {
+    const finished = await callback();
+    if (finished) {
+      resolve({})
+    }
+  }
+    , 1000));
+
+
+}
+
+const mainFunc = async () => {
+
+  const browser = await launchBrowser();
+
+  const { page, races } = await getRaces(browser);
+
+  // Print the links
+  console.log(races);
+
+
+  page.close();
+
+  browser.close();
+
+}
+
+
+mainFunc();
