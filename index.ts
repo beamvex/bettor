@@ -171,7 +171,7 @@ const mainFunc = async () => {
     process.stdout.write("\r");
 
     if (i < frames.length) {
-      process.stdout.write(frames[i]);
+      process.stdout.write(c.blueBright(c.bold(frames[i])));
       i++;
       if (i >= frames.length) {
         i = 0;
@@ -183,11 +183,11 @@ const mainFunc = async () => {
     const remainMillis = nextRace.raceStartTime.getTime() - now.getTime();
     const remainSecs = Math.floor((remainMillis / 1000) % 60);
     const remainMins = Math.floor(remainMillis / 1000 / 60);
-
+    const remainTime = `${String(remainMins).padStart(2, "0")}:${String(remainSecs).padStart(2, "0")}`
     process.stdout.write(
-      `\t\tThinking...\t${customTimeString}\tNext Race: ${c.green(
+      `\t\tThinking...\t${c.redBright(customTimeString)}\tNext Race: ${c.green(
         nextRace.text
-      )} in ${remainMins}:${remainSecs} at ${nextRace.href}`
+      )} in ${c.cyanBright(remainTime)} at ${c.blue(c.underline(nextRace.href))}`
     );
 
     return false;
