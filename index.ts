@@ -169,9 +169,13 @@ const mainFunc = async () => {
     }
     process.stdout.write("\r");
 
-    process.stdout.write(frames[i]);
+
     if (i < frames.length) {
+      process.stdout.write(frames[i]);
       i++;
+      if (i >= frames.length) {
+        i = 0;
+      }
     } else {
       i = 0;
     }
