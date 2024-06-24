@@ -1,4 +1,5 @@
 import { chromium, Page, BrowserContext } from "playwright";
+import * as c from "ansi-color";
 
 const frames = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"];
 
@@ -168,7 +169,6 @@ const mainFunc = async () => {
       process.stdout.write(" ");
     }
     process.stdout.write("\r");
-
 
     if (i < frames.length) {
       process.stdout.write(frames[i]);
