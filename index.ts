@@ -1,5 +1,5 @@
 import { chromium, Page, BrowserContext } from "playwright";
-import * as c from "ansi-color";
+import * as c from "ansi-colors";
 
 const frames = ["⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏"];
 
@@ -185,7 +185,9 @@ const mainFunc = async () => {
     const remainMins = Math.floor(remainMillis / 1000 / 60);
 
     process.stdout.write(
-      `\t\tThinking...\t${customTimeString}\tNext Race: ${nextRace.text} in ${remainMins}:${remainSecs} at ${nextRace.href}`
+      `\t\tThinking...\t${customTimeString}\tNext Race: ${c.green(
+        nextRace.text
+      )} in ${remainMins}:${remainSecs} at ${nextRace.href}`
     );
 
     return false;
