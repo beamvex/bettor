@@ -2,18 +2,8 @@ import { BrowserContext, Page } from "playwright";
 import { IRaceTime } from "./interfaces";
 import { bfracesurl } from "./constants";
 
-export const getRaces = async (
-  browser: BrowserContext
-): Promise<{ page: Page; races: IRaceTime[] }> => {
-  const page = await browser.newPage();
-
-  page.goto(bfracesurl);
-
-  await page.waitForLoadState("domcontentloaded");
-
-  await page.locator("a.race-link").first().waitFor();
-
-  const links = await page.$$eval(`a.race-link`, (anchors) =>
+const getPageRaceLinks = async (page: Page): Promise<IRaceTime[]> => {
+  return await page.$$eval(`a.race-link`, (anchors) =>
     anchors.map((anchor) => {
       if (anchor instanceof HTMLAnchorElement) {
         const [hours, minutes] = anchor.text.split(":").map(Number);
@@ -34,6 +24,20 @@ export const getRaces = async (
       }
     })
   );
+};
+
+export const getRaces = async (
+  browser: BrowserContext
+): Promise<{ page: Page; races: IRaceTime[] }> => {
+  const page = await browser.newPage();
+
+  page.goto(bfracesurl);
+
+  await page.waitForLoadState("domcontentloaded");
+
+  await page.locator("a.race-link").first().waitFor();
+
+  let links = await getPageRaceLinks(page);
 
   links.sort((a, b) => a.text.localeCompare(b.text));
 
