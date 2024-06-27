@@ -36,11 +36,11 @@ const mainFunc = async () => {
 
     const remainTime = getRemainTime(nextRace.raceStartTime, now);
     statusBar(
-      `\t\tThinking...\t${c.redBright(
-        getTimeString(now)
-      )}\tNext Race: ${c.green(nextRace.text)} in ${c.cyanBright(
-        remainTime
-      )} at ${c.blue(c.underline(nextRace.href))}`
+      `\t\tWaiting...\t${c.redBright(getTimeString(now))}\tNext Race: ${c.green(
+        nextRace.text
+      )} in ${c.cyanBright(remainTime)} at ${c.blue(
+        c.underline(nextRace.href)
+      )}`
     );
 
     return false;
