@@ -30,8 +30,8 @@ const mainFunc = async () => {
     const nextRace = getNextRace(races, now);
 
     if (!nextRace) {
-      console.log("no more races");
-      return true;
+      statusBar(`\t\t${c.redBright("No more races!")}`);
+      return false;
     }
 
     const remainTime = getRemainTime(nextRace.raceStartTime, now);
