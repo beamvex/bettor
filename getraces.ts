@@ -51,7 +51,7 @@ export const getRaces = async (
       await tab.click();
       let counter = 0;
       await mainLooper(async () => {
-        if (counter < 10) {
+        if (counter < 5) {
           counter++;
           statusBar(`\t\t${counter}`);
           return false;

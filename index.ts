@@ -20,14 +20,16 @@ const getNextRace = (
 };
 
 const mainFunc = async () => {
+  let now = new Date();
+
   const browser = await launchBrowser();
 
   const { page, races } = await getRaces(browser);
 
-  await mainLooper(async (): Promise<boolean> => {
-    const now = new Date();
+  let nextRace = getNextRace(races, now);
 
-    const nextRace = getNextRace(races, now);
+  await mainLooper(async (): Promise<boolean> => {
+    now = new Date();
 
     if (!nextRace) {
       statusBar(`\t\t${c.redBright("No more races!")}`);
