@@ -1,3 +1,5 @@
+import { Page } from "playwright";
+
 export interface IRaceTime {
   href: string;
   text: string;

@@ -31,6 +31,17 @@ const mainFunc = async () => {
   await mainLooper(async (): Promise<boolean> => {
     now = new Date();
 
+    if (nextRace) {
+      if (now.getTime() > nextRace.raceStartTime.getTime()) {
+
+        nextRace.page = await browser.newPage();
+
+        await nextRace.page.goto(nextRace.href);
+
+        nextRace = getNextRace(races, now);
+      }
+    }
+
     if (!nextRace) {
       statusBar(`\t\t${c.redBright("No more races!")}`);
       return false;
