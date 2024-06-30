@@ -1,0 +1,1662 @@
+{
+  "chosen": {
+    "runnerName": {
+      "text": "King Hartwood"
+    },
+    "prices": [
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=0"
+        },
+        "prices": {
+          "price": "6.2",
+          "size": "£68",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=1"
+        },
+        "prices": {
+          "price": "6.6",
+          "size": "£19",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=2"
+        },
+        "prices": {
+          "price": "7",
+          "size": "£23",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=3"
+        },
+        "prices": {
+          "price": "8.4",
+          "size": "£11",
+          "type": "lay"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=4"
+        },
+        "prices": {
+          "price": "16.5",
+          "size": "£10",
+          "type": "lay"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+          },
+          "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=5"
+        },
+        "prices": {
+          "price": "17.5",
+          "size": "£11",
+          "type": "lay"
+        }
+      }
+    ]
+  },
+  "chosenPrice": 8.4,
+  "race": {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230219453",
+    "text": "17:33 ",
+    "hours": 17,
+    "minutes": 33,
+    "raceTime": "2024-06-30T16:33:00.000Z",
+    "raceStartTime": "2024-06-30T16:28:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@c7fad98512db2a616bda99c4c5a37811"
+    }
+  },
+  "results": [
+    {
+      "runnerName": {
+        "text": "Cour Du Roi"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "12",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "13",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "15",
+            "size": "£17",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "30",
+            "size": "£14",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "38",
+            "size": "£12",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=0 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£8",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Alcanor"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "7.8",
+            "size": "£34",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "8.6",
+            "size": "£14",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "8.8",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "12",
+            "size": "£14",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "15",
+            "size": "£14",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=1 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "17",
+            "size": "£15",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Baba Sim"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "14.5",
+            "size": "£58",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "20",
+            "size": "£28",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "24",
+            "size": "£11",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "250",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£6",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=2 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Big Boots"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "16.5",
+            "size": "£21",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "18",
+            "size": "£11",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "38",
+            "size": "£14",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=3 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Acclam"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "19.5",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "21",
+            "size": "£12",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "27",
+            "size": "£12",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£12",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=4 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Galik"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "32",
+            "size": "£57",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "40",
+            "size": "£26",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "50",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£7",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=5 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Karelia"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "18",
+            "size": "£96",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "20",
+            "size": "£30",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "22",
+            "size": "£15",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "250",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£5",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Big Drift"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "12",
+            "size": "£18",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "12.5",
+            "size": "£26",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "13",
+            "size": "£16",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "21",
+            "size": "£11",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "24",
+            "size": "£13",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=7 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "28",
+            "size": "£12",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "True Tedesco"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "9.6",
+            "size": "£22",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "10",
+            "size": "£16",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "13.5",
+            "size": "£11",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "40",
+            "size": "£12",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "960",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=8 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£3",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Manarola"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "15",
+            "size": "£13",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "17.5",
+            "size": "£19",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "18.5",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "34",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "42",
+            "size": "£14",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=9 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£11",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Ivory Spring"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "9.8",
+            "size": "£15",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "10.5",
+            "size": "£16",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "11.5",
+            "size": "£20",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "15.5",
+            "size": "£12",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "18.5",
+            "size": "£19",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=10 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "23",
+            "size": "£13",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Atome"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "5.8",
+            "size": "£13",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "6.4",
+            "size": "£63",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "7.2",
+            "size": "£22",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "8.8",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "9.6",
+            "size": "£11",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=11 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "12.5",
+            "size": "£15",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Al Khamsin"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "9.8",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "10.5",
+            "size": "£24",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "11.5",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "21",
+            "size": "£11",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "25",
+            "size": "£13",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=12 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "42",
+            "size": "£12",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "King Hartwood"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "6.2",
+            "size": "£68",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "6.6",
+            "size": "£19",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "7",
+            "size": "£23",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "8.4",
+            "size": "£11",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "16.5",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=13 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "17.5",
+            "size": "£11",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Kingsfold"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "26",
+            "size": "£12",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "32",
+            "size": "£33",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "42",
+            "size": "£14",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "1000",
+            "size": "£10",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=14 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "",
+            "size": "",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Hartwood Man"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "7.6",
+            "size": "£20",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "8",
+            "size": "£12",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "8.4",
+            "size": "£14",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "12.5",
+            "size": "£11",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "13",
+            "size": "£18",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=15 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "14",
+            "size": "£11",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Simons King"
+      },
+      "prices": [
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=0"
+          },
+          "prices": {
+            "price": "9.4",
+            "size": "£10",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=1"
+          },
+          "prices": {
+            "price": "9.6",
+            "size": "£15",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=2"
+          },
+          "prices": {
+            "price": "10",
+            "size": "£16",
+            "type": "back"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=3"
+          },
+          "prices": {
+            "price": "14",
+            "size": "£24",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=4"
+          },
+          "prices": {
+            "price": "24",
+            "size": "£13",
+            "type": "lay"
+          }
+        },
+        {
+          "priceButtonLoc": {
+            "_frame": {
+              "_type": "Frame",
+              "_guid": "frame@6380524cc7fdc4ef626070a66c4df065"
+            },
+            "_selector": "tr.runner-line >> nth=16 >> ours-price-button >> nth=5"
+          },
+          "prices": {
+            "price": "26",
+            "size": "£13",
+            "type": "lay"
+          }
+        }
+      ]
+    },
+    {
+      "runnerName": {
+        "text": "Divine Chrisnat"
+      },
+      "prices": []
+    }
+  ],
+  "winner": "Hartwood Man"
+}
