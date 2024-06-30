@@ -31,8 +31,8 @@ const getPageRaceLinks = async (page: Page): Promise<IRaceTime[]> => {
 
 export const getRaces = async (
   browser: BrowserContext
-): Promise<{ page: Page; races: IRaceTime[] }> => {
-  const page = await browser.newPage();
+): Promise<{ races: IRaceTime[] }> => {
+  const page = browser.pages()[0];
 
   page.goto(bfracesurl);
 
@@ -71,5 +71,5 @@ export const getRaces = async (
     );
   });
 
-  return { page, races: links };
+  return { races: links };
 };

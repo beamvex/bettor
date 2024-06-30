@@ -24,7 +24,9 @@ const mainFunc = async () => {
 
   const browser = await launchBrowser();
 
-  const { page, races } = await getRaces(browser);
+  const page = browser.pages()[0];
+
+  const { races } = await getRaces(browser);
 
   let nextRace = getNextRace(races, now);
 
@@ -33,8 +35,7 @@ const mainFunc = async () => {
 
     if (nextRace) {
       if (now.getTime() > nextRace.raceStartTime.getTime()) {
-
-        nextRace.page = await browser.newPage();
+        nextRace.page = page;
 
         await nextRace.page.goto(nextRace.href);
 
