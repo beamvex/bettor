@@ -1,5 +1,6 @@
 import { BrowserContext } from "playwright";
 import { IRaceTime } from "./interfaces";
+import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
 
 export const playRace = async (
   browser: BrowserContext,
@@ -47,6 +48,44 @@ export const playRace = async (
     };
   });
   const results = await Promise.all(unresolvedPromises);
+
+  let chosen = undefined;
+  let chosenPrice = 1000;
+
+  results.map((runner) => {
+    const layPrices = runner.prices.filter((p) => {
+      if (p.prices.type === "lay") {
+        return true;
+      }
+    });
+    if (layPrices) {
+      const layPrice =
+        layPrices[0].prices.price.length > 0
+          ? Number(layPrices[0].prices.price)
+          : 1000;
+
+      if (!chosen) {
+        chosen = runner;
+        chosenPrice = layPrice;
+      } else {
+        if (layPrice < chosenPrice) {
+          chosen = runner;
+          chosenPrice = layPrice;
+        }
+      }
+    }
+  });
+
+  const output = {
+    chosen,
+    chosenPrice,
+    race,
+    results,
+  };
+
+  const folder = createNestedFoldersByDate("./data");
+
+  writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
 
   console.log(JSON.stringify(results, null, 2));
 };

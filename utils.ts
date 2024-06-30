@@ -1,3 +1,44 @@
+import * as fs from "fs";
+import * as path from "path";
+
+export function createNestedFoldersByDate(basePath: string): string {
+  // Get the current date
+  const now = new Date();
+  const year = now.getFullYear().toString();
+  const month = (now.getMonth() + 1).toString().padStart(2, "0");
+  const day = now.getDate().toString().padStart(2, "0");
+
+  // Construct the nested folder path
+  const folderPath = path.join(basePath, year, month, day);
+
+  // Check if the directory already exists
+  if (!fs.existsSync(folderPath)) {
+    // Create the directory
+    fs.mkdirSync(folderPath, { recursive: true });
+    console.log(`Folder created at: ${folderPath}`);
+  } else {
+    console.log(`Folder already exists at: ${folderPath}`);
+  }
+
+  return folderPath;
+}
+
+// Function to write a JSON file in the specified folder
+export function writeJsonToFile(
+  folderPath: string,
+  fileName: string,
+  data: object
+): void {
+  const filePath = path.join(folderPath, fileName);
+
+  try {
+    fs.writeFileSync(filePath, JSON.stringify(data, null, 2), "utf8");
+    console.log(`File written successfully at ${filePath}`);
+  } catch (err) {
+    console.error(`Error writing file at ${filePath}:`, err);
+  }
+}
+
 export const getTimeString = (now: Date): string => {
   // Custom options for time formatting
   const options: Intl.DateTimeFormatOptions = {
