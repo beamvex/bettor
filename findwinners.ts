@@ -53,7 +53,9 @@ export const launchBrowser2 = async (): Promise<BrowserContext> => {
 };
 
 const mainFunc = async () => {
-  let now = new Date();
+  let profit = 0;
+  let winners = 0;
+  let losers = 0;
 
   const dayFolder = createNestedFoldersByDate("./data");
 
@@ -66,25 +68,43 @@ const mainFunc = async () => {
   const page = browser.pages()[0];
 
   for (let i = 0; i < racesToMonitor?.length; i++) {
-    await page.goto(racesToMonitor[i].race.href);
+    if (!racesToMonitor[i].winner) {
+      await page.goto(racesToMonitor[i].race.href);
 
-    if (!racesToMonitor[i].chosen) {
-      const { chosen, chosenPrice } = chooseOne(racesToMonitor[i].results);
-      racesToMonitor[i].chosen = chosen;
-      racesToMonitor[i].chosenPrice = chosenPrice;
+      if (!racesToMonitor[i].chosen) {
+        const { chosen, chosenPrice } = chooseOne(racesToMonitor[i].results);
+        racesToMonitor[i].chosen = chosen;
+        racesToMonitor[i].chosenPrice = chosenPrice;
+      }
+
+      await findWinner(browser, racesToMonitor[i]);
+
+      let counter = 0;
+      await mainLooper(async () => {
+        if (counter < 4) {
+          counter++;
+          statusBar(`\t\t${counter}`);
+          return false;
+        }
+        return true;
+      });
     }
 
-    await findWinner(browser, racesToMonitor[i]);
-
-    let counter = 0;
-    await mainLooper(async () => {
-      if (counter < 4) {
-        counter++;
-        statusBar(`\t\t${counter}`);
-        return false;
+    if (racesToMonitor[i].chosenPrice < 30) {
+      if (
+        racesToMonitor[i].chosen.runnerName.text === racesToMonitor[i].winner
+      ) {
+        console.warn("WINNER! ;(");
+        winners++;
+        profit -= racesToMonitor[i].chosenPrice - 1;
+      } else {
+        console.warn("LOSER! :D");
+        profit += 1;
+        losers++;
       }
-      return true;
-    });
+
+      console.error(profit, winners, losers);
+    }
   }
 
   page.close();
