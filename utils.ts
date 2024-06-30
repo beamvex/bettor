@@ -39,6 +39,30 @@ export function writeJsonToFile(
   }
 }
 
+// Function to read all JSON files from a folder and parse them into an array of objects
+export function readJsonFilesFromFolder(folderPath: string): object[] {
+  const jsonObjects: object[] = [];
+
+  // Read all files in the folder
+  const files = fs.readdirSync(folderPath);
+
+  // Filter JSON files and read them
+  files.forEach((file) => {
+    if (path.extname(file) === ".json") {
+      const filePath = path.join(folderPath, file);
+      try {
+        const fileContents = fs.readFileSync(filePath, "utf8");
+        const jsonObject = JSON.parse(fileContents);
+        jsonObjects.push(jsonObject);
+      } catch (err) {
+        console.error(`Error reading or parsing file ${filePath}:`, err);
+      }
+    }
+  });
+
+  return jsonObjects;
+}
+
 export const getTimeString = (now: Date): string => {
   // Custom options for time formatting
   const options: Intl.DateTimeFormatOptions = {

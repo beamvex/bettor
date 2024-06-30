@@ -1,4 +1,4 @@
-import { Page } from "playwright";
+import { Locator, Page } from "playwright";
 
 export interface IRaceTime {
   href: string;
@@ -8,4 +8,30 @@ export interface IRaceTime {
   raceTime?: Date;
   raceStartTime?: Date;
   page?: Page;
+}
+
+export interface IPrice {
+  price: string;
+  size: string;
+  type: string;
+}
+
+export interface IRunnerPrices {
+  priceButtonLoc: Locator;
+  prices: IPrice;
+}
+
+export interface IRunner {
+  runnerName: {
+    text: string;
+  };
+  prices: IRunnerPrices[];
+}
+
+export interface IPlayRaceOutput {
+  winner?: IRunner;
+  chosen: IRunner;
+  chosenPrice: number;
+  race: IRaceTime;
+  results: IRunner[];
 }

@@ -1,9 +1,14 @@
 import * as c from "ansi-colors";
-import { IRaceTime } from "./interfaces";
+import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { launchBrowser } from "./browser";
 import { mainLooper } from "./looper";
 import { getRaces } from "./getraces";
-import { getRemainTime, getTimeString } from "./utils";
+import {
+  createNestedFoldersByDate,
+  getRemainTime,
+  getTimeString,
+  readJsonFilesFromFolder,
+} from "./utils";
 import { statusBar } from "./statusbar";
 import { playRace } from "./playrace";
 
@@ -23,6 +28,12 @@ const getNextRace = (
 const mainFunc = async () => {
   let now = new Date();
 
+  const dayFolder = createNestedFoldersByDate("./date");
+
+  const racesToMonitor: IPlayRaceOutput[] = readJsonFilesFromFolder(
+    dayFolder
+  ) as IPlayRaceOutput[];
+
   const browser = await launchBrowser();
 
   const page = browser.pages()[0];
@@ -40,7 +51,7 @@ const mainFunc = async () => {
 
         await nextRace.page.goto(nextRace.href);
 
-        await playRace(browser, nextRace);
+        racesToMonitor.push(await playRace(browser, nextRace));
 
         nextRace = getNextRace(races, now);
       }

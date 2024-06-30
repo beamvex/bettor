@@ -1,11 +1,11 @@
 import { BrowserContext } from "playwright";
-import { IRaceTime } from "./interfaces";
+import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
 
 export const playRace = async (
   browser: BrowserContext,
   race: IRaceTime
-): Promise<void> => {
+): Promise<IPlayRaceOutput> => {
   const page1 = race.page;
 
   page1.goto(race.href);
@@ -58,9 +58,9 @@ export const playRace = async (
         return true;
       }
     });
-    if (layPrices) {
+    if (layPrices && layPrices.length > 0) {
       const layPrice =
-        layPrices[0].prices.price.length > 0
+        layPrices[0].prices.price?.length > 0
           ? Number(layPrices[0].prices.price)
           : 1000;
 
@@ -87,5 +87,5 @@ export const playRace = async (
 
   writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
 
-  console.log(JSON.stringify(results, null, 2));
+  return output;
 };
