@@ -5,7 +5,7 @@ export const playRace = async (
   browser: BrowserContext,
   race: IRaceTime
 ): Promise<void> => {
-  const page1 = await browser.newPage();
+  const page1 = race.page;
 
   page1.goto(race.href);
 

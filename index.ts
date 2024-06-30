@@ -5,6 +5,7 @@ import { mainLooper } from "./looper";
 import { getRaces } from "./getraces";
 import { getRemainTime, getTimeString } from "./utils";
 import { statusBar } from "./statusbar";
+import { playRace } from "./playrace";
 
 const getNextRace = (
   races: IRaceTime[],
@@ -38,6 +39,8 @@ const mainFunc = async () => {
         nextRace.page = page;
 
         await nextRace.page.goto(nextRace.href);
+
+        await playRace(browser, nextRace);
 
         nextRace = getNextRace(races, now);
       }
