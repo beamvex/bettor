@@ -29,7 +29,7 @@ export interface IRunner {
 }
 
 export interface IPlayRaceOutput {
-  winner?: IRunner;
+  winner?: string;
   chosen: IRunner;
   chosenPrice: number;
   race: IRaceTime;
