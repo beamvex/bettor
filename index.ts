@@ -28,7 +28,7 @@ const getNextRace = (
 const mainFunc = async () => {
   let now = new Date();
 
-  const dayFolder = createNestedFoldersByDate("./date");
+  const dayFolder = createNestedFoldersByDate("./data");
 
   const racesToMonitor: IPlayRaceOutput[] = readJsonFilesFromFolder(
     dayFolder
