@@ -9,6 +9,7 @@ import {
 } from "./utils";
 import { statusBar } from "./statusbar";
 import { firefox, Page, BrowserContext } from "playwright";
+import { chooseOne } from "./playrace";
 
 export const findWinner = async (
   browser: BrowserContext,
@@ -66,6 +67,12 @@ const mainFunc = async () => {
 
   for (let i = 0; i < racesToMonitor?.length; i++) {
     await page.goto(racesToMonitor[i].race.href);
+
+    if (!racesToMonitor[i].chosen) {
+      const { chosen, chosenPrice } = chooseOne(racesToMonitor[i].results);
+      racesToMonitor[i].chosen = chosen;
+      racesToMonitor[i].chosenPrice = chosenPrice;
+    }
 
     await findWinner(browser, racesToMonitor[i]);
 

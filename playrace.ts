@@ -2,6 +2,36 @@ import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
 
+export const chooseOne = (results): { chosen; chosenPrice } => {
+  let chosen = undefined;
+  let chosenPrice = 1000;
+
+  results.map((runner) => {
+    const layPrices = runner.prices.filter((p) => {
+      if (p.prices.type === "lay") {
+        return true;
+      }
+    });
+    if (layPrices && layPrices.length > 0) {
+      const layPrice =
+        layPrices[0].prices.price?.length > 0
+          ? Number(layPrices[0].prices.price)
+          : 1000;
+
+      if (!chosen) {
+        chosen = runner;
+        chosenPrice = layPrice;
+      } else {
+        if (layPrice < chosenPrice) {
+          chosen = runner;
+          chosenPrice = layPrice;
+        }
+      }
+    }
+  });
+  return { chosen, chosenPrice };
+};
+
 export const playRace = async (
   browser: BrowserContext,
   race: IRaceTime
@@ -49,32 +79,7 @@ export const playRace = async (
   });
   const results = await Promise.all(unresolvedPromises);
 
-  let chosen = undefined;
-  let chosenPrice = 1000;
-
-  results.map((runner) => {
-    const layPrices = runner.prices.filter((p) => {
-      if (p.prices.type === "lay") {
-        return true;
-      }
-    });
-    if (layPrices && layPrices.length > 0) {
-      const layPrice =
-        layPrices[0].prices.price?.length > 0
-          ? Number(layPrices[0].prices.price)
-          : 1000;
-
-      if (!chosen) {
-        chosen = runner;
-        chosenPrice = layPrice;
-      } else {
-        if (layPrice < chosenPrice) {
-          chosen = runner;
-          chosenPrice = layPrice;
-        }
-      }
-    }
-  });
+  const { chosen, chosenPrice } = chooseOne(results);
 
   const output = {
     chosen,

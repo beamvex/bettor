@@ -832,5 +832,97 @@
       ]
     }
   ],
-  "winner": "Nagano"
+  "winner": "Nagano",
+  "chosen": {
+    "runnerName": {
+      "text": "Nagano"
+    },
+    "prices": [
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=0"
+        },
+        "prices": {
+          "price": "1.92",
+          "size": "£11",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=1"
+        },
+        "prices": {
+          "price": "2.04",
+          "size": "£18",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=2"
+        },
+        "prices": {
+          "price": "2.08",
+          "size": "£22",
+          "type": "back"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=3"
+        },
+        "prices": {
+          "price": "2.54",
+          "size": "£102",
+          "type": "lay"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=4"
+        },
+        "prices": {
+          "price": "2.6",
+          "size": "£147",
+          "type": "lay"
+        }
+      },
+      {
+        "priceButtonLoc": {
+          "_frame": {
+            "_type": "Frame",
+            "_guid": "frame@08ec45b520dc419e767c8734c4725821"
+          },
+          "_selector": "tr.runner-line >> nth=6 >> ours-price-button >> nth=5"
+        },
+        "prices": {
+          "price": "2.62",
+          "size": "£61",
+          "type": "lay"
+        }
+      }
+    ]
+  },
+  "chosenPrice": 2.54
 }
