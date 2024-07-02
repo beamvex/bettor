@@ -34,4 +34,5 @@ export interface IPlayRaceOutput {
   chosenPrice: number;
   race: IRaceTime;
   results: IRunner[];
+  name?: string;
 }

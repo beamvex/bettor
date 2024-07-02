@@ -11,7 +11,7 @@ import { statusBar } from "./statusbar";
 import { firefox, Page, BrowserContext } from "playwright";
 import { chooseOne } from "./playrace";
 
-const dayFolder = "./data/2024/07/02";
+const dayFolder = "./data/2024/06/30";
 
 export const findWinner = async (
   browser: BrowserContext,
@@ -39,8 +39,13 @@ export const findWinner = async (
 
   race.winner = results[0].runnerName.text;
 
-  console.log(results);
+  console.log("NUTTER", page1.locator("span.venue-name"));
 
+  race.name = await page1.locator("span.venue-name").evaluate((e) => {
+    return e.textContent;
+  });
+
+  console.log(results);
 
   writeJsonToFile(dayFolder, `${race.race.text.replace(":", "_")}.json`, race);
 };
@@ -58,7 +63,6 @@ const mainFunc = async () => {
   let winners = 0;
   let losers = 0;
 
-
   const racesToMonitor: IPlayRaceOutput[] = readJsonFilesFromFolder(
     dayFolder
   ) as IPlayRaceOutput[];
@@ -66,9 +70,9 @@ const mainFunc = async () => {
   const browser = await launchBrowser2();
 
   const page = browser.pages()[0];
-
+  //
   for (let i = 0; i < racesToMonitor?.length; i++) {
-    if (!racesToMonitor[i].winner) {
+    if (!racesToMonitor[i].winner || !racesToMonitor[i].name) {
       await page.goto(racesToMonitor[i].race.href);
 
       if (!racesToMonitor[i].chosen) {
@@ -90,7 +94,10 @@ const mainFunc = async () => {
       });
     }
 
-    if (racesToMonitor[i].chosenPrice < 30) {
+    if (
+      racesToMonitor[i].chosenPrice < 30 &&
+      racesToMonitor[i].name.indexOf("(") === -1
+    ) {
       if (
         racesToMonitor[i].chosen.runnerName.text === racesToMonitor[i].winner
       ) {
