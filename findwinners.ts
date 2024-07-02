@@ -95,23 +95,22 @@ const mainFunc = async () => {
     }
 
     if (
-      racesToMonitor[i].chosenPrice < 5 &&
-      racesToMonitor[i].name.indexOf("(") === -1
+      racesToMonitor[i].chosenPrice < 30 //&&
+      //racesToMonitor[i].name.indexOf("(") === -1
     ) {
-      /*
       racesToMonitor[i].chosenPrice = Number(
         racesToMonitor[i].chosen.prices[2].prices.price
       );
-      */
+
       if (
         racesToMonitor[i].chosen.runnerName.text === racesToMonitor[i].winner
       ) {
-        console.warn("WINNER! ;(", racesToMonitor[i].chosenPrice - 1);
+        console.warn("WINNER! ;)", racesToMonitor[i].chosenPrice - 1);
         winners++;
-        profit -= racesToMonitor[i].chosenPrice - 1;
+        profit += racesToMonitor[i].chosenPrice - 1;
       } else {
-        console.warn("LOSER! :D", 1);
-        profit += 1;
+        console.warn("LOSER! :(", 1);
+        profit -= 1;
         losers++;
       }
 
