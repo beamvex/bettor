@@ -11,6 +11,8 @@ import { statusBar } from "./statusbar";
 import { firefox, Page, BrowserContext } from "playwright";
 import { chooseOne } from "./playrace";
 
+const dayFolder = "./data/2024/07/02";
+
 export const findWinner = async (
   browser: BrowserContext,
   race: IPlayRaceOutput
@@ -39,9 +41,8 @@ export const findWinner = async (
 
   console.log(results);
 
-  const folder = createNestedFoldersByDate("./data");
 
-  writeJsonToFile(folder, `${race.race.text.replace(":", "_")}.json`, race);
+  writeJsonToFile(dayFolder, `${race.race.text.replace(":", "_")}.json`, race);
 };
 
 export const launchBrowser2 = async (): Promise<BrowserContext> => {
@@ -57,7 +58,6 @@ const mainFunc = async () => {
   let winners = 0;
   let losers = 0;
 
-  const dayFolder = createNestedFoldersByDate("./data");
 
   const racesToMonitor: IPlayRaceOutput[] = readJsonFilesFromFolder(
     dayFolder
