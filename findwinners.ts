@@ -11,7 +11,7 @@ import { statusBar } from "./statusbar";
 import { firefox, Page, BrowserContext } from "playwright";
 import { chooseOne } from "./playrace";
 
-const dayFolder = "./data/2024/06/30";
+const dayFolder = "./data/2024/07/02";
 
 export const findWinner = async (
   browser: BrowserContext,
