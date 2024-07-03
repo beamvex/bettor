@@ -105,7 +105,7 @@ const mainFunc = async () => {
       }
 
       if (
-        racesToMonitor[i].chosenPrice < 5 &&
+        racesToMonitor[i].chosenPrice < 50 &&
         racesToMonitor[i].name.indexOf("(") === -1
       ) {
         /*
