@@ -50,8 +50,6 @@ const mainFunc = async () => {
       i++;
 
       if (i > 5) {
-        process.stdout.write(ansiEscapes.cursorTo(0, 0));
-
         await playRace(browser, nextRace);
         i = 0;
       }
