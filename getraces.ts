@@ -41,27 +41,27 @@ export const getRaces = async (
   await page.locator("a.race-link").first().waitFor();
 
   let links = await getPageRaceLinks(page);
-  /*
-    const tabs = await page.locator("li.country-tab");
-    const tabCount = await tabs.count();
-  
-    if (tabCount > 1) {
-      for (let i = 1; i < tabCount; i++) {
-        const tab = tabs.nth(i);
-        await tab.click();
-        let counter = 0;
-        await mainLooper(async () => {
-          if (counter < 5) {
-            counter++;
-            statusBar(`\t\t${counter}`);
-            return false;
-          }
-          return true;
-        });
-        links = links.concat(await getPageRaceLinks(page));
-      }
+
+  const tabs = await page.locator("li.country-tab");
+  const tabCount = await tabs.count();
+
+  if (tabCount > 1) {
+    for (let i = 1; i < tabCount; i++) {
+      const tab = tabs.nth(i);
+      await tab.click();
+      let counter = 0;
+      await mainLooper(async () => {
+        if (counter < 5) {
+          counter++;
+          statusBar(`\t\t${counter}`);
+          return false;
+        }
+        return true;
+      });
+      links = links.concat(await getPageRaceLinks(page));
     }
-  */
+  }
+
   links.sort((a, b) => a.text.localeCompare(b.text));
 
   console.log("");
