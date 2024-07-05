@@ -6,6 +6,9 @@ import { getRaces } from "./getraces";
 import { getRemainTime, getTimeString } from "./utils";
 import { statusBar } from "./statusbar";
 
+import * as ansiEscapes from "./ansi";
+import { playRace } from "./playrace";
+
 const getNextRace = (
   races: IRaceTime[],
   startTime: Date
@@ -22,6 +25,8 @@ const getNextRace = (
 const mainFunc = async () => {
   let now = new Date();
 
+  process.stdout.write(ansiEscapes.clearScreen);
+
   const browser = await launchBrowser();
 
   const page = browser.pages()[0];
@@ -30,10 +35,27 @@ const mainFunc = async () => {
 
   let nextRace = getNextRace(races, now);
 
+  if (nextRace) {
+    nextRace.page = page;
+
+    await nextRace.page.goto(nextRace.href);
+  }
+
+  let i = 0;
+
   await mainLooper(async (): Promise<boolean> => {
     now = new Date();
 
     if (nextRace) {
+      i++;
+
+      if (i > 5) {
+        process.stdout.write(ansiEscapes.cursorTo(0, 0));
+
+        await playRace(browser, nextRace);
+        i = 0;
+      }
+
       if (now.getTime() > nextRace.raceStartTime.getTime()) {
         nextRace.page = page;
 

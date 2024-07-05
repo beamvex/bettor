@@ -1,6 +1,7 @@
 import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
+import { eraseLine } from "./ansi";
 
 export const chooseOne = (results): { chosen; chosenPrice } => {
   let chosen = undefined;
@@ -38,7 +39,7 @@ export const playRace = async (
 ): Promise<IPlayRaceOutput> => {
   const page1 = race.page;
 
-  page1.goto(race.href);
+  //page1.goto(race.href);
 
   await page1.locator("ours-price-button").first().waitFor();
 
@@ -88,9 +89,15 @@ export const playRace = async (
     results,
   };
 
-  const folder = createNestedFoldersByDate("./data");
+  //const folder = createNestedFoldersByDate("./data");
 
-  writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
+  //writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
+
+  results.map((e) => {
+    process.stdout.write(eraseLine);
+    process.stdout.write(e.runnerName.text);
+    process.stdout.write("\n\r");
+  });
 
   return output;
 };

@@ -65,11 +65,12 @@ export const getRaces = async (
   links.sort((a, b) => a.text.localeCompare(b.text));
 
   console.log("");
+  /*
   links.map((l) => {
     console.log(
       `${c.green(c.bold(l.text))} ${c.blue(c.bold(c.underline(l.href)))}`
     );
   });
-
+  */
   return { races: links };
 };
