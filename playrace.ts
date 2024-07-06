@@ -1,3 +1,5 @@
+import * as c from "ansi-colors";
+
 import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
@@ -98,7 +100,7 @@ export const playRace = async (
   results.map((e) => {
     process.stdout.write(eraseLine);
     process.stdout.write(
-      `${e.runnerName.text}\t\t${e.prices[2]?.prices.price}\t\t\t${e.prices[3]?.prices.price}`
+      `${e.runnerName?.text.padEnd(20)}${c.greenBright(e.prices[2]?.prices.price.padStart(15))}${c.redBright(e.prices[3]?.prices.price.padStart(15))}`
     );
     process.stdout.write("\n\r");
   });

@@ -14,7 +14,7 @@ const getNextRace = (
   startTime: Date
 ): IRaceTime | undefined => {
   const nextRace = races.filter((e) => {
-    if (e.raceStartTime.getTime() > startTime.getTime()) {
+    if (e.raceStartTime && e.raceStartTime.getTime() > startTime.getTime()) {
       return true;
     }
   });
@@ -47,6 +47,7 @@ const mainFunc = async () => {
     now = new Date();
 
     if (nextRace) {
+      nextRace.page = page;
       i++;
 
       if (i > 5) {
@@ -60,6 +61,8 @@ const mainFunc = async () => {
         await nextRace.page.goto(nextRace.href);
 
         nextRace = getNextRace(races, now);
+
+        process.stdout.write(ansiEscapes.clearScreen);
       }
     }
 

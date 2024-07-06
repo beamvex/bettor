@@ -5,6 +5,8 @@ import { bfracesurl } from "./constants";
 import { mainLooper } from "./looper";
 import { statusBar } from "./statusbar";
 
+const intl = false;
+
 const getPageRaceLinks = async (page: Page): Promise<IRaceTime[]> => {
   return await page.$$eval(`a.race-link`, (anchors) =>
     anchors.map((anchor) => {
@@ -45,20 +47,22 @@ export const getRaces = async (
   const tabs = await page.locator("li.country-tab");
   const tabCount = await tabs.count();
 
-  if (tabCount > 1) {
-    for (let i = 1; i < tabCount; i++) {
-      const tab = tabs.nth(i);
-      await tab.click();
-      let counter = 0;
-      await mainLooper(async () => {
-        if (counter < 5) {
-          counter++;
-          statusBar(`\t\t${counter}`);
-          return false;
-        }
-        return true;
-      });
-      links = links.concat(await getPageRaceLinks(page));
+  if (intl) {
+    if (tabCount > 1) {
+      for (let i = 1; i < tabCount; i++) {
+        const tab = tabs.nth(i);
+        await tab.click();
+        let counter = 0;
+        await mainLooper(async () => {
+          if (counter < 5) {
+            counter++;
+            statusBar(`\t\t${counter}`);
+            return false;
+          }
+          return true;
+        });
+        links = links.concat(await getPageRaceLinks(page));
+      }
     }
   }
 
