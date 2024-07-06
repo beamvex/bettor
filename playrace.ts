@@ -100,7 +100,7 @@ export const playRace = async (
   results.map((e) => {
     process.stdout.write(eraseLine);
     process.stdout.write(
-      `${e.runnerName?.text.padEnd(20)}${c.greenBright(e.prices[2]?.prices.price.padStart(15))}${c.redBright(e.prices[3]?.prices.price.padStart(15))}`
+      `${e.runnerName?.text.padEnd(20)}${c.greenBright(e.prices[2]?.prices.price.padStart(15))}${c.cyanBright(e.prices[2]?.prices?.size.padStart(15))}${c.redBright(e.prices[3]?.prices.price.padStart(15))}${c.magenta(e.prices[3]?.prices.size.padStart(15))}`
     );
     process.stdout.write("\n\r");
   });
