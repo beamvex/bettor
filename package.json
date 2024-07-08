@@ -8,7 +8,8 @@
   },
   "scripts": {
     "start": "ts-node .",
-    "findwinners": "ts-node findwinners.ts"
+    "findwinners": "ts-node findwinners.ts",
+    "mess": "ts-node messwitodds.ts"
   },
   "devDependencies": {
     "eslint": "^9.6.0",
