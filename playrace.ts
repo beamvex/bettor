@@ -104,7 +104,8 @@ export const playRace = async (
   process.stdout.write(eraseLine);
   process.stdout.write(c.underline(c.bold(name)));
 
-  process.stdout.write("\n\r");
+  process.stdout.write(eraseLine + "\n\r");
+  process.stdout.write(eraseLine + "\n\r");
 
   results.map((e) => {
     process.stdout.write(eraseLine);
@@ -114,7 +115,8 @@ export const playRace = async (
     process.stdout.write("\n\r");
   });
 
-  process.stdout.write("\n\r");
+  process.stdout.write(eraseLine + "\n\r");
+  process.stdout.write(eraseLine + "\n\r");
 
   return output;
 };
