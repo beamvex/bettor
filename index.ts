@@ -3,7 +3,13 @@ import { IRaceTime } from "./interfaces";
 import { launchBrowser } from "./browser";
 import { mainLooper } from "./looper";
 import { getRaces } from "./getraces";
-import { getRemainTime, getTimeString } from "./utils";
+import {
+  createNestedFoldersByDate,
+  getRemainTime,
+  getTimeString,
+  readJsonFileSync,
+  writeJsonFileSync,
+} from "./utils";
 import { statusBar } from "./statusbar";
 
 import * as ansiEscapes from "./ansi";
@@ -25,13 +31,21 @@ const getNextRace = (
 const mainFunc = async () => {
   let now = new Date();
 
+  const basePath = createNestedFoldersByDate("./data/");
+
   process.stdout.write(ansiEscapes.clearScreen);
 
   const browser = await launchBrowser();
 
   const page = browser.pages()[0];
 
-  const { races } = await getRaces(browser);
+  let races = readJsonFileSync(basePath + "/.cached.json");
+
+  if (!races) {
+    races = (await getRaces(browser)).races;
+
+    writeJsonFileSync(basePath + "/.cached.json", races);
+  }
 
   let nextRace = getNextRace(races, now);
 

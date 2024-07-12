@@ -45,6 +45,10 @@ export const playRace = async (
 
   await page1.locator("ours-price-button").first().waitFor();
 
+  const name = await page1.locator("span.venue-name").evaluate((e) => {
+    return e.textContent;
+  });
+
   const runners = await page1.locator(`tr.runner-line`).all();
 
   const unresolvedPromises = runners.map(async (runner) => {
@@ -96,6 +100,11 @@ export const playRace = async (
   //writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
 
   process.stdout.write(cursorTo(0, 0));
+
+  process.stdout.write(eraseLine);
+  process.stdout.write(c.underline(c.bold(name)));
+
+  process.stdout.write("\n\r");
 
   results.map((e) => {
     process.stdout.write(eraseLine);

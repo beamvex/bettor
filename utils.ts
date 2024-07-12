@@ -1,6 +1,40 @@
 import * as fs from "fs";
 import * as path from "path";
 
+const filePath = path.join(__dirname, "data.json");
+
+// Function to read JSON file
+export function readJsonFileSync(file: string): any {
+  try {
+    const data = fs.readFileSync(file, "utf8");
+    return JSON.parse(data, dateReviver);
+  } catch (err) {
+    console.error(`Error reading file from disk: ${err}`);
+    return null;
+  }
+}
+
+// Function to reviver dates from JSON
+function dateReviver(key: string, value: any): any {
+  if (
+    typeof value === "string" &&
+    /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}.\d{3}Z$/.test(value)
+  ) {
+    return new Date(value);
+  }
+  return value;
+}
+
+// Function to write JSON file
+export function writeJsonFileSync(file: string, data: any): void {
+  try {
+    const json = JSON.stringify(data, null, 2);
+    fs.writeFileSync(file, json, "utf8");
+  } catch (err) {
+    console.error(`Error writing file to disk: ${err}`);
+  }
+}
+
 export function createNestedFoldersByDate(basePath: string): string {
   // Get the current date
   const now = new Date();
