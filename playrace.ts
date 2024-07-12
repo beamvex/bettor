@@ -102,7 +102,7 @@ export const playRace = async (
   process.stdout.write(cursorTo(0, 0));
 
   process.stdout.write(eraseLine);
-  process.stdout.write(c.underline(c.bold(name)));
+  process.stdout.write(c.underline(c.bold(name)) + "\r\n");
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");
