@@ -1,7 +1,7 @@
 import * as c from "ansi-colors";
 
 import { BrowserContext } from "playwright";
-import { IPlayRaceOutput, IRaceTime } from "./interfaces";
+import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
 import { cursorTo, eraseLine } from "./ansi";
 
@@ -84,7 +84,8 @@ export const playRace = async (
       prices,
     };
   });
-  const results = await Promise.all(unresolvedPromises);
+
+  const results: IRunner[] = await Promise.all(unresolvedPromises);
 
   const { chosen, chosenPrice } = chooseOne(results);
 
@@ -107,13 +108,51 @@ export const playRace = async (
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");
 
+  let totelPercent = 0;
+
   results.map((e) => {
     process.stdout.write(eraseLine);
-    process.stdout.write(
-      `${e.runnerName?.text.padEnd(20)}${c.greenBright(e.prices[2]?.prices.price.padStart(15))}${c.cyanBright(e.prices[2]?.prices?.size.padStart(15))}${c.redBright(e.prices[3]?.prices.price.padStart(15))}${c.magenta(e.prices[3]?.prices.size.padStart(15))}`
-    );
+    process.stdout.write(e.runnerName?.text.padEnd(20));
+
+    const backPrice = e.prices[2]?.prices.price;
+
+    if (backPrice) {
+      if (!e.bestBack || Number(backPrice) > e.bestBack) {
+        e.bestBack = Number(backPrice);
+      }
+
+      const backPercent = backPrice ? 100 / Number(backPrice) : 0;
+      totelPercent += backPercent;
+      const backPct = String(backPercent.toFixed(2));
+
+      const size1 = e.prices[2]?.prices?.size.padStart(15);
+      const price2 = e.prices[3]?.prices.price.padStart(15);
+      const size2 = e.prices[3]?.prices.size.padStart(15);
+
+      const formattedBackPrice = c.greenBright(backPrice?.padStart(15));
+      const formattedBackPct = c.magenta(backPct.padStart(15) + "%");
+      const cyanSize = c.cyanBright(size1);
+      const redPrice = c.redBright(price2);
+      const magentaSize = c.magenta(size2);
+
+      const formattedBestPrice = c.green(String(e.bestBack).padStart(15));
+
+      process.stdout.write(formattedBackPrice);
+      process.stdout.write(formattedBackPct);
+      process.stdout.write(cyanSize);
+      process.stdout.write(redPrice);
+      process.stdout.write(magentaSize);
+      process.stdout.write(formattedBestPrice);
+    }
     process.stdout.write("\n\r");
   });
+
+  process.stdout.write(eraseLine + "\n\r");
+
+  process.stdout.write(eraseLine);
+  process.stdout.write("".padEnd(35));
+  process.stdout.write(totelPercent.toFixed(2).padStart(15));
+  process.stdout.write("%\n\r");
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");

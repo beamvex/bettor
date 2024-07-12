@@ -26,6 +26,7 @@ export interface IRunner {
     text: string;
   };
   prices: IRunnerPrices[];
+  bestBack?: number;
 }
 
 export interface IPlayRaceOutput {
