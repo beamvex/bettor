@@ -3384,7 +3384,7 @@
     "raceStartTime": "2024-07-13T16:45:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@633e8d5d40e76d8f0ed79e9a2f0e3f99"
+      "_guid": "page@583876c6be1aedde72432e5cc2f3a201"
     },
     "results": {
       "Impressor": {
@@ -3392,7 +3392,7 @@
           "text": "Impressor"
         },
         "prices": [],
-        "bestBack": 4.5,
+        "bestBack": 4.6,
         "worstBack": 4.4,
         "startBack": 4.4
       },
@@ -3402,7 +3402,7 @@
         },
         "prices": [],
         "bestBack": 5.5,
-        "worstBack": 5.2,
+        "worstBack": 4.7,
         "startBack": 5.2
       },
       "Lady Celia": {
@@ -3410,7 +3410,7 @@
           "text": "Lady Celia"
         },
         "prices": [],
-        "bestBack": 5.8,
+        "bestBack": 5.9,
         "worstBack": 5.5,
         "startBack": 5.7
       },
@@ -3428,7 +3428,7 @@
           "text": "Havana Rose"
         },
         "prices": [],
-        "bestBack": 11.5,
+        "bestBack": 12.5,
         "worstBack": 11,
         "startBack": 11.5
       },
@@ -3437,7 +3437,7 @@
           "text": "Ski Angel"
         },
         "prices": [],
-        "bestBack": 12,
+        "bestBack": 13,
         "worstBack": 11.5,
         "startBack": 11.5
       },
@@ -3446,7 +3446,7 @@
           "text": "Wee Fat Mac"
         },
         "prices": [],
-        "bestBack": 11.5,
+        "bestBack": 12,
         "worstBack": 10.5,
         "startBack": 10.5
       },
@@ -3455,7 +3455,7 @@
           "text": "Cuban Rock"
         },
         "prices": [],
-        "bestBack": 14.5,
+        "bestBack": 15.5,
         "worstBack": 14,
         "startBack": 14.5
       },

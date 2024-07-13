@@ -112,7 +112,12 @@ export const playRace = async (
   );
 
   process.stdout.write(eraseLine + "\n\r");
-  process.stdout.write(eraseLine + "\n\r");
+
+  process.stdout.write(eraseLine);
+  process.stdout.write(c.bgWhiteBright(c.bold("Name".padEnd(20))));
+  process.stdout.write(c.bgGreenBright(c.bold("Back Now".padEnd(10))));
+  process.stdout.write(c.bgMagenta(c.bold("   %".padEnd(9))));
+  process.stdout.write("\r\n");
 
   let totelPercent = 0;
   let bestTotalPercent = 0;
