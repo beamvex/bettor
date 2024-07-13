@@ -1,0 +1,442 @@
+[
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601082",
+    "text": "13:30 ",
+    "hours": 13,
+    "minutes": 30,
+    "raceTime": "2024-07-13T12:30:00.000Z",
+    "raceStartTime": "2024-07-13T12:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598699",
+    "text": "13:40 ",
+    "hours": 13,
+    "minutes": 40,
+    "raceTime": "2024-07-13T12:40:00.000Z",
+    "raceStartTime": "2024-07-13T12:35:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598599",
+    "text": "13:45 ",
+    "hours": 13,
+    "minutes": 45,
+    "raceTime": "2024-07-13T12:45:00.000Z",
+    "raceStartTime": "2024-07-13T12:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601040",
+    "text": "13:52 ",
+    "hours": 13,
+    "minutes": 52,
+    "raceTime": "2024-07-13T12:52:00.000Z",
+    "raceStartTime": "2024-07-13T12:47:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598943",
+    "text": "14:00 ",
+    "hours": 14,
+    "minutes": 0,
+    "raceTime": "2024-07-13T13:00:00.000Z",
+    "raceStartTime": "2024-07-13T12:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601087",
+    "text": "14:05 ",
+    "hours": 14,
+    "minutes": 5,
+    "raceTime": "2024-07-13T13:05:00.000Z",
+    "raceStartTime": "2024-07-13T13:00:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598714",
+    "text": "14:12 ",
+    "hours": 14,
+    "minutes": 12,
+    "raceTime": "2024-07-13T13:12:00.000Z",
+    "raceStartTime": "2024-07-13T13:07:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598608",
+    "text": "14:20 ",
+    "hours": 14,
+    "minutes": 20,
+    "raceTime": "2024-07-13T13:20:00.000Z",
+    "raceStartTime": "2024-07-13T13:15:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601045",
+    "text": "14:27 ",
+    "hours": 14,
+    "minutes": 27,
+    "raceTime": "2024-07-13T13:27:00.000Z",
+    "raceStartTime": "2024-07-13T13:22:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598952",
+    "text": "14:35 ",
+    "hours": 14,
+    "minutes": 35,
+    "raceTime": "2024-07-13T13:35:00.000Z",
+    "raceStartTime": "2024-07-13T13:30:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601092",
+    "text": "14:40 ",
+    "hours": 14,
+    "minutes": 40,
+    "raceTime": "2024-07-13T13:40:00.000Z",
+    "raceStartTime": "2024-07-13T13:35:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598731",
+    "text": "14:50 ",
+    "hours": 14,
+    "minutes": 50,
+    "raceTime": "2024-07-13T13:50:00.000Z",
+    "raceStartTime": "2024-07-13T13:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598623",
+    "text": "14:57 ",
+    "hours": 14,
+    "minutes": 57,
+    "raceTime": "2024-07-13T13:57:00.000Z",
+    "raceStartTime": "2024-07-13T13:52:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601050",
+    "text": "15:02 ",
+    "hours": 15,
+    "minutes": 2,
+    "raceTime": "2024-07-13T14:02:00.000Z",
+    "raceStartTime": "2024-07-13T13:57:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598966",
+    "text": "15:10 ",
+    "hours": 15,
+    "minutes": 10,
+    "raceTime": "2024-07-13T14:10:00.000Z",
+    "raceStartTime": "2024-07-13T14:05:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601097",
+    "text": "15:15 ",
+    "hours": 15,
+    "minutes": 15,
+    "raceTime": "2024-07-13T14:15:00.000Z",
+    "raceStartTime": "2024-07-13T14:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598740",
+    "text": "15:25 ",
+    "hours": 15,
+    "minutes": 25,
+    "raceTime": "2024-07-13T14:25:00.000Z",
+    "raceStartTime": "2024-07-13T14:20:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598644",
+    "text": "15:32 ",
+    "hours": 15,
+    "minutes": 32,
+    "raceTime": "2024-07-13T14:32:00.000Z",
+    "raceStartTime": "2024-07-13T14:27:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601055",
+    "text": "15:37 ",
+    "hours": 15,
+    "minutes": 37,
+    "raceTime": "2024-07-13T14:37:00.000Z",
+    "raceStartTime": "2024-07-13T14:32:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598959",
+    "text": "15:45 ",
+    "hours": 15,
+    "minutes": 45,
+    "raceTime": "2024-07-13T14:45:00.000Z",
+    "raceStartTime": "2024-07-13T14:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230663083",
+    "text": "15:50 ",
+    "hours": 15,
+    "minutes": 50,
+    "raceTime": "2024-07-13T14:50:00.000Z",
+    "raceStartTime": "2024-07-13T14:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601102",
+    "text": "15:50 ",
+    "hours": 15,
+    "minutes": 50,
+    "raceTime": "2024-07-13T14:50:00.000Z",
+    "raceStartTime": "2024-07-13T14:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598769",
+    "text": "16:00 ",
+    "hours": 16,
+    "minutes": 0,
+    "raceTime": "2024-07-13T15:00:00.000Z",
+    "raceStartTime": "2024-07-13T14:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598651",
+    "text": "16:07 ",
+    "hours": 16,
+    "minutes": 7,
+    "raceTime": "2024-07-13T15:07:00.000Z",
+    "raceStartTime": "2024-07-13T15:02:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601060",
+    "text": "16:10 ",
+    "hours": 16,
+    "minutes": 10,
+    "raceTime": "2024-07-13T15:10:00.000Z",
+    "raceStartTime": "2024-07-13T15:05:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598975",
+    "text": "16:15 ",
+    "hours": 16,
+    "minutes": 15,
+    "raceTime": "2024-07-13T15:15:00.000Z",
+    "raceStartTime": "2024-07-13T15:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599001",
+    "text": "16:20 ",
+    "hours": 16,
+    "minutes": 20,
+    "raceTime": "2024-07-13T15:20:00.000Z",
+    "raceStartTime": "2024-07-13T15:15:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601107",
+    "text": "16:25 ",
+    "hours": 16,
+    "minutes": 25,
+    "raceTime": "2024-07-13T15:25:00.000Z",
+    "raceStartTime": "2024-07-13T15:20:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598778",
+    "text": "16:35 ",
+    "hours": 16,
+    "minutes": 35,
+    "raceTime": "2024-07-13T15:35:00.000Z",
+    "raceStartTime": "2024-07-13T15:30:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598670",
+    "text": "16:42 ",
+    "hours": 16,
+    "minutes": 42,
+    "raceTime": "2024-07-13T15:42:00.000Z",
+    "raceStartTime": "2024-07-13T15:37:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601065",
+    "text": "16:45 ",
+    "hours": 16,
+    "minutes": 45,
+    "raceTime": "2024-07-13T15:45:00.000Z",
+    "raceStartTime": "2024-07-13T15:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598982",
+    "text": "16:50 ",
+    "hours": 16,
+    "minutes": 50,
+    "raceTime": "2024-07-13T15:50:00.000Z",
+    "raceStartTime": "2024-07-13T15:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599008",
+    "text": "16:55 ",
+    "hours": 16,
+    "minutes": 55,
+    "raceTime": "2024-07-13T15:55:00.000Z",
+    "raceStartTime": "2024-07-13T15:50:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601112",
+    "text": "17:00 ",
+    "hours": 17,
+    "minutes": 0,
+    "raceTime": "2024-07-13T16:00:00.000Z",
+    "raceStartTime": "2024-07-13T15:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598785",
+    "text": "17:10 ",
+    "hours": 17,
+    "minutes": 10,
+    "raceTime": "2024-07-13T16:10:00.000Z",
+    "raceStartTime": "2024-07-13T16:05:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598687",
+    "text": "17:17 ",
+    "hours": 17,
+    "minutes": 17,
+    "raceTime": "2024-07-13T16:17:00.000Z",
+    "raceStartTime": "2024-07-13T16:12:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601070",
+    "text": "17:20 ",
+    "hours": 17,
+    "minutes": 20,
+    "raceTime": "2024-07-13T16:20:00.000Z",
+    "raceStartTime": "2024-07-13T16:15:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598991",
+    "text": "17:25 ",
+    "hours": 17,
+    "minutes": 25,
+    "raceTime": "2024-07-13T16:25:00.000Z",
+    "raceStartTime": "2024-07-13T16:20:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599014",
+    "text": "17:30 ",
+    "hours": 17,
+    "minutes": 30,
+    "raceTime": "2024-07-13T16:30:00.000Z",
+    "raceStartTime": "2024-07-13T16:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598469",
+    "text": "17:40 ",
+    "hours": 17,
+    "minutes": 40,
+    "raceTime": "2024-07-13T16:40:00.000Z",
+    "raceStartTime": "2024-07-13T16:35:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598510",
+    "text": "17:50 ",
+    "hours": 17,
+    "minutes": 50,
+    "raceTime": "2024-07-13T16:50:00.000Z",
+    "raceStartTime": "2024-07-13T16:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599020",
+    "text": "18:05 ",
+    "hours": 18,
+    "minutes": 5,
+    "raceTime": "2024-07-13T17:05:00.000Z",
+    "raceStartTime": "2024-07-13T17:00:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598476",
+    "text": "18:15 ",
+    "hours": 18,
+    "minutes": 15,
+    "raceTime": "2024-07-13T17:15:00.000Z",
+    "raceStartTime": "2024-07-13T17:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598516",
+    "text": "18:25 ",
+    "hours": 18,
+    "minutes": 25,
+    "raceTime": "2024-07-13T17:25:00.000Z",
+    "raceStartTime": "2024-07-13T17:20:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599027",
+    "text": "18:35 ",
+    "hours": 18,
+    "minutes": 35,
+    "raceTime": "2024-07-13T17:35:00.000Z",
+    "raceStartTime": "2024-07-13T17:30:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598483",
+    "text": "18:45 ",
+    "hours": 18,
+    "minutes": 45,
+    "raceTime": "2024-07-13T17:45:00.000Z",
+    "raceStartTime": "2024-07-13T17:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598522",
+    "text": "19:00 ",
+    "hours": 19,
+    "minutes": 0,
+    "raceTime": "2024-07-13T18:00:00.000Z",
+    "raceStartTime": "2024-07-13T17:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230599034",
+    "text": "19:10 ",
+    "hours": 19,
+    "minutes": 10,
+    "raceTime": "2024-07-13T18:10:00.000Z",
+    "raceStartTime": "2024-07-13T18:05:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598489",
+    "text": "19:20 ",
+    "hours": 19,
+    "minutes": 20,
+    "raceTime": "2024-07-13T18:20:00.000Z",
+    "raceStartTime": "2024-07-13T18:15:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598528",
+    "text": "19:30 ",
+    "hours": 19,
+    "minutes": 30,
+    "raceTime": "2024-07-13T18:30:00.000Z",
+    "raceStartTime": "2024-07-13T18:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598496",
+    "text": "19:50 ",
+    "hours": 19,
+    "minutes": 50,
+    "raceTime": "2024-07-13T18:50:00.000Z",
+    "raceStartTime": "2024-07-13T18:45:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598535",
+    "text": "20:00 ",
+    "hours": 20,
+    "minutes": 0,
+    "raceTime": "2024-07-13T19:00:00.000Z",
+    "raceStartTime": "2024-07-13T18:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598503",
+    "text": "20:20 ",
+    "hours": 20,
+    "minutes": 20,
+    "raceTime": "2024-07-13T19:20:00.000Z",
+    "raceStartTime": "2024-07-13T19:15:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598541",
+    "text": "20:30 ",
+    "hours": 20,
+    "minutes": 30,
+    "raceTime": "2024-07-13T19:30:00.000Z",
+    "raceStartTime": "2024-07-13T19:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598548",
+    "text": "21:00 ",
+    "hours": 21,
+    "minutes": 0,
+    "raceTime": "2024-07-13T20:00:00.000Z",
+    "raceStartTime": "2024-07-13T19:55:00.000Z"
+  }
+]

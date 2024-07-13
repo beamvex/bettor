@@ -8,6 +8,7 @@ export interface IRaceTime {
   raceTime?: Date;
   raceStartTime?: Date;
   page?: Page;
+  results?: Record<string, IRunner>;
 }
 
 export interface IPrice {
@@ -27,6 +28,7 @@ export interface IRunner {
   };
   prices: IRunnerPrices[];
   bestBack?: number;
+  worstBack?: number;
 }
 
 export interface IPlayRaceOutput {

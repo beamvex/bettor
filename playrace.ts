@@ -96,6 +96,10 @@ export const playRace = async (
     results,
   };
 
+  if (!race.results) {
+    race.results = {};
+  }
+
   //const folder = createNestedFoldersByDate("./data");
 
   //writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
@@ -109,40 +113,70 @@ export const playRace = async (
   process.stdout.write(eraseLine + "\n\r");
 
   let totelPercent = 0;
+  let bestTotalPercent = 0;
 
   results.map((e) => {
+    const runnerName = e.runnerName?.text;
+
+    const runner: IRunner = race.results[runnerName] ?? {
+      runnerName: { text: runnerName },
+      prices: [],
+    };
+
+    race.results[runnerName] = runner;
+
     process.stdout.write(eraseLine);
-    process.stdout.write(e.runnerName?.text.padEnd(20));
+    process.stdout.write(runnerName.padEnd(20));
 
     const backPrice = e.prices[2]?.prices.price;
 
     if (backPrice) {
-      if (!e.bestBack || Number(backPrice) > e.bestBack) {
-        e.bestBack = Number(backPrice);
+      if (!runner.bestBack || Number(backPrice) > runner.bestBack) {
+        runner.bestBack = Number(backPrice);
+      }
+
+      if (!runner.worstBack || Number(backPrice) < runner.worstBack) {
+        runner.worstBack = Number(backPrice);
       }
 
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totelPercent += backPercent;
       const backPct = String(backPercent.toFixed(2));
 
-      const size1 = e.prices[2]?.prices?.size.padStart(15);
-      const price2 = e.prices[3]?.prices.price.padStart(15);
-      const size2 = e.prices[3]?.prices.size.padStart(15);
+      const bestPercent = backPrice ? 100 / runner.bestBack : 0;
+      bestTotalPercent += bestPercent;
+      const bestPct = String(bestPercent.toFixed(2));
 
-      const formattedBackPrice = c.greenBright(backPrice?.padStart(15));
-      const formattedBackPct = c.magenta(backPct.padStart(15) + "%");
+      const diff = runner.bestBack - Number(backPrice);
+
+      const size1 = e.prices[2]?.prices?.size.padStart(10);
+      const price2 = e.prices[3]?.prices.price.padStart(10);
+      const size2 = e.prices[3]?.prices.size.padStart(10);
+
+      const formattedBackPrice = c.greenBright(backPrice?.padStart(10));
+      const formattedBackPct = c.magenta(backPct.padStart(8) + "%");
       const cyanSize = c.cyanBright(size1);
       const redPrice = c.redBright(price2);
       const magentaSize = c.magenta(size2);
 
-      const formattedBestPrice = c.green(String(e.bestBack).padStart(15));
+      const formattedDiff = c.greenBright(
+        "+" + diff.toPrecision(2).padStart(5)
+      );
+
+      const formattedBestPrice = c.green(String(runner.bestBack).padStart(10));
+      const formattedBestPercent = c.magenta(bestPct.padStart(8));
+
+      const formattedWorstPrice = c.red(String(runner.worstBack).padStart(10));
 
       process.stdout.write(formattedBackPrice);
       process.stdout.write(formattedBackPct);
       process.stdout.write(cyanSize);
       process.stdout.write(redPrice);
       process.stdout.write(magentaSize);
+      process.stdout.write(formattedDiff);
       process.stdout.write(formattedBestPrice);
+      process.stdout.write(formattedBestPercent);
+      process.stdout.write(formattedWorstPrice);
     }
     process.stdout.write("\n\r");
   });
@@ -150,8 +184,12 @@ export const playRace = async (
   process.stdout.write(eraseLine + "\n\r");
 
   process.stdout.write(eraseLine);
-  process.stdout.write("".padEnd(35));
-  process.stdout.write(totelPercent.toFixed(2).padStart(15));
+  process.stdout.write("".padEnd(30));
+  process.stdout.write(totelPercent.toFixed(2).padStart(8));
+  process.stdout.write("%".padEnd(30));
+
+  process.stdout.write(bestTotalPercent.toFixed(2).padStart(8));
+
   process.stdout.write("%\n\r");
 
   process.stdout.write(eraseLine + "\n\r");
