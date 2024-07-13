@@ -3393,7 +3393,7 @@
         },
         "prices": [],
         "bestBack": 4.6,
-        "worstBack": 4.4,
+        "worstBack": 4.3,
         "startBack": 4.4
       },
       "Zaphea": {
@@ -3402,7 +3402,7 @@
         },
         "prices": [],
         "bestBack": 5.5,
-        "worstBack": 4.7,
+        "worstBack": 4.6,
         "startBack": 5.2
       },
       "Lady Celia": {
@@ -3437,7 +3437,7 @@
           "text": "Ski Angel"
         },
         "prices": [],
-        "bestBack": 13,
+        "bestBack": 13.5,
         "worstBack": 11.5,
         "startBack": 11.5
       },
@@ -3446,7 +3446,7 @@
           "text": "Wee Fat Mac"
         },
         "prices": [],
-        "bestBack": 12,
+        "bestBack": 12.5,
         "worstBack": 10.5,
         "startBack": 10.5
       },
@@ -3455,7 +3455,7 @@
           "text": "Cuban Rock"
         },
         "prices": [],
-        "bestBack": 15.5,
+        "bestBack": 16,
         "worstBack": 14,
         "startBack": 14.5
       },
@@ -3473,7 +3473,79 @@
     "hours": 18,
     "minutes": 5,
     "raceTime": "2024-07-13T17:05:00.000Z",
-    "raceStartTime": "2024-07-13T17:00:00.000Z"
+    "raceStartTime": "2024-07-13T17:00:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@2afe8309c4953acf8b1f6a4c2eb312c0"
+    },
+    "results": {
+      "Al Shabab Storm": {
+        "runnerName": {
+          "text": "Al Shabab Storm"
+        },
+        "prices": [],
+        "bestBack": 3.25,
+        "worstBack": 2.72,
+        "startBack": 3.25
+      },
+      "Vafortino": {
+        "runnerName": {
+          "text": "Vafortino"
+        },
+        "prices": [],
+        "bestBack": 5.7,
+        "worstBack": 5.3,
+        "startBack": 5.4
+      },
+      "Witch Hunter": {
+        "runnerName": {
+          "text": "Witch Hunter"
+        },
+        "prices": [],
+        "bestBack": 7,
+        "worstBack": 6,
+        "startBack": 6.2
+      },
+      "Zoum Zoum": {
+        "runnerName": {
+          "text": "Zoum Zoum"
+        },
+        "prices": [],
+        "bestBack": 7.4,
+        "worstBack": 6.4,
+        "startBack": 6.4
+      },
+      "Breege": {
+        "runnerName": {
+          "text": "Breege"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 9,
+        "startBack": 9.6
+      },
+      "Evade": {
+        "runnerName": {
+          "text": "Evade"
+        },
+        "prices": [],
+        "bestBack": 13,
+        "worstBack": 10,
+        "startBack": 10
+      },
+      "Streets Of Gold": {
+        "runnerName": {
+          "text": "Streets Of Gold"
+        },
+        "prices": []
+      },
+      "Pogo": {
+        "runnerName": {
+          "text": "Pogo"
+        },
+        "prices": []
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598476",
@@ -3481,7 +3553,130 @@
     "hours": 18,
     "minutes": 15,
     "raceTime": "2024-07-13T17:15:00.000Z",
-    "raceStartTime": "2024-07-13T17:10:00.000Z"
+    "raceStartTime": "2024-07-13T17:10:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@9a04bf99d3fac3dd298339de2bdfadd6"
+    },
+    "results": {
+      "Royal Playwright": {
+        "runnerName": {
+          "text": "Royal Playwright"
+        },
+        "prices": [],
+        "bestBack": 4.6,
+        "worstBack": 2.8,
+        "startBack": 3.8
+      },
+      "Original Outlaw": {
+        "runnerName": {
+          "text": "Original Outlaw"
+        },
+        "prices": [],
+        "bestBack": 5.7,
+        "worstBack": 2.76,
+        "startBack": 4.3
+      },
+      "Defence Missile": {
+        "runnerName": {
+          "text": "Defence Missile"
+        },
+        "prices": [],
+        "bestBack": 10,
+        "worstBack": 4.5,
+        "startBack": 6
+      },
+      "Canvas": {
+        "runnerName": {
+          "text": "Canvas"
+        },
+        "prices": [],
+        "bestBack": 16,
+        "worstBack": 6.4,
+        "startBack": 7.4
+      },
+      "Fernando": {
+        "runnerName": {
+          "text": "Fernando"
+        },
+        "prices": [],
+        "bestBack": 25,
+        "worstBack": 10.5,
+        "startBack": 16
+      },
+      "El Madar": {
+        "runnerName": {
+          "text": "El Madar"
+        },
+        "prices": [],
+        "bestBack": 40,
+        "worstBack": 5.4,
+        "startBack": 27
+      },
+      "Hawaii Five O": {
+        "runnerName": {
+          "text": "Hawaii Five O"
+        },
+        "prices": [],
+        "bestBack": 36,
+        "worstBack": 22,
+        "startBack": 30
+      },
+      "Lightening Mann": {
+        "runnerName": {
+          "text": "Lightening Mann"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 30,
+        "startBack": 36
+      },
+      "Meeghat": {
+        "runnerName": {
+          "text": "Meeghat"
+        },
+        "prices": [],
+        "bestBack": 34,
+        "worstBack": 10,
+        "startBack": 34
+      },
+      "Tap Dancer": {
+        "runnerName": {
+          "text": "Tap Dancer"
+        },
+        "prices": [],
+        "bestBack": 100,
+        "worstBack": 75,
+        "startBack": 85
+      },
+      "Bracklesham Bay": {
+        "runnerName": {
+          "text": "Bracklesham Bay"
+        },
+        "prices": [],
+        "bestBack": 140,
+        "worstBack": 70,
+        "startBack": 100
+      },
+      "Laplander": {
+        "runnerName": {
+          "text": "Laplander"
+        },
+        "prices": [],
+        "bestBack": 240,
+        "worstBack": 40,
+        "startBack": 230
+      },
+      "Telford": {
+        "runnerName": {
+          "text": "Telford"
+        },
+        "prices": [],
+        "bestBack": 330,
+        "worstBack": 180,
+        "startBack": 220
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230598516",
