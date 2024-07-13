@@ -141,6 +141,10 @@ export const playRace = async (
         runner.worstBack = Number(backPrice);
       }
 
+      if (!runner.startBack) {
+        runner.startBack = Number(backPrice);
+      }
+
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totelPercent += backPercent;
       const backPct = String(backPercent.toFixed(2));
@@ -151,15 +155,11 @@ export const playRace = async (
 
       const diff = runner.bestBack - Number(backPrice);
 
-      const size1 = e.prices[2]?.prices?.size.padStart(10);
-      const price2 = e.prices[3]?.prices.price.padStart(10);
-      const size2 = e.prices[3]?.prices.size.padStart(10);
-
       const formattedBackPrice = c.greenBright(backPrice?.padStart(10));
       const formattedBackPct = c.magenta(backPct.padStart(8) + "%");
-      const cyanSize = c.cyanBright(size1);
-      const redPrice = c.redBright(price2);
-      const magentaSize = c.magenta(size2);
+      const formattedStartPrice = c.blueBright(
+        String(runner.startBack ?? "0").padStart(10)
+      );
 
       const formattedDiff = c.greenBright("+" + diff.toFixed(2).padStart(8));
 
@@ -170,14 +170,14 @@ export const playRace = async (
 
       process.stdout.write(c.underline(formattedBackPrice));
       process.stdout.write(c.underline(formattedBackPct));
-      process.stdout.write(c.underline(cyanSize));
-      process.stdout.write(c.underline(redPrice));
-      process.stdout.write(c.underline(magentaSize));
       process.stdout.write(c.underline(formattedDiff));
       process.stdout.write(c.underline(formattedBestPrice));
       process.stdout.write(c.underline(formattedBestPercent));
       process.stdout.write(c.underline(formattedWorstPrice));
+
+      process.stdout.write(c.underline(formattedStartPrice));
     }
+
     process.stdout.write("\n\r");
   });
 
@@ -186,7 +186,7 @@ export const playRace = async (
   process.stdout.write(eraseLine);
   process.stdout.write("".padEnd(30));
   process.stdout.write(c.magenta(totelPercent.toFixed(2).padStart(8)));
-  process.stdout.write(c.magenta("%").padEnd(60));
+  process.stdout.write(c.magenta("%").padEnd(30));
 
   process.stdout.write(c.magenta(bestTotalPercent.toFixed(2).padStart(8)));
   process.stdout.write(c.magenta("%").padEnd(30));

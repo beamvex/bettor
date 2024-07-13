@@ -70,7 +70,7 @@ const mainFunc = async () => {
         writeJsonFileSync(basePath + "/.cached.json", races);
         i = 0;
       }
-
+      /*
       if (now.getTime() > nextRace.raceStartTime.getTime()) {
         nextRace.page = page;
 
@@ -79,7 +79,7 @@ const mainFunc = async () => {
         nextRace = getNextRace(races, now);
 
         process.stdout.write(ansiEscapes.clearScreen);
-      }
+      }*/
     }
 
     if (!nextRace) {
