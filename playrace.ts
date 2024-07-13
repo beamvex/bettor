@@ -3,7 +3,7 @@ import * as c from "ansi-colors";
 import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
-import { cursorTo, eraseLine } from "./ansi";
+import { cursorTo, eraseEndLine, eraseLine } from "./ansi";
 
 export const chooseOne = (results): { chosen; chosenPrice } => {
   let chosen = undefined;
@@ -107,7 +107,9 @@ export const playRace = async (
   process.stdout.write(cursorTo(0, 0));
 
   process.stdout.write(eraseLine);
-  process.stdout.write(c.underline(c.bold(name)) + "\r\n");
+  process.stdout.write(
+    c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(140)))) + "\r\n"
+  );
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");
@@ -126,7 +128,7 @@ export const playRace = async (
     race.results[runnerName] = runner;
 
     process.stdout.write(eraseLine);
-    process.stdout.write(runnerName.padEnd(20));
+    process.stdout.write(c.whiteBright(c.underline(runnerName.padEnd(20))));
 
     const backPrice = e.prices[2]?.prices.price;
 
@@ -159,24 +161,22 @@ export const playRace = async (
       const redPrice = c.redBright(price2);
       const magentaSize = c.magenta(size2);
 
-      const formattedDiff = c.greenBright(
-        "+" + diff.toPrecision(2).padStart(5)
-      );
+      const formattedDiff = c.greenBright("+" + diff.toFixed(2).padStart(8));
 
       const formattedBestPrice = c.green(String(runner.bestBack).padStart(10));
-      const formattedBestPercent = c.magenta(bestPct.padStart(8));
+      const formattedBestPercent = c.magenta(bestPct.padStart(8) + "%");
 
       const formattedWorstPrice = c.red(String(runner.worstBack).padStart(10));
 
-      process.stdout.write(formattedBackPrice);
-      process.stdout.write(formattedBackPct);
-      process.stdout.write(cyanSize);
-      process.stdout.write(redPrice);
-      process.stdout.write(magentaSize);
-      process.stdout.write(formattedDiff);
-      process.stdout.write(formattedBestPrice);
-      process.stdout.write(formattedBestPercent);
-      process.stdout.write(formattedWorstPrice);
+      process.stdout.write(c.underline(formattedBackPrice));
+      process.stdout.write(c.underline(formattedBackPct));
+      process.stdout.write(c.underline(cyanSize));
+      process.stdout.write(c.underline(redPrice));
+      process.stdout.write(c.underline(magentaSize));
+      process.stdout.write(c.underline(formattedDiff));
+      process.stdout.write(c.underline(formattedBestPrice));
+      process.stdout.write(c.underline(formattedBestPercent));
+      process.stdout.write(c.underline(formattedWorstPrice));
     }
     process.stdout.write("\n\r");
   });
@@ -185,12 +185,13 @@ export const playRace = async (
 
   process.stdout.write(eraseLine);
   process.stdout.write("".padEnd(30));
-  process.stdout.write(totelPercent.toFixed(2).padStart(8));
-  process.stdout.write("%".padEnd(30));
+  process.stdout.write(c.magenta(totelPercent.toFixed(2).padStart(8)));
+  process.stdout.write(c.magenta("%").padEnd(60));
 
-  process.stdout.write(bestTotalPercent.toFixed(2).padStart(8));
+  process.stdout.write(c.magenta(bestTotalPercent.toFixed(2).padStart(8)));
+  process.stdout.write(c.magenta("%").padEnd(30));
 
-  process.stdout.write("%\n\r");
+  process.stdout.write("\n\r");
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");

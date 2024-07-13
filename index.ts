@@ -66,6 +66,8 @@ const mainFunc = async () => {
 
       if (i > 5) {
         await playRace(browser, nextRace);
+        // save state
+        writeJsonFileSync(basePath + "/.cached.json", races);
         i = 0;
       }
 

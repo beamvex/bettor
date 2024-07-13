@@ -117,7 +117,197 @@
     "hours": 15,
     "minutes": 10,
     "raceTime": "2024-07-13T14:10:00.000Z",
-    "raceStartTime": "2024-07-13T14:05:00.000Z"
+    "raceStartTime": "2024-07-13T14:05:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@80af2283b1a8c5e0db9a64023e23b44b"
+    },
+    "results": {
+      "Botanical": {
+        "runnerName": {
+          "text": "Botanical"
+        },
+        "prices": [],
+        "bestBack": 6.4,
+        "worstBack": 6.4
+      },
+      "Enfjaar": {
+        "runnerName": {
+          "text": "Enfjaar"
+        },
+        "prices": [],
+        "bestBack": 8.8,
+        "worstBack": 8.8
+      },
+      "Haunted Dream": {
+        "runnerName": {
+          "text": "Haunted Dream"
+        },
+        "prices": [],
+        "bestBack": 9.2,
+        "worstBack": 9
+      },
+      "Epic Poet": {
+        "runnerName": {
+          "text": "Epic Poet"
+        },
+        "prices": [],
+        "bestBack": 8.8,
+        "worstBack": 8.6
+      },
+      "Remaadd": {
+        "runnerName": {
+          "text": "Remaadd"
+        },
+        "prices": [],
+        "bestBack": 13.5,
+        "worstBack": 13
+      },
+      "Liberty Lane": {
+        "runnerName": {
+          "text": "Liberty Lane"
+        },
+        "prices": [],
+        "bestBack": 16.5,
+        "worstBack": 16.5
+      },
+      "Paradias": {
+        "runnerName": {
+          "text": "Paradias"
+        },
+        "prices": [],
+        "bestBack": 25,
+        "worstBack": 24
+      },
+      "Crack Shot": {
+        "runnerName": {
+          "text": "Crack Shot"
+        },
+        "prices": [],
+        "bestBack": 20,
+        "worstBack": 20
+      },
+      "Kingfisher King": {
+        "runnerName": {
+          "text": "Kingfisher King"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 22
+      },
+      "Take Heart": {
+        "runnerName": {
+          "text": "Take Heart"
+        },
+        "prices": [],
+        "bestBack": 25,
+        "worstBack": 25
+      },
+      "Astro King": {
+        "runnerName": {
+          "text": "Astro King"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 25
+      },
+      "Penzance": {
+        "runnerName": {
+          "text": "Penzance"
+        },
+        "prices": [],
+        "bestBack": 29,
+        "worstBack": 28
+      },
+      "Dual Identity": {
+        "runnerName": {
+          "text": "Dual Identity"
+        },
+        "prices": [],
+        "bestBack": 34,
+        "worstBack": 32
+      },
+      "Kihavah": {
+        "runnerName": {
+          "text": "Kihavah"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 50
+      },
+      "Tony Montana": {
+        "runnerName": {
+          "text": "Tony Montana"
+        },
+        "prices": [],
+        "bestBack": 46,
+        "worstBack": 44
+      },
+      "Box To Box": {
+        "runnerName": {
+          "text": "Box To Box"
+        },
+        "prices": [],
+        "bestBack": 44,
+        "worstBack": 42
+      },
+      "Killybegs Warrior": {
+        "runnerName": {
+          "text": "Killybegs Warrior"
+        },
+        "prices": [],
+        "bestBack": 85,
+        "worstBack": 80
+      },
+      "Machete": {
+        "runnerName": {
+          "text": "Machete"
+        },
+        "prices": [],
+        "bestBack": 95,
+        "worstBack": 95
+      },
+      "Euchen Glen": {
+        "runnerName": {
+          "text": "Euchen Glen"
+        },
+        "prices": [],
+        "bestBack": 75,
+        "worstBack": 75
+      },
+      "Loyal Touch": {
+        "runnerName": {
+          "text": "Loyal Touch"
+        },
+        "prices": [],
+        "bestBack": 90,
+        "worstBack": 85
+      },
+      "Scampi": {
+        "runnerName": {
+          "text": "Scampi"
+        },
+        "prices": []
+      },
+      "Terwada": {
+        "runnerName": {
+          "text": "Terwada"
+        },
+        "prices": []
+      },
+      "Marhaba The Champ": {
+        "runnerName": {
+          "text": "Marhaba The Champ"
+        },
+        "prices": []
+      },
+      "Flying Frontier": {
+        "runnerName": {
+          "text": "Flying Frontier"
+        },
+        "prices": []
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230601097",
