@@ -3565,7 +3565,7 @@
         },
         "prices": [],
         "bestBack": 4.6,
-        "worstBack": 2.8,
+        "worstBack": 1.13,
         "startBack": 3.8
       },
       "Original Outlaw": {
@@ -3573,7 +3573,7 @@
           "text": "Original Outlaw"
         },
         "prices": [],
-        "bestBack": 5.7,
+        "bestBack": 1000,
         "worstBack": 2.76,
         "startBack": 4.3
       },
@@ -3582,7 +3582,7 @@
           "text": "Defence Missile"
         },
         "prices": [],
-        "bestBack": 10,
+        "bestBack": 1000,
         "worstBack": 4.5,
         "startBack": 6
       },
@@ -3591,7 +3591,7 @@
           "text": "Canvas"
         },
         "prices": [],
-        "bestBack": 16,
+        "bestBack": 1000,
         "worstBack": 6.4,
         "startBack": 7.4
       },
@@ -3600,7 +3600,7 @@
           "text": "Fernando"
         },
         "prices": [],
-        "bestBack": 25,
+        "bestBack": 1000,
         "worstBack": 10.5,
         "startBack": 16
       },
@@ -3609,7 +3609,7 @@
           "text": "El Madar"
         },
         "prices": [],
-        "bestBack": 40,
+        "bestBack": 1000,
         "worstBack": 5.4,
         "startBack": 27
       },
@@ -3618,7 +3618,7 @@
           "text": "Hawaii Five O"
         },
         "prices": [],
-        "bestBack": 36,
+        "bestBack": 1000,
         "worstBack": 22,
         "startBack": 30
       },
@@ -3627,7 +3627,7 @@
           "text": "Lightening Mann"
         },
         "prices": [],
-        "bestBack": 50,
+        "bestBack": 180,
         "worstBack": 30,
         "startBack": 36
       },
@@ -3636,8 +3636,8 @@
           "text": "Meeghat"
         },
         "prices": [],
-        "bestBack": 34,
-        "worstBack": 10,
+        "bestBack": 1000,
+        "worstBack": 4.3,
         "startBack": 34
       },
       "Tap Dancer": {
@@ -3645,7 +3645,7 @@
           "text": "Tap Dancer"
         },
         "prices": [],
-        "bestBack": 100,
+        "bestBack": 1000,
         "worstBack": 75,
         "startBack": 85
       },
@@ -3654,7 +3654,7 @@
           "text": "Bracklesham Bay"
         },
         "prices": [],
-        "bestBack": 140,
+        "bestBack": 180,
         "worstBack": 70,
         "startBack": 100
       },
@@ -3663,7 +3663,7 @@
           "text": "Laplander"
         },
         "prices": [],
-        "bestBack": 240,
+        "bestBack": 1000,
         "worstBack": 40,
         "startBack": 230
       },
@@ -3672,7 +3672,7 @@
           "text": "Telford"
         },
         "prices": [],
-        "bestBack": 330,
+        "bestBack": 1000,
         "worstBack": 180,
         "startBack": 220
       }
