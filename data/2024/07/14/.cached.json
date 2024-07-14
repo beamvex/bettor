@@ -25,7 +25,7 @@
           "text": "Gambie Tiep"
         },
         "prices": [],
-        "bestBack": 5.2,
+        "bestBack": 5.3,
         "worstBack": 4.8,
         "startBack": 4.9
       },
@@ -43,7 +43,7 @@
           "text": "Fromposttopillar"
         },
         "prices": [],
-        "bestBack": 10,
+        "bestBack": 11.5,
         "worstBack": 9.6,
         "startBack": 9.8
       },
@@ -70,7 +70,7 @@
           "text": "Admirals Sunset"
         },
         "prices": [],
-        "bestBack": 24,
+        "bestBack": 27,
         "worstBack": 18,
         "startBack": 21
       },
@@ -79,7 +79,7 @@
           "text": "Buck Of Maine"
         },
         "prices": [],
-        "bestBack": 24,
+        "bestBack": 27,
         "worstBack": 19,
         "startBack": 20
       },
@@ -89,7 +89,7 @@
         },
         "prices": [],
         "bestBack": 30,
-        "worstBack": 23,
+        "worstBack": 22,
         "startBack": 30
       },
       "Whos The Guvnor": {
@@ -97,7 +97,7 @@
           "text": "Whos The Guvnor"
         },
         "prices": [],
-        "bestBack": 36,
+        "bestBack": 65,
         "worstBack": 27,
         "startBack": 27
       },
@@ -106,7 +106,7 @@
           "text": "Lonimoss Bareliere"
         },
         "prices": [],
-        "bestBack": 95,
+        "bestBack": 110,
         "worstBack": 70,
         "startBack": 85
       },
@@ -124,7 +124,109 @@
     "hours": 14,
     "minutes": 0,
     "raceTime": "2024-07-14T13:00:00.000Z",
-    "raceStartTime": "2024-07-14T12:55:00.000Z"
+    "raceStartTime": "2024-07-14T12:55:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@c7739903709a4624319cca1a62a7a5a1"
+    },
+    "results": {
+      "Eagles Realm": {
+        "runnerName": {
+          "text": "Eagles Realm"
+        },
+        "prices": [],
+        "bestBack": 9.4,
+        "worstBack": 4,
+        "startBack": 5.3
+      },
+      "Queen Of Steel": {
+        "runnerName": {
+          "text": "Queen Of Steel"
+        },
+        "prices": [],
+        "bestBack": 80,
+        "worstBack": 4.3,
+        "startBack": 5.6
+      },
+      "Beholden": {
+        "runnerName": {
+          "text": "Beholden"
+        },
+        "prices": [],
+        "bestBack": 65,
+        "worstBack": 3.7,
+        "startBack": 6
+      },
+      "Pak Army": {
+        "runnerName": {
+          "text": "Pak Army"
+        },
+        "prices": [],
+        "bestBack": 7.4,
+        "worstBack": 1.52,
+        "startBack": 6.2
+      },
+      "Star Legend": {
+        "runnerName": {
+          "text": "Star Legend"
+        },
+        "prices": [],
+        "bestBack": 7.2,
+        "worstBack": 2.9,
+        "startBack": 6.6
+      },
+      "Outback Frontiers": {
+        "runnerName": {
+          "text": "Outback Frontiers"
+        },
+        "prices": [],
+        "bestBack": 38,
+        "worstBack": 12,
+        "startBack": 14.5
+      },
+      "Bathgate": {
+        "runnerName": {
+          "text": "Bathgate"
+        },
+        "prices": [],
+        "bestBack": 48,
+        "worstBack": 13,
+        "startBack": 23
+      },
+      "Just The Man": {
+        "runnerName": {
+          "text": "Just The Man"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 15.5,
+        "startBack": 30
+      },
+      "Fennas Loss": {
+        "runnerName": {
+          "text": "Fennas Loss"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 34,
+        "startBack": 38
+      },
+      "Whitehall Flyer": {
+        "runnerName": {
+          "text": "Whitehall Flyer"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 230,
+        "startBack": 230
+      },
+      "Dragonball Prince": {
+        "runnerName": {
+          "text": "Dragonball Prince"
+        },
+        "prices": []
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622007",
@@ -132,7 +234,127 @@
     "hours": 14,
     "minutes": 15,
     "raceTime": "2024-07-14T13:15:00.000Z",
-    "raceStartTime": "2024-07-14T13:10:00.000Z"
+    "raceStartTime": "2024-07-14T13:10:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@13165ca97754f632a4df7e6b67386c47"
+    },
+    "results": {
+      "Step Out": {
+        "runnerName": {
+          "text": "Step Out"
+        },
+        "prices": [],
+        "bestBack": 260,
+        "worstBack": 1.2,
+        "startBack": 1.88
+      },
+      "Backdoorflush": {
+        "runnerName": {
+          "text": "Backdoorflush"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 2,
+        "startBack": 6
+      },
+      "Lady Mendoza": {
+        "runnerName": {
+          "text": "Lady Mendoza"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 3.15,
+        "startBack": 6.8
+      },
+      "Kandor": {
+        "runnerName": {
+          "text": "Kandor"
+        },
+        "prices": [],
+        "bestBack": 17,
+        "worstBack": 2.72,
+        "startBack": 16
+      },
+      "Pop The Question": {
+        "runnerName": {
+          "text": "Pop The Question"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 22,
+        "startBack": 26
+      },
+      "Yakaleo": {
+        "runnerName": {
+          "text": "Yakaleo"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 23,
+        "startBack": 42
+      },
+      "Perfect Arch": {
+        "runnerName": {
+          "text": "Perfect Arch"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 12,
+        "startBack": 40
+      },
+      "Kimjoy": {
+        "runnerName": {
+          "text": "Kimjoy"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 10,
+        "startBack": 80
+      },
+      "You Will Be Found": {
+        "runnerName": {
+          "text": "You Will Be Found"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 100,
+        "startBack": 130
+      },
+      "Away She Goes": {
+        "runnerName": {
+          "text": "Away She Goes"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 30,
+        "startBack": 160
+      },
+      "Wee Vee": {
+        "runnerName": {
+          "text": "Wee Vee"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 170,
+        "startBack": 400
+      },
+      "Apples Destiny": {
+        "runnerName": {
+          "text": "Apples Destiny"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 1000,
+        "startBack": 1000
+      },
+      "Peekaboo Paddy": {
+        "runnerName": {
+          "text": "Peekaboo Paddy"
+        },
+        "prices": []
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622053",
@@ -148,7 +370,76 @@
     "hours": 14,
     "minutes": 45,
     "raceTime": "2024-07-14T13:45:00.000Z",
-    "raceStartTime": "2024-07-14T13:40:00.000Z"
+    "raceStartTime": "2024-07-14T13:40:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@9bc68e441595652e5c7b2808696900e8"
+    },
+    "results": {
+      "Tonto Foley": {
+        "runnerName": {
+          "text": "Tonto Foley"
+        },
+        "prices": [],
+        "bestBack": 4.4,
+        "worstBack": 1.15,
+        "startBack": 3.6
+      },
+      "Tessy Lad": {
+        "runnerName": {
+          "text": "Tessy Lad"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 3.5,
+        "startBack": 3.8
+      },
+      "Garde Des Champs": {
+        "runnerName": {
+          "text": "Garde Des Champs"
+        },
+        "prices": [],
+        "bestBack": 21,
+        "worstBack": 1.58,
+        "startBack": 6.6
+      },
+      "Contre Ordre": {
+        "runnerName": {
+          "text": "Contre Ordre"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 5.1,
+        "startBack": 9.4
+      },
+      "Bix Beiderbecke": {
+        "runnerName": {
+          "text": "Bix Beiderbecke"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 4,
+        "startBack": 11.5
+      },
+      "Malpas": {
+        "runnerName": {
+          "text": "Malpas"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 4.8,
+        "startBack": 13
+      },
+      "Sword Of Fate": {
+        "runnerName": {
+          "text": "Sword Of Fate"
+        },
+        "prices": [],
+        "bestBack": 25,
+        "worstBack": 4.9,
+        "startBack": 20
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622060",
