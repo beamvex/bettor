@@ -157,7 +157,8 @@ export const playRace = async (
         runner.startBack = Number(backPrice);
       }
 
-      const spdiff = runner.startBack - Number(backPrice);
+      const spdiff = Number(backPrice) - runner.startBack;
+      const spbest = runner.bestBack - runner.startBack;
 
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totelPercent += backPercent;
@@ -183,6 +184,7 @@ export const playRace = async (
       const formattedWorstPrice = c.red(String(runner.worstBack).padStart(10));
 
       const formattedSpDiff = String(spdiff.toFixed(2)).padStart(10);
+      const formattedSpBest = String(spbest.toFixed(2)).padStart(10);
 
       process.stdout.write(c.underline(formattedBackPrice));
       process.stdout.write(c.underline(formattedBackPct));
@@ -196,6 +198,11 @@ export const playRace = async (
         process.stdout.write(c.underline(c.greenBright(formattedSpDiff)));
       } else {
         process.stdout.write(c.underline(c.redBright(formattedSpDiff)));
+      }
+      if (spbest > 0) {
+        process.stdout.write(c.underline(c.greenBright(formattedSpBest)));
+      } else {
+        process.stdout.write(c.underline(c.redBright(formattedSpBest)));
       }
     }
 

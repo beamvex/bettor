@@ -8,7 +8,7 @@
     "raceStartTime": "2024-07-14T12:25:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@f1e5eef81fa7cc3457b8f5529a300ce5"
+      "_guid": "page@d8a94a013f08463ef8486091f1eb0e8a"
     },
     "results": {
       "Conceal": {
@@ -16,7 +16,7 @@
           "text": "Conceal"
         },
         "prices": [],
-        "bestBack": 4.9,
+        "bestBack": 5.8,
         "worstBack": 4.8,
         "startBack": 4.8
       },
@@ -26,7 +26,7 @@
         },
         "prices": [],
         "bestBack": 5,
-        "worstBack": 4.9,
+        "worstBack": 4.8,
         "startBack": 4.9
       },
       "Mystic Man": {
@@ -35,7 +35,7 @@
         },
         "prices": [],
         "bestBack": 5.2,
-        "worstBack": 5,
+        "worstBack": 4.6,
         "startBack": 5
       },
       "Fromposttopillar": {
@@ -43,7 +43,7 @@
           "text": "Fromposttopillar"
         },
         "prices": [],
-        "bestBack": 9.8,
+        "bestBack": 10,
         "worstBack": 9.6,
         "startBack": 9.8
       },
@@ -52,7 +52,7 @@
           "text": "Blaze A Trail"
         },
         "prices": [],
-        "bestBack": 12.5,
+        "bestBack": 14.5,
         "worstBack": 11.5,
         "startBack": 12
       },
@@ -62,7 +62,7 @@
         },
         "prices": [],
         "bestBack": 13.5,
-        "worstBack": 12.5,
+        "worstBack": 11.5,
         "startBack": 13
       },
       "Admirals Sunset": {
@@ -79,7 +79,7 @@
           "text": "Buck Of Maine"
         },
         "prices": [],
-        "bestBack": 22,
+        "bestBack": 23,
         "worstBack": 19,
         "startBack": 20
       },
@@ -107,7 +107,7 @@
         },
         "prices": [],
         "bestBack": 90,
-        "worstBack": 80,
+        "worstBack": 75,
         "startBack": 85
       },
       "Floating Rock": {
