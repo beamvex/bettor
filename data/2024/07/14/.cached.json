@@ -8,7 +8,7 @@
     "raceStartTime": "2024-07-14T12:25:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@d8a94a013f08463ef8486091f1eb0e8a"
+      "_guid": "page@b8a57eec599da36ed381ba66e2c9e0d8"
     },
     "results": {
       "Conceal": {
@@ -16,7 +16,7 @@
           "text": "Conceal"
         },
         "prices": [],
-        "bestBack": 5.8,
+        "bestBack": 6,
         "worstBack": 4.8,
         "startBack": 4.8
       },
@@ -25,7 +25,7 @@
           "text": "Gambie Tiep"
         },
         "prices": [],
-        "bestBack": 5,
+        "bestBack": 5.2,
         "worstBack": 4.8,
         "startBack": 4.9
       },
@@ -35,7 +35,7 @@
         },
         "prices": [],
         "bestBack": 5.2,
-        "worstBack": 4.6,
+        "worstBack": 4.2,
         "startBack": 5
       },
       "Fromposttopillar": {
@@ -62,7 +62,7 @@
         },
         "prices": [],
         "bestBack": 13.5,
-        "worstBack": 11.5,
+        "worstBack": 11,
         "startBack": 13
       },
       "Admirals Sunset": {
@@ -70,7 +70,7 @@
           "text": "Admirals Sunset"
         },
         "prices": [],
-        "bestBack": 22,
+        "bestBack": 24,
         "worstBack": 18,
         "startBack": 21
       },
@@ -79,7 +79,7 @@
           "text": "Buck Of Maine"
         },
         "prices": [],
-        "bestBack": 23,
+        "bestBack": 24,
         "worstBack": 19,
         "startBack": 20
       },
@@ -89,7 +89,7 @@
         },
         "prices": [],
         "bestBack": 30,
-        "worstBack": 27,
+        "worstBack": 23,
         "startBack": 30
       },
       "Whos The Guvnor": {
@@ -106,8 +106,8 @@
           "text": "Lonimoss Bareliere"
         },
         "prices": [],
-        "bestBack": 90,
-        "worstBack": 75,
+        "bestBack": 95,
+        "worstBack": 70,
         "startBack": 85
       },
       "Floating Rock": {
