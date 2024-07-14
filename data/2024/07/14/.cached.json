@@ -1,0 +1,225 @@
+[
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622040",
+    "text": "13:30 ",
+    "hours": 13,
+    "minutes": 30,
+    "raceTime": "2024-07-14T12:30:00.000Z",
+    "raceStartTime": "2024-07-14T12:25:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@f1e5eef81fa7cc3457b8f5529a300ce5"
+    },
+    "results": {
+      "Conceal": {
+        "runnerName": {
+          "text": "Conceal"
+        },
+        "prices": [],
+        "bestBack": 4.9,
+        "worstBack": 4.8,
+        "startBack": 4.8
+      },
+      "Gambie Tiep": {
+        "runnerName": {
+          "text": "Gambie Tiep"
+        },
+        "prices": [],
+        "bestBack": 5,
+        "worstBack": 4.9,
+        "startBack": 4.9
+      },
+      "Mystic Man": {
+        "runnerName": {
+          "text": "Mystic Man"
+        },
+        "prices": [],
+        "bestBack": 5.2,
+        "worstBack": 5,
+        "startBack": 5
+      },
+      "Fromposttopillar": {
+        "runnerName": {
+          "text": "Fromposttopillar"
+        },
+        "prices": [],
+        "bestBack": 9.8,
+        "worstBack": 9.6,
+        "startBack": 9.8
+      },
+      "Blaze A Trail": {
+        "runnerName": {
+          "text": "Blaze A Trail"
+        },
+        "prices": [],
+        "bestBack": 12.5,
+        "worstBack": 11.5,
+        "startBack": 12
+      },
+      "Go Fox": {
+        "runnerName": {
+          "text": "Go Fox"
+        },
+        "prices": [],
+        "bestBack": 13.5,
+        "worstBack": 12.5,
+        "startBack": 13
+      },
+      "Admirals Sunset": {
+        "runnerName": {
+          "text": "Admirals Sunset"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 18,
+        "startBack": 21
+      },
+      "Buck Of Maine": {
+        "runnerName": {
+          "text": "Buck Of Maine"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 19.5,
+        "startBack": 20
+      },
+      "Invincible Wish": {
+        "runnerName": {
+          "text": "Invincible Wish"
+        },
+        "prices": [],
+        "bestBack": 30,
+        "worstBack": 27,
+        "startBack": 30
+      },
+      "Whos The Guvnor": {
+        "runnerName": {
+          "text": "Whos The Guvnor"
+        },
+        "prices": [],
+        "bestBack": 34,
+        "worstBack": 27,
+        "startBack": 27
+      },
+      "Lonimoss Bareliere": {
+        "runnerName": {
+          "text": "Lonimoss Bareliere"
+        },
+        "prices": [],
+        "bestBack": 90,
+        "worstBack": 80,
+        "startBack": 85
+      },
+      "Floating Rock": {
+        "runnerName": {
+          "text": "Floating Rock"
+        },
+        "prices": []
+      }
+    }
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622047",
+    "text": "14:00 ",
+    "hours": 14,
+    "minutes": 0,
+    "raceTime": "2024-07-14T13:00:00.000Z",
+    "raceStartTime": "2024-07-14T12:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622007",
+    "text": "14:15 ",
+    "hours": 14,
+    "minutes": 15,
+    "raceTime": "2024-07-14T13:15:00.000Z",
+    "raceStartTime": "2024-07-14T13:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622053",
+    "text": "14:30 ",
+    "hours": 14,
+    "minutes": 30,
+    "raceTime": "2024-07-14T13:30:00.000Z",
+    "raceStartTime": "2024-07-14T13:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622000",
+    "text": "14:45 ",
+    "hours": 14,
+    "minutes": 45,
+    "raceTime": "2024-07-14T13:45:00.000Z",
+    "raceStartTime": "2024-07-14T13:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622060",
+    "text": "15:00 ",
+    "hours": 15,
+    "minutes": 0,
+    "raceTime": "2024-07-14T14:00:00.000Z",
+    "raceStartTime": "2024-07-14T13:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622014",
+    "text": "15:15 ",
+    "hours": 15,
+    "minutes": 15,
+    "raceTime": "2024-07-14T14:15:00.000Z",
+    "raceStartTime": "2024-07-14T14:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622067",
+    "text": "15:30 ",
+    "hours": 15,
+    "minutes": 30,
+    "raceTime": "2024-07-14T14:30:00.000Z",
+    "raceStartTime": "2024-07-14T14:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622020",
+    "text": "15:45 ",
+    "hours": 15,
+    "minutes": 45,
+    "raceTime": "2024-07-14T14:45:00.000Z",
+    "raceStartTime": "2024-07-14T14:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622074",
+    "text": "16:00 ",
+    "hours": 16,
+    "minutes": 0,
+    "raceTime": "2024-07-14T15:00:00.000Z",
+    "raceStartTime": "2024-07-14T14:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622027",
+    "text": "16:15 ",
+    "hours": 16,
+    "minutes": 15,
+    "raceTime": "2024-07-14T15:15:00.000Z",
+    "raceStartTime": "2024-07-14T15:10:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622081",
+    "text": "16:30 ",
+    "hours": 16,
+    "minutes": 30,
+    "raceTime": "2024-07-14T15:30:00.000Z",
+    "raceStartTime": "2024-07-14T15:25:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622033",
+    "text": "16:45 ",
+    "hours": 16,
+    "minutes": 45,
+    "raceTime": "2024-07-14T15:45:00.000Z",
+    "raceStartTime": "2024-07-14T15:40:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230622087",
+    "text": "17:00 ",
+    "hours": 17,
+    "minutes": 0,
+    "raceTime": "2024-07-14T16:00:00.000Z",
+    "raceStartTime": "2024-07-14T15:55:00.000Z"
+  }
+]
