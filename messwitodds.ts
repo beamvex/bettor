@@ -55,16 +55,32 @@ const totalit = (odds) => {
   return total;
 };
 
-for (let i = 0; i < odds.length; i++) {
-  const copiedArray = odds.slice();
-  let found = false;
-  for (let j = odds[i]; j < 1000.01; j += 0.1) {
-    copiedArray[i] = j;
-    if (totalit(copiedArray) < 97) {
-      console.log(odds[i], j);
-      found = true;
-      break;
+const mess = () => {
+  for (let i = 0; i < odds.length; i++) {
+    const copiedArray = odds.slice();
+    let found = false;
+    for (let j = odds[i]; j < 1000.01; j += 0.1) {
+      copiedArray[i] = j;
+      if (totalit(copiedArray) < 97) {
+        console.log(odds[i], j);
+        found = true;
+        break;
+      }
     }
+    if (!found) console.log(odds[i], 1000);
   }
-  if (!found) console.log(odds[i], 1000);
-}
+};
+
+var mxFr1 = new Intl.NumberFormat("en", { maximumFractionDigits: 2 });
+
+var newLine = 0;
+
+sequence.map((e) => {
+  process.stdout.write(mxFr1.format(e).padStart(10));
+  process.stdout.write(mxFr1.format(100 / e).padStart(10));
+  process.stdout.write("%");
+  newLine++;
+  if (newLine % 10 === 0) {
+    process.stdout.write("\r\n");
+  }
+});

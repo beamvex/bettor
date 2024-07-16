@@ -37,7 +37,7 @@ const mainFunc = async () => {
 
   const browser = await launchBrowser();
 
-  const page = browser.pages()[0];
+  const page = browser.pages()[0] ?? (await browser.newPage());
 
   let races = readJsonFileSync(basePath + "/.cached.json");
 

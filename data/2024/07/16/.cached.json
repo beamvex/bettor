@@ -1,0 +1,391 @@
+[
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230700891",
+    "text": " 20:00 ",
+    "hours": 20,
+    "minutes": 0,
+    "raceTime": "2024-07-16T19:00:00.000Z",
+    "raceStartTime": "2024-07-16T18:55:00.000Z"
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230701249",
+    "text": "20:15 ",
+    "hours": 20,
+    "minutes": 15,
+    "raceTime": "2024-07-16T19:15:00.000Z",
+    "raceStartTime": "2024-07-16T19:10:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@b475a185191feef17bd1b40c4b261cb0"
+    },
+    "results": {
+      "The Banger Doyle": {
+        "runnerName": {
+          "text": "The Banger Doyle"
+        },
+        "prices": [],
+        "bestBack": 2,
+        "worstBack": 1.9,
+        "startBack": 1.9
+      },
+      "Mordor": {
+        "runnerName": {
+          "text": "Mordor"
+        },
+        "prices": [],
+        "bestBack": 6.8,
+        "worstBack": 6.2,
+        "startBack": 6.8
+      },
+      "Beauforts Storm": {
+        "runnerName": {
+          "text": "Beauforts Storm"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 10,
+        "startBack": 10.5
+      },
+      "Nelson Muntz": {
+        "runnerName": {
+          "text": "Nelson Muntz"
+        },
+        "prices": [],
+        "bestBack": 13.5,
+        "worstBack": 11.5,
+        "startBack": 13.5
+      },
+      "Benjis Benefit": {
+        "runnerName": {
+          "text": "Benjis Benefit"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 10.5,
+        "startBack": 10.5
+      },
+      "Soldier Solid": {
+        "runnerName": {
+          "text": "Soldier Solid"
+        },
+        "prices": [],
+        "bestBack": 23,
+        "worstBack": 19,
+        "startBack": 19
+      },
+      "Pat Coyne": {
+        "runnerName": {
+          "text": "Pat Coyne"
+        },
+        "prices": [],
+        "bestBack": 75,
+        "worstBack": 55,
+        "startBack": 60
+      },
+      "Born By The Sea": {
+        "runnerName": {
+          "text": "Born By The Sea"
+        },
+        "prices": [],
+        "bestBack": 85,
+        "worstBack": 55,
+        "startBack": 70
+      },
+      "Dunvegan": {
+        "runnerName": {
+          "text": "Dunvegan"
+        },
+        "prices": []
+      },
+      "Rio Doce": {
+        "runnerName": {
+          "text": "Rio Doce"
+        },
+        "prices": []
+      },
+      "Plains Indian": {
+        "runnerName": {
+          "text": "Plains Indian"
+        },
+        "prices": []
+      },
+      "Toto Too": {
+        "runnerName": {
+          "text": "Toto Too"
+        },
+        "prices": []
+      },
+      "Pinkerton": {
+        "runnerName": {
+          "text": "Pinkerton"
+        },
+        "prices": []
+      },
+      "Cast A Spell": {
+        "runnerName": {
+          "text": "Cast A Spell"
+        },
+        "prices": []
+      },
+      "Good World": {
+        "runnerName": {
+          "text": "Good World"
+        },
+        "prices": []
+      }
+    }
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230700897",
+    "text": "20:30 ",
+    "hours": 20,
+    "minutes": 30,
+    "raceTime": "2024-07-16T19:30:00.000Z",
+    "raceStartTime": "2024-07-16T19:25:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@e08dd17723f218e80cd6c9666f40d4c4"
+    },
+    "results": {
+      "Surrey Belle": {
+        "runnerName": {
+          "text": "Surrey Belle"
+        },
+        "prices": [],
+        "bestBack": 4.9,
+        "worstBack": 4.4,
+        "startBack": 4.9
+      },
+      "Wannabe Brave": {
+        "runnerName": {
+          "text": "Wannabe Brave"
+        },
+        "prices": [],
+        "bestBack": 7.2,
+        "worstBack": 6.8,
+        "startBack": 6.8
+      },
+      "Grand Duchess Olga": {
+        "runnerName": {
+          "text": "Grand Duchess Olga"
+        },
+        "prices": [],
+        "bestBack": 8,
+        "worstBack": 7.6,
+        "startBack": 7.8
+      },
+      "Solid Silver": {
+        "runnerName": {
+          "text": "Solid Silver"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 7.4,
+        "startBack": 7.6
+      },
+      "Myriad": {
+        "runnerName": {
+          "text": "Myriad"
+        },
+        "prices": [],
+        "bestBack": 8.8,
+        "worstBack": 8.2,
+        "startBack": 8.4
+      },
+      "Pons Aelius": {
+        "runnerName": {
+          "text": "Pons Aelius"
+        },
+        "prices": [],
+        "bestBack": 11.5,
+        "worstBack": 9.6,
+        "startBack": 9.6
+      },
+      "Doublethetrouble": {
+        "runnerName": {
+          "text": "Doublethetrouble"
+        },
+        "prices": [],
+        "bestBack": 11.5,
+        "worstBack": 11,
+        "startBack": 11.5
+      },
+      "I Doubt That": {
+        "runnerName": {
+          "text": "I Doubt That"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 21,
+        "startBack": 21
+      },
+      "Highland Frolic": {
+        "runnerName": {
+          "text": "Highland Frolic"
+        },
+        "prices": [],
+        "bestBack": 32,
+        "worstBack": 27,
+        "startBack": 32
+      },
+      "Smith": {
+        "runnerName": {
+          "text": "Smith"
+        },
+        "prices": [],
+        "bestBack": 65,
+        "worstBack": 55,
+        "startBack": 60
+      },
+      "Imphal": {
+        "runnerName": {
+          "text": "Imphal"
+        },
+        "prices": [],
+        "bestBack": 500,
+        "worstBack": 200,
+        "startBack": 200
+      }
+    }
+  },
+  {
+    "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230700903",
+    "text": "21:00 ",
+    "hours": 21,
+    "minutes": 0,
+    "raceTime": "2024-07-16T20:00:00.000Z",
+    "raceStartTime": "2024-07-16T19:55:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@c6d692a25f14170a86f74dac7bc151c1"
+    },
+    "results": {
+      "Red Dwarf": {
+        "runnerName": {
+          "text": "Red Dwarf"
+        },
+        "prices": [],
+        "bestBack": 5.1,
+        "worstBack": 5,
+        "startBack": 5.1
+      },
+      "Chico Dulce": {
+        "runnerName": {
+          "text": "Chico Dulce"
+        },
+        "prices": [],
+        "bestBack": 6.2,
+        "worstBack": 6.2,
+        "startBack": 6.2
+      },
+      "Churchill Rose": {
+        "runnerName": {
+          "text": "Churchill Rose"
+        },
+        "prices": [],
+        "bestBack": 8.8,
+        "worstBack": 8.4,
+        "startBack": 8.8
+      },
+      "Private Bryan": {
+        "runnerName": {
+          "text": "Private Bryan"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 10.5,
+        "startBack": 11
+      },
+      "Yaas": {
+        "runnerName": {
+          "text": "Yaas"
+        },
+        "prices": [],
+        "bestBack": 13,
+        "worstBack": 12,
+        "startBack": 12.5
+      },
+      "Gilbert": {
+        "runnerName": {
+          "text": "Gilbert"
+        },
+        "prices": [],
+        "bestBack": 12.5,
+        "worstBack": 12.5,
+        "startBack": 12.5
+      },
+      "Bond Spirit": {
+        "runnerName": {
+          "text": "Bond Spirit"
+        },
+        "prices": [],
+        "bestBack": 13.5,
+        "worstBack": 12.5,
+        "startBack": 12.5
+      },
+      "Dillydingdillydong": {
+        "runnerName": {
+          "text": "Dillydingdillydong"
+        },
+        "prices": [],
+        "bestBack": 15,
+        "worstBack": 13.5,
+        "startBack": 14
+      },
+      "Mccann The Man": {
+        "runnerName": {
+          "text": "Mccann The Man"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 24,
+        "startBack": 24
+      },
+      "Remonstrate": {
+        "runnerName": {
+          "text": "Remonstrate"
+        },
+        "prices": [],
+        "bestBack": 44,
+        "worstBack": 40,
+        "startBack": 40
+      },
+      "Asense": {
+        "runnerName": {
+          "text": "Asense"
+        },
+        "prices": [],
+        "bestBack": 40,
+        "worstBack": 40,
+        "startBack": 40
+      },
+      "Roman Tempest": {
+        "runnerName": {
+          "text": "Roman Tempest"
+        },
+        "prices": [],
+        "bestBack": 48,
+        "worstBack": 44,
+        "startBack": 44
+      },
+      "Jailbird": {
+        "runnerName": {
+          "text": "Jailbird"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 48,
+        "startBack": 48
+      },
+      "Avarice": {
+        "runnerName": {
+          "text": "Avarice"
+        },
+        "prices": [],
+        "bestBack": 70,
+        "worstBack": 55,
+        "startBack": 55
+      }
+    }
+  }
+]
