@@ -16,19 +16,6 @@ import { statusBar } from "./statusbar";
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
 
-const getNextRace = (
-  races: IRaceTime[],
-  startTime: Date
-): IRaceTime | undefined => {
-  const nextRace = races.filter((e) => {
-    if (e.raceStartTime && e.raceStartTime.getTime() > startTime.getTime()) {
-      return true;
-    }
-  });
-
-  return nextRace.length > 0 ? nextRace[0] : undefined;
-};
-
 const getRacesToMonitor = (
   races: IRaceTime[],
   startTime: Date
@@ -37,9 +24,10 @@ const getRacesToMonitor = (
     if (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
-      e.raceTime.getTime() > startTime.getTime() &&
+      e.raceTime.getTime() > addMinutes(startTime, -30).getTime() &&
       e.raceTime.getTime() < addMinutes(startTime, 30).getTime()
     ) {
+      e.page = undefined;
       return true;
     }
   });
@@ -93,6 +81,10 @@ const mainFunc = async () => {
         console.log(c.bgWhiteBright(race.text), c.blue(c.underline(race.href)));
       });
 
+      browser.pages().map((tab) => {
+        console.log(tab.url());
+      });
+
       m = 0;
     }
 
@@ -101,9 +93,9 @@ const mainFunc = async () => {
       i++;
 
       if (i > 5) {
-        await playRace(browser, nextRace);
+        //await playRace(browser, nextRace);
         // save state
-        writeJsonFileSync(basePath + "/.cached.json", races);
+        //writeJsonFileSync(basePath + "/.cached.json", races);
         i = 0;
       }
       /*
@@ -119,11 +111,10 @@ const mainFunc = async () => {
     }
 
     if (!nextRace) {
-      statusBar(`\t\t${c.redBright("No more races!")}`);
-      return false;
+      nextRace = { text: "none", href: "none", raceTime: now };
     }
 
-    const remainTime = getRemainTime(nextRace.raceStartTime, now);
+    const remainTime = getRemainTime(nextRace.raceTime, now);
     statusBar(
       `\t\tWaiting...\t${c.redBright(getTimeString(now))}\tNext Race: ${c.green(
         nextRace.text
