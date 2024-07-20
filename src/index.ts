@@ -4,6 +4,7 @@ import { launchBrowser } from "./browser";
 import { mainLooper } from "./looper";
 import { getRaces } from "./getraces";
 import {
+  addMinutes,
   createNestedFoldersByDate,
   getRemainTime,
   getTimeString,
@@ -28,6 +29,24 @@ const getNextRace = (
   return nextRace.length > 0 ? nextRace[0] : undefined;
 };
 
+const getRacesToMonitor = (
+  races: IRaceTime[],
+  startTime: Date
+): IRaceTime[] | undefined => {
+  const nextRace = races.filter((e) => {
+    if (
+      (!e.status || (e.status && e.status.trim() !== "Closed")) &&
+      e.raceTime &&
+      e.raceTime.getTime() > startTime.getTime() &&
+      e.raceTime.getTime() < addMinutes(startTime, 30).getTime()
+    ) {
+      return true;
+    }
+  });
+
+  return nextRace;
+};
+
 const mainFunc = async () => {
   let now = new Date();
 
@@ -47,7 +66,7 @@ const mainFunc = async () => {
     writeJsonFileSync(basePath + "/.cached.json", races);
   }
 
-  let nextRace = races[0]; //getNextRace(races, now);
+  let nextRace; // = getNextRace(races, now);
 
   if (nextRace) {
     nextRace.page = page;
@@ -56,9 +75,26 @@ const mainFunc = async () => {
   }
 
   let i = 0;
+  let m = 0;
 
   await mainLooper(async (): Promise<boolean> => {
     now = new Date();
+
+    const monitor = getRacesToMonitor(races, now);
+
+    m++;
+
+    if (m > 5) {
+      process.stdout.write(ansiEscapes.cursorTo(0, 0));
+
+      process.stdout.write(ansiEscapes.eraseLine);
+
+      monitor.map((race) => {
+        console.log(c.bgWhiteBright(race.text), c.blue(c.underline(race.href)));
+      });
+
+      m = 0;
+    }
 
     if (nextRace) {
       nextRace.page = page;

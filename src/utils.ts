@@ -158,3 +158,7 @@ export function findIndexDifference(num1: number, num2: number): number {
 
   return Math.abs(index1 - index2);
 }
+
+export const addMinutes = (date: Date, minutes: number): Date => {
+  return new Date(date.getTime() + minutes * 60000);
+};
