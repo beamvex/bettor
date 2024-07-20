@@ -8,7 +8,7 @@
     "raceStartTime": "2024-07-20T12:25:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@2758da05f10b952cce8a9c6e4888ffcf"
+      "_guid": "page@63d0e2da870dd01f711b257a4baf4282"
     },
     "results": {
       "Currawood": {
@@ -16,7 +16,7 @@
           "text": "Currawood"
         },
         "prices": [],
-        "bestBack": 2.8,
+        "bestBack": 2.84,
         "worstBack": 2.74,
         "startBack": 2.74
       },
@@ -25,7 +25,7 @@
           "text": "Dakota Blue"
         },
         "prices": [],
-        "bestBack": 7.2,
+        "bestBack": 7.4,
         "worstBack": 6.8,
         "startBack": 6.8
       },
@@ -35,7 +35,7 @@
         },
         "prices": [],
         "bestBack": 2.76,
-        "worstBack": 2.74,
+        "worstBack": 2.56,
         "startBack": 2.74
       },
       "The Lion In Winter": {

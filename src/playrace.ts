@@ -130,6 +130,7 @@ export const playRace = async (
 
   process.stdout.write(c.bgYellowBright(c.bold("SP Diff".padEnd(10))));
   process.stdout.write(c.bgWhiteBright(c.bold("SP Best".padEnd(10))));
+  process.stdout.write(c.bgYellow(c.bold("Sigma".padEnd(10))));
   process.stdout.write(c.bgGreen(c.bold("SP Sigma".padEnd(10))));
 
   process.stdout.write("\r\n");
@@ -174,6 +175,8 @@ export const playRace = async (
         runner.startBack
       );
 
+      const sigma = findIndexDifference(Number(backPrice), runner.startBack);
+
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totelPercent += backPercent;
       const backPct = String(backPercent.toFixed(2));
@@ -206,6 +209,8 @@ export const playRace = async (
       const formattedSpBest = String(spbest.toFixed(2)).padStart(10);
       const formattedspbestSigma = String(spbestSigma.toFixed(0)).padStart(10);
 
+      const formattedSigma = String(sigma.toFixed(0)).padStart(10);
+
       process.stdout.write(c.underline(formattedBackPrice));
       process.stdout.write(c.underline(formattedBackPct));
       process.stdout.write(c.underline(formattedDiff));
@@ -224,6 +229,11 @@ export const playRace = async (
         process.stdout.write(c.underline(c.greenBright(formattedSpBest)));
       } else {
         process.stdout.write(c.underline(c.redBright(formattedSpBest)));
+      }
+      if (sigma > 0) {
+        process.stdout.write(c.underline(c.greenBright(formattedSigma)));
+      } else {
+        process.stdout.write(c.underline(c.redBright(formattedSigma)));
       }
       if (spbestSigma > 0) {
         process.stdout.write(c.underline(c.greenBright(formattedspbestSigma)));
