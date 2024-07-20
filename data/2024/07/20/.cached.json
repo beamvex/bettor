@@ -8,7 +8,7 @@
     "raceStartTime": "2024-07-20T12:25:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@63d0e2da870dd01f711b257a4baf4282"
+      "_guid": "page@aab62c489dc3fc0e87db8171b76a1bfa"
     },
     "results": {
       "Currawood": {
@@ -16,7 +16,7 @@
           "text": "Currawood"
         },
         "prices": [],
-        "bestBack": 2.84,
+        "bestBack": 2.92,
         "worstBack": 2.74,
         "startBack": 2.74
       },
@@ -35,7 +35,7 @@
         },
         "prices": [],
         "bestBack": 2.76,
-        "worstBack": 2.56,
+        "worstBack": 2.44,
         "startBack": 2.74
       },
       "The Lion In Winter": {
@@ -43,7 +43,7 @@
           "text": "The Lion In Winter"
         },
         "prices": [],
-        "bestBack": 14,
+        "bestBack": 15.5,
         "worstBack": 10,
         "startBack": 11.5
       },
@@ -61,7 +61,7 @@
           "text": "Nyman"
         },
         "prices": [],
-        "bestBack": 27,
+        "bestBack": 30,
         "worstBack": 21,
         "startBack": 22
       },
@@ -70,7 +70,7 @@
           "text": "High Favour"
         },
         "prices": [],
-        "bestBack": 55,
+        "bestBack": 75,
         "worstBack": 46,
         "startBack": 46
       },
@@ -106,7 +106,7 @@
           "text": "Tiger Kitten"
         },
         "prices": [],
-        "bestBack": 65,
+        "bestBack": 140,
         "worstBack": 18.5,
         "startBack": 18.5
       },
