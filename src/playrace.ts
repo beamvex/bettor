@@ -47,11 +47,31 @@ export const playRace = async (
 
   //page1.goto(race.href);
 
-  await page1.locator("ours-price-button").first().waitFor();
+  try {
+    await page1.locator("ours-price-button").first().waitFor({ timeout: 5 });
+  } catch (e) {
+    // dont care
+  }
 
   const name = await page1.locator("span.venue-name").evaluate((e) => {
     return e.textContent;
   });
+
+  const status = await page1.locator("div.market-status").evaluate((e) => {
+    return e.textContent;
+  });
+
+  let winner = "";
+
+  if (status.trim() === "Closed") {
+    winner = await page1
+      .locator("tr.runner-line.winner-runner h3")
+      .evaluate((e) => {
+        return e.textContent;
+      });
+  } else {
+    winner = "None Yet";
+  }
 
   const runners = await page1.locator(`tr.runner-line`).all();
 
@@ -112,7 +132,9 @@ export const playRace = async (
 
   process.stdout.write(eraseLine);
   process.stdout.write(
-    c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(140)))) + "\r\n"
+    c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(125)))) +
+      c.bgGreenBright(c.bold(status.padEnd(10))) +
+      "\r\n"
   );
 
   process.stdout.write(eraseLine + "\n\r");
@@ -151,6 +173,12 @@ export const playRace = async (
 
     process.stdout.write(eraseLine);
     process.stdout.write(c.whiteBright(c.underline(runnerName.padEnd(20))));
+
+    if (winner === runnerName) {
+      process.stdout.write(
+        c.whiteBright(c.underline("************ WINNER ************"))
+      );
+    }
 
     const backPrice = e.prices[2]?.prices.price;
 
@@ -258,10 +286,12 @@ export const playRace = async (
   process.stdout.write(c.magenta(startTotalPercent.toFixed(2).padStart(8)));
   process.stdout.write(c.magenta("%").padEnd(30));
 
-  process.stdout.write("\n\r");
+  process.stdout.write(winner + "\n\r");
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");
+
+  race.status = status;
 
   return output;
 };

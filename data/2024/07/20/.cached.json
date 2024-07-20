@@ -8,7 +8,7 @@
     "raceStartTime": "2024-07-20T12:25:00.000Z",
     "page": {
       "_type": "Page",
-      "_guid": "page@aab62c489dc3fc0e87db8171b76a1bfa"
+      "_guid": "page@e544ea252aa54409f5bea8a1892cff80"
     },
     "results": {
       "Currawood": {
@@ -16,8 +16,8 @@
           "text": "Currawood"
         },
         "prices": [],
-        "bestBack": 2.92,
-        "worstBack": 2.74,
+        "bestBack": 1000,
+        "worstBack": 2,
         "startBack": 2.74
       },
       "Dakota Blue": {
@@ -25,8 +25,8 @@
           "text": "Dakota Blue"
         },
         "prices": [],
-        "bestBack": 7.4,
-        "worstBack": 6.8,
+        "bestBack": 1000,
+        "worstBack": 2.66,
         "startBack": 6.8
       },
       "Ides Of March": {
@@ -34,8 +34,8 @@
           "text": "Ides Of March"
         },
         "prices": [],
-        "bestBack": 2.76,
-        "worstBack": 2.44,
+        "bestBack": 1000,
+        "worstBack": 1.16,
         "startBack": 2.74
       },
       "The Lion In Winter": {
@@ -43,8 +43,8 @@
           "text": "The Lion In Winter"
         },
         "prices": [],
-        "bestBack": 15.5,
-        "worstBack": 10,
+        "bestBack": 29,
+        "worstBack": 8.2,
         "startBack": 11.5
       },
       "Political Power": {
@@ -52,8 +52,8 @@
           "text": "Political Power"
         },
         "prices": [],
-        "bestBack": 36,
-        "worstBack": 27,
+        "bestBack": 1000,
+        "worstBack": 23,
         "startBack": 36
       },
       "Nyman": {
@@ -61,7 +61,7 @@
           "text": "Nyman"
         },
         "prices": [],
-        "bestBack": 30,
+        "bestBack": 180,
         "worstBack": 21,
         "startBack": 22
       },
@@ -70,8 +70,8 @@
           "text": "High Favour"
         },
         "prices": [],
-        "bestBack": 75,
-        "worstBack": 46,
+        "bestBack": 470,
+        "worstBack": 36,
         "startBack": 46
       },
       "Shoof Phoenix": {
@@ -79,8 +79,8 @@
           "text": "Shoof Phoenix"
         },
         "prices": [],
-        "bestBack": 65,
-        "worstBack": 18.5,
+        "bestBack": 1000,
+        "worstBack": 4.3,
         "startBack": 18.5
       },
       "Buck Barrow": {
@@ -88,7 +88,7 @@
           "text": "Buck Barrow"
         },
         "prices": [],
-        "bestBack": 65,
+        "bestBack": 230,
         "worstBack": 18.5,
         "startBack": 18.5
       },
@@ -97,7 +97,7 @@
           "text": "Handmedownmybible"
         },
         "prices": [],
-        "bestBack": 65,
+        "bestBack": 1000,
         "worstBack": 21,
         "startBack": 21
       },
@@ -106,7 +106,7 @@
           "text": "Tiger Kitten"
         },
         "prices": [],
-        "bestBack": 140,
+        "bestBack": 1000,
         "worstBack": 18.5,
         "startBack": 18.5
       },
@@ -115,11 +115,12 @@
           "text": "Ryback"
         },
         "prices": [],
-        "bestBack": 65,
+        "bestBack": 1000,
         "worstBack": 18.5,
         "startBack": 18.5
       }
-    }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230827004",
@@ -223,7 +224,100 @@
     "hours": 15,
     "minutes": 0,
     "raceTime": "2024-07-20T14:00:00.000Z",
-    "raceStartTime": "2024-07-20T13:55:00.000Z"
+    "raceStartTime": "2024-07-20T13:55:00.000Z",
+    "page": {
+      "_type": "Page",
+      "_guid": "page@bc9e85f67ed6f0f79fca5dd9dd082628"
+    },
+    "results": {
+      "Elite Status": {
+        "runnerName": {
+          "text": "Elite Status"
+        },
+        "prices": [],
+        "bestBack": 3.95,
+        "worstBack": 2.4,
+        "startBack": 3.95
+      },
+      "Regional": {
+        "runnerName": {
+          "text": "Regional"
+        },
+        "prices": [],
+        "bestBack": 4.3,
+        "worstBack": 3.25,
+        "startBack": 4
+      },
+      "Lake Forest": {
+        "runnerName": {
+          "text": "Lake Forest"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 2.1,
+        "startBack": 6.4
+      },
+      "Kind Of Blue": {
+        "runnerName": {
+          "text": "Kind Of Blue"
+        },
+        "prices": [],
+        "bestBack": 19.5,
+        "worstBack": 3.3,
+        "startBack": 12.5
+      },
+      "Diligent Harry": {
+        "runnerName": {
+          "text": "Diligent Harry"
+        },
+        "prices": [],
+        "bestBack": 16,
+        "worstBack": 9.2,
+        "startBack": 12.5
+      },
+      "Quinault": {
+        "runnerName": {
+          "text": "Quinault"
+        },
+        "prices": [],
+        "bestBack": 15,
+        "worstBack": 8.4,
+        "startBack": 15
+      },
+      "Twilight Calls": {
+        "runnerName": {
+          "text": "Twilight Calls"
+        },
+        "prices": [],
+        "bestBack": 32,
+        "worstBack": 10.5,
+        "startBack": 19.5
+      },
+      "Commanche Falls": {
+        "runnerName": {
+          "text": "Commanche Falls"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 16,
+        "startBack": 17.5
+      },
+      "Rohaan": {
+        "runnerName": {
+          "text": "Rohaan"
+        },
+        "prices": [],
+        "bestBack": 46,
+        "worstBack": 17.5,
+        "startBack": 44
+      },
+      "Jamess Delight": {
+        "runnerName": {
+          "text": "Jamess Delight"
+        },
+        "prices": []
+      }
+    }
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230827102",

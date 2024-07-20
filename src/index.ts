@@ -47,7 +47,7 @@ const mainFunc = async () => {
     writeJsonFileSync(basePath + "/.cached.json", races);
   }
 
-  let nextRace = getNextRace(races, now);
+  let nextRace = races[0]; //getNextRace(races, now);
 
   if (nextRace) {
     nextRace.page = page;

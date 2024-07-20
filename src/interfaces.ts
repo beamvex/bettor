@@ -9,6 +9,7 @@ export interface IRaceTime {
   raceStartTime?: Date;
   page?: Page;
   results?: Record<string, IRunner>;
+  status?: string;
 }
 
 export interface IPrice {
