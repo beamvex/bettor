@@ -149,15 +149,12 @@ export const getRemainTime = (date1: Date, date2: Date): string => {
   return remainTime;
 };
 
-export function findIndexDifference(
-  num1: number,
-  num2: number
-): number | string {
+export function findIndexDifference(num1: number, num2: number): number {
   const index1 = ODDS_SEQUENCE.indexOf(num1);
   const index2 = ODDS_SEQUENCE.indexOf(num2);
 
-  if (index1 === -1) return `Number ${num1} not found in the sequence.`;
-  if (index2 === -1) return `Number ${num2} not found in the sequence.`;
+  if (index1 === -1) return 1000;
+  if (index2 === -1) return 1000;
 
   return Math.abs(index1 - index2);
 }

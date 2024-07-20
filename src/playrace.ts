@@ -2,7 +2,11 @@ import * as c from "ansi-colors";
 
 import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
-import { createNestedFoldersByDate, writeJsonToFile } from "./utils";
+import {
+  createNestedFoldersByDate,
+  findIndexDifference,
+  writeJsonToFile,
+} from "./utils";
 import { cursorTo, eraseEndLine, eraseLine } from "./ansi";
 
 export const chooseOne = (results): { chosen; chosenPrice } => {
@@ -126,6 +130,7 @@ export const playRace = async (
 
   process.stdout.write(c.bgYellowBright(c.bold("SP Diff".padEnd(10))));
   process.stdout.write(c.bgWhiteBright(c.bold("SP Best".padEnd(10))));
+  process.stdout.write(c.bgGreen(c.bold("SP Sigma".padEnd(10))));
 
   process.stdout.write("\r\n");
 
@@ -164,6 +169,11 @@ export const playRace = async (
       const spdiff = Number(backPrice) - runner.startBack;
       const spbest = runner.bestBack - runner.startBack;
 
+      const spbestSigma = findIndexDifference(
+        runner.bestBack,
+        runner.startBack
+      );
+
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totelPercent += backPercent;
       const backPct = String(backPercent.toFixed(2));
@@ -194,6 +204,7 @@ export const playRace = async (
 
       const formattedSpDiff = String(spdiff.toFixed(2)).padStart(10);
       const formattedSpBest = String(spbest.toFixed(2)).padStart(10);
+      const formattedspbestSigma = String(spbestSigma.toFixed(0)).padStart(10);
 
       process.stdout.write(c.underline(formattedBackPrice));
       process.stdout.write(c.underline(formattedBackPct));
@@ -213,6 +224,11 @@ export const playRace = async (
         process.stdout.write(c.underline(c.greenBright(formattedSpBest)));
       } else {
         process.stdout.write(c.underline(c.redBright(formattedSpBest)));
+      }
+      if (spbestSigma > 0) {
+        process.stdout.write(c.underline(c.greenBright(formattedspbestSigma)));
+      } else {
+        process.stdout.write(c.underline(c.redBright(formattedspbestSigma)));
       }
     }
 
