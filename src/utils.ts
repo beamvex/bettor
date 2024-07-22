@@ -59,11 +59,18 @@ function dateReviver(key: string, value: any): any {
 // Function to write JSON file
 export function writeJsonFileSync(file: string, data: any): void {
   try {
-    const json = JSON.stringify(data, null, 2);
+    const json = JSON.stringify(data, dataStripper, 2);
     fs.writeFileSync(file, json, "utf8");
   } catch (err) {
     console.error(`Error writing file to disk: ${err}`);
   }
+}
+
+function dataStripper(key: string, value: any): any {
+  if (key === "page") {
+    return undefined;
+  }
+  return value;
 }
 
 export function createNestedFoldersByDate(basePath: string): string {

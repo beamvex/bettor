@@ -28,7 +28,7 @@ const getRacesToMonitor = (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
       e.raceTime.getTime() > addMinutes(startTime, -30).getTime() &&
-      e.raceTime.getTime() < addMinutes(startTime, 240).getTime()
+      e.raceTime.getTime() < addMinutes(startTime, 180).getTime()
     ) {
       return true;
     }
@@ -79,13 +79,9 @@ const mainFunc = async () => {
 
       process.stdout.write(ansiEscapes.eraseLine);
 
-      monitor.map((race) => {
-        console.log(c.bgWhiteBright(race.text), c.blue(c.underline(race.href)));
-      });
-
       browser.pages().map((tab) => {
         const taburl = tab.url();
-        console.log(tab.url());
+
         let found = false;
         monitor.map((race) => {
           if (race.href === taburl) {
@@ -104,6 +100,7 @@ const mainFunc = async () => {
 
           if (race.href === taburl) {
             found = true;
+            race.page = tab;
           }
         });
 
@@ -122,7 +119,14 @@ const mainFunc = async () => {
             await race.page.goto(race.href);
           }
         }
+
+        if (race.page) {
+          await playRace(browser, race);
+        }
       });
+
+      // save state
+      writeJsonFileSync(basePath + "/.cached.json", races);
 
       m = 0;
     }
@@ -132,9 +136,6 @@ const mainFunc = async () => {
       i++;
 
       if (i > 5) {
-        //await playRace(browser, nextRace);
-        // save state
-        //writeJsonFileSync(basePath + "/.cached.json", races);
         i = 0;
       }
       /*

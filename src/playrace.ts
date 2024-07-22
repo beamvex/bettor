@@ -128,7 +128,7 @@ export const playRace = async (
 
   //writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
 
-  process.stdout.write(cursorTo(0, 0));
+  // process.stdout.write(cursorTo(0, 0));
 
   process.stdout.write(eraseLine);
   process.stdout.write(
