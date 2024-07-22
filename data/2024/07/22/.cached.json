@@ -12,7 +12,7 @@
           "text": "Secret Secret"
         },
         "prices": [],
-        "bestBack": 4.8,
+        "bestBack": 4.9,
         "worstBack": 4.8,
         "startBack": 4.8
       },
@@ -21,7 +21,7 @@
           "text": "Skyjack Hijack"
         },
         "prices": [],
-        "bestBack": 6.6,
+        "bestBack": 7,
         "worstBack": 6.2,
         "startBack": 6.4
       },
@@ -30,7 +30,7 @@
           "text": "Belles Benefit"
         },
         "prices": [],
-        "bestBack": 5.9,
+        "bestBack": 6,
         "worstBack": 5.9,
         "startBack": 5.9
       },
@@ -40,7 +40,7 @@
         },
         "prices": [],
         "bestBack": 9.6,
-        "worstBack": 9.2,
+        "worstBack": 9,
         "startBack": 9.6
       },
       "Palm Beach": {
@@ -48,7 +48,7 @@
           "text": "Palm Beach"
         },
         "prices": [],
-        "bestBack": 10.5,
+        "bestBack": 11.5,
         "worstBack": 10.5,
         "startBack": 10.5
       },
@@ -58,7 +58,7 @@
         },
         "prices": [],
         "bestBack": 10.5,
-        "worstBack": 10,
+        "worstBack": 9.4,
         "startBack": 10
       },
       "Bellbird": {
@@ -67,7 +67,7 @@
         },
         "prices": [],
         "bestBack": 14,
-        "worstBack": 12,
+        "worstBack": 10.5,
         "startBack": 13.5
       },
       "Agilulf": {
@@ -85,7 +85,7 @@
         },
         "prices": [],
         "bestBack": 19,
-        "worstBack": 18,
+        "worstBack": 17.5,
         "startBack": 18
       },
       "Balkotic": {
@@ -111,7 +111,7 @@
         },
         "prices": [],
         "bestBack": 5.5,
-        "worstBack": 5,
+        "worstBack": 4.9,
         "startBack": 5.5
       },
       "Malangen": {
@@ -128,8 +128,8 @@
           "text": "Restandbethankful"
         },
         "prices": [],
-        "bestBack": 5.9,
-        "worstBack": 5.8,
+        "bestBack": 6,
+        "worstBack": 5.5,
         "startBack": 5.9
       },
       "Flashthelights": {
@@ -137,7 +137,7 @@
           "text": "Flashthelights"
         },
         "prices": [],
-        "bestBack": 7.2,
+        "bestBack": 7.8,
         "worstBack": 6.8,
         "startBack": 7
       },
@@ -146,7 +146,7 @@
           "text": "For Three"
         },
         "prices": [],
-        "bestBack": 8.8,
+        "bestBack": 9,
         "worstBack": 7.8,
         "startBack": 8.2
       },
@@ -156,7 +156,7 @@
         },
         "prices": [],
         "bestBack": 9.6,
-        "worstBack": 9.2,
+        "worstBack": 8.6,
         "startBack": 9.4
       },
       "Trailblazer": {
@@ -164,7 +164,7 @@
           "text": "Trailblazer"
         },
         "prices": [],
-        "bestBack": 11.5,
+        "bestBack": 12,
         "worstBack": 10,
         "startBack": 10
       },
@@ -173,7 +173,7 @@
           "text": "Natchez Trace"
         },
         "prices": [],
-        "bestBack": 21,
+        "bestBack": 24,
         "worstBack": 19.5,
         "startBack": 20
       },
@@ -205,7 +205,7 @@
           "text": "Tilsitt"
         },
         "prices": [],
-        "bestBack": 3.85,
+        "bestBack": 3.9,
         "worstBack": 3.65,
         "startBack": 3.8
       },
@@ -215,7 +215,7 @@
         },
         "prices": [],
         "bestBack": 4.9,
-        "worstBack": 4.7,
+        "worstBack": 4.6,
         "startBack": 4.8
       },
       "Its All About You": {
@@ -241,7 +241,7 @@
           "text": "Glasses Up"
         },
         "prices": [],
-        "bestBack": 7.6,
+        "bestBack": 7.8,
         "worstBack": 7.4,
         "startBack": 7.6
       },
@@ -250,7 +250,7 @@
           "text": "Ayr Poet"
         },
         "prices": [],
-        "bestBack": 17,
+        "bestBack": 17.5,
         "worstBack": 17,
         "startBack": 17
       },
@@ -259,7 +259,7 @@
           "text": "Kondo Isami"
         },
         "prices": [],
-        "bestBack": 48,
+        "bestBack": 60,
         "worstBack": 42,
         "startBack": 46
       }
@@ -279,7 +279,7 @@
           "text": "Jolie Coeur Allen"
         },
         "prices": [],
-        "bestBack": 2.08,
+        "bestBack": 2.28,
         "worstBack": 2.06,
         "startBack": 2.08
       },
@@ -288,8 +288,8 @@
           "text": "Cavern Club"
         },
         "prices": [],
-        "bestBack": 2.86,
-        "worstBack": 2.84,
+        "bestBack": 2.9,
+        "worstBack": 2.42,
         "startBack": 2.84
       },
       "A Day To Dream": {
@@ -297,7 +297,7 @@
           "text": "A Day To Dream"
         },
         "prices": [],
-        "bestBack": 10,
+        "bestBack": 11,
         "worstBack": 9.8,
         "startBack": 9.8
       },
@@ -307,7 +307,7 @@
         },
         "prices": [],
         "bestBack": 18.5,
-        "worstBack": 16.5,
+        "worstBack": 15.5,
         "startBack": 16.5
       },
       "Baby Evie": {
@@ -315,7 +315,7 @@
           "text": "Baby Evie"
         },
         "prices": [],
-        "bestBack": 48,
+        "bestBack": 65,
         "worstBack": 44,
         "startBack": 44
       },
@@ -379,7 +379,52 @@
     "hours": 15,
     "minutes": 5,
     "raceTime": "2024-07-22T14:05:00.000Z",
-    "raceStartTime": "2024-07-22T14:00:00.000Z"
+    "raceStartTime": "2024-07-22T14:00:00.000Z",
+    "results": {
+      "Strong Warrior": {
+        "runnerName": {
+          "text": "Strong Warrior"
+        },
+        "prices": [],
+        "bestBack": 2.38,
+        "worstBack": 2.28,
+        "startBack": 2.38
+      },
+      "Hammer The Hammer": {
+        "runnerName": {
+          "text": "Hammer The Hammer"
+        },
+        "prices": [],
+        "bestBack": 3.15,
+        "worstBack": 3,
+        "startBack": 3
+      },
+      "Managing Director": {
+        "runnerName": {
+          "text": "Managing Director"
+        },
+        "prices": [],
+        "bestBack": 5.7,
+        "worstBack": 5.5,
+        "startBack": 5.6
+      },
+      "Lexington Blitz": {
+        "runnerName": {
+          "text": "Lexington Blitz"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 10,
+        "startBack": 10
+      },
+      "Motawahij": {
+        "runnerName": {
+          "text": "Motawahij"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891915",
@@ -387,7 +432,124 @@
     "hours": 15,
     "minutes": 20,
     "raceTime": "2024-07-22T14:20:00.000Z",
-    "raceStartTime": "2024-07-22T14:15:00.000Z"
+    "raceStartTime": "2024-07-22T14:15:00.000Z",
+    "results": {
+      "Dynamite Kentucky": {
+        "runnerName": {
+          "text": "Dynamite Kentucky"
+        },
+        "prices": [],
+        "bestBack": 5.9,
+        "worstBack": 5.9,
+        "startBack": 5.9
+      },
+      "City Derby": {
+        "runnerName": {
+          "text": "City Derby"
+        },
+        "prices": [],
+        "bestBack": 5.6,
+        "worstBack": 5.5,
+        "startBack": 5.6
+      },
+      "Boomslang": {
+        "runnerName": {
+          "text": "Boomslang"
+        },
+        "prices": [],
+        "bestBack": 6.2,
+        "worstBack": 5.9,
+        "startBack": 6.2
+      },
+      "Starlyte": {
+        "runnerName": {
+          "text": "Starlyte"
+        },
+        "prices": [],
+        "bestBack": 6.6,
+        "worstBack": 6.4,
+        "startBack": 6.4
+      },
+      "Shantou Champagne": {
+        "runnerName": {
+          "text": "Shantou Champagne"
+        },
+        "prices": [],
+        "bestBack": 8.8,
+        "worstBack": 7.8,
+        "startBack": 8.8
+      },
+      "Dalileo": {
+        "runnerName": {
+          "text": "Dalileo"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 10,
+        "startBack": 10.5
+      },
+      "Our Laura B": {
+        "runnerName": {
+          "text": "Our Laura B"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 10,
+        "startBack": 10
+      },
+      "Shantou Sunset": {
+        "runnerName": {
+          "text": "Shantou Sunset"
+        },
+        "prices": [],
+        "bestBack": 18,
+        "worstBack": 16,
+        "startBack": 17.5
+      },
+      "Robert Dores": {
+        "runnerName": {
+          "text": "Robert Dores"
+        },
+        "prices": [],
+        "bestBack": 30,
+        "worstBack": 24,
+        "startBack": 28
+      },
+      "Monticello": {
+        "runnerName": {
+          "text": "Monticello"
+        },
+        "prices": [],
+        "bestBack": 55,
+        "worstBack": 32,
+        "startBack": 55
+      },
+      "Townhill": {
+        "runnerName": {
+          "text": "Townhill"
+        },
+        "prices": []
+      },
+      "Lady Mendoza": {
+        "runnerName": {
+          "text": "Lady Mendoza"
+        },
+        "prices": []
+      },
+      "Native Fighter": {
+        "runnerName": {
+          "text": "Native Fighter"
+        },
+        "prices": []
+      },
+      "Saint Bibiana": {
+        "runnerName": {
+          "text": "Saint Bibiana"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891815",
