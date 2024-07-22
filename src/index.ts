@@ -1,7 +1,7 @@
 import * as c from "ansi-colors";
 import { IRaceTime } from "./interfaces";
 import { launchBrowser } from "./browser";
-import { mainLooper } from "./looper";
+import { ayncMap, mainLooper } from "./looper";
 import { getRaces } from "./getraces";
 import {
   addMinutes,
@@ -15,6 +15,9 @@ import { statusBar } from "./statusbar";
 
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
+import { BrowserContext } from "playwright";
+
+const CHROME_HOME = "chrome://new-tab-page/";
 
 const getRacesToMonitor = (
   races: IRaceTime[],
@@ -25,9 +28,8 @@ const getRacesToMonitor = (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
       e.raceTime.getTime() > addMinutes(startTime, -30).getTime() &&
-      e.raceTime.getTime() < addMinutes(startTime, 30).getTime()
+      e.raceTime.getTime() < addMinutes(startTime, 240).getTime()
     ) {
-      e.page = undefined;
       return true;
     }
   });
@@ -82,7 +84,44 @@ const mainFunc = async () => {
       });
 
       browser.pages().map((tab) => {
+        const taburl = tab.url();
         console.log(tab.url());
+        let found = false;
+        monitor.map((race) => {
+          if (race.href === taburl) {
+            found = true;
+          }
+        });
+        if (!found && taburl !== CHROME_HOME) {
+          tab.goto(CHROME_HOME);
+        }
+      });
+
+      await ayncMap(monitor, async (race) => {
+        let found = false;
+        browser.pages().map((tab) => {
+          const taburl = tab.url();
+
+          if (race.href === taburl) {
+            found = true;
+          }
+        });
+
+        if (!found) {
+          await ayncMap(browser.pages(), async (tab) => {
+            const taburl = tab.url();
+
+            if (CHROME_HOME === taburl && !race.page) {
+              race.page = tab;
+              await tab.goto(race.href);
+            }
+          });
+
+          if (!race.page) {
+            race.page = await browser.newPage();
+            await race.page.goto(race.href);
+          }
+        }
       });
 
       m = 0;

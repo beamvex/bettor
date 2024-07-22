@@ -11,3 +11,29 @@ export const mainLooper = async (callback: () => Promise<boolean>) => {
   };
   await new Promise((resolve) => wrapper(resolve));
 };
+
+export const ayncMap = async <T>(
+  toMap: T[],
+  callback: (element: T) => Promise<T | void>
+): Promise<T[]> => {
+  const result: T[] = [];
+
+  const wrapper = async (resolve, index) => {
+    const finished = index >= toMap.length;
+
+    //
+    if (finished) {
+      resolve({});
+    } else {
+      const res = await callback(toMap[index]);
+      if (res) {
+        result.push(res);
+      } else {
+        result.push(toMap[index]);
+      }
+      wrapper(resolve, index + 1);
+    }
+  };
+  await new Promise((resolve) => wrapper(resolve, 0));
+  return result;
+};
