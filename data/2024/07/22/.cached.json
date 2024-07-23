@@ -13,7 +13,7 @@
         },
         "prices": [],
         "bestBack": 4.9,
-        "worstBack": 4.8,
+        "worstBack": 2.24,
         "startBack": 4.8
       },
       "Skyjack Hijack": {
@@ -21,8 +21,8 @@
           "text": "Skyjack Hijack"
         },
         "prices": [],
-        "bestBack": 7,
-        "worstBack": 6.2,
+        "bestBack": 150,
+        "worstBack": 4.1,
         "startBack": 6.4
       },
       "Belles Benefit": {
@@ -30,8 +30,8 @@
           "text": "Belles Benefit"
         },
         "prices": [],
-        "bestBack": 6,
-        "worstBack": 5.9,
+        "bestBack": 1000,
+        "worstBack": 5.6,
         "startBack": 5.9
       },
       "Jimlis Cave": {
@@ -39,7 +39,7 @@
           "text": "Jimlis Cave"
         },
         "prices": [],
-        "bestBack": 9.6,
+        "bestBack": 1000,
         "worstBack": 9,
         "startBack": 9.6
       },
@@ -48,7 +48,7 @@
           "text": "Palm Beach"
         },
         "prices": [],
-        "bestBack": 11.5,
+        "bestBack": 1000,
         "worstBack": 10.5,
         "startBack": 10.5
       },
@@ -57,8 +57,8 @@
           "text": "Defence Witness"
         },
         "prices": [],
-        "bestBack": 10.5,
-        "worstBack": 9.4,
+        "bestBack": 1000,
+        "worstBack": 5.3,
         "startBack": 10
       },
       "Bellbird": {
@@ -66,8 +66,8 @@
           "text": "Bellbird"
         },
         "prices": [],
-        "bestBack": 14,
-        "worstBack": 10.5,
+        "bestBack": 100,
+        "worstBack": 3,
         "startBack": 13.5
       },
       "Agilulf": {
@@ -75,8 +75,8 @@
           "text": "Agilulf"
         },
         "prices": [],
-        "bestBack": 17,
-        "worstBack": 15.5,
+        "bestBack": 1000,
+        "worstBack": 6.4,
         "startBack": 15.5
       },
       "Pateen": {
@@ -84,8 +84,8 @@
           "text": "Pateen"
         },
         "prices": [],
-        "bestBack": 19,
-        "worstBack": 17.5,
+        "bestBack": 100,
+        "worstBack": 5,
         "startBack": 18
       },
       "Balkotic": {
@@ -95,7 +95,7 @@
         "prices": []
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891901",
@@ -110,8 +110,8 @@
           "text": "Artiste Dainay"
         },
         "prices": [],
-        "bestBack": 5.5,
-        "worstBack": 4.9,
+        "bestBack": 1000,
+        "worstBack": 3.5,
         "startBack": 5.5
       },
       "Malangen": {
@@ -119,8 +119,8 @@
           "text": "Malangen"
         },
         "prices": [],
-        "bestBack": 5.8,
-        "worstBack": 5.5,
+        "bestBack": 1000,
+        "worstBack": 5.2,
         "startBack": 5.8
       },
       "Restandbethankful": {
@@ -128,8 +128,8 @@
           "text": "Restandbethankful"
         },
         "prices": [],
-        "bestBack": 6,
-        "worstBack": 5.5,
+        "bestBack": 1000,
+        "worstBack": 1.32,
         "startBack": 5.9
       },
       "Flashthelights": {
@@ -137,8 +137,8 @@
           "text": "Flashthelights"
         },
         "prices": [],
-        "bestBack": 7.8,
-        "worstBack": 6.8,
+        "bestBack": 1000,
+        "worstBack": 6.2,
         "startBack": 7
       },
       "For Three": {
@@ -146,8 +146,8 @@
           "text": "For Three"
         },
         "prices": [],
-        "bestBack": 9,
-        "worstBack": 7.8,
+        "bestBack": 1000,
+        "worstBack": 5.6,
         "startBack": 8.2
       },
       "The Navigator": {
@@ -156,7 +156,7 @@
         },
         "prices": [],
         "bestBack": 9.6,
-        "worstBack": 8.6,
+        "worstBack": 2.34,
         "startBack": 9.4
       },
       "Trailblazer": {
@@ -164,8 +164,8 @@
           "text": "Trailblazer"
         },
         "prices": [],
-        "bestBack": 12,
-        "worstBack": 10,
+        "bestBack": 1000,
+        "worstBack": 8.2,
         "startBack": 10
       },
       "Natchez Trace": {
@@ -173,7 +173,7 @@
           "text": "Natchez Trace"
         },
         "prices": [],
-        "bestBack": 24,
+        "bestBack": 1000,
         "worstBack": 19.5,
         "startBack": 20
       },
@@ -190,7 +190,7 @@
         "prices": []
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891808",
@@ -205,8 +205,8 @@
           "text": "Tilsitt"
         },
         "prices": [],
-        "bestBack": 3.9,
-        "worstBack": 3.65,
+        "bestBack": 6.8,
+        "worstBack": 3.6,
         "startBack": 3.8
       },
       "Ravenscraig Castle": {
@@ -214,8 +214,8 @@
           "text": "Ravenscraig Castle"
         },
         "prices": [],
-        "bestBack": 4.9,
-        "worstBack": 4.6,
+        "bestBack": 1000,
+        "worstBack": 3.15,
         "startBack": 4.8
       },
       "Its All About You": {
@@ -223,8 +223,8 @@
           "text": "Its All About You"
         },
         "prices": [],
-        "bestBack": 5.9,
-        "worstBack": 5.4,
+        "bestBack": 7.4,
+        "worstBack": 5.2,
         "startBack": 5.4
       },
       "Desert Quest": {
@@ -233,7 +233,7 @@
         },
         "prices": [],
         "bestBack": 6.4,
-        "worstBack": 6.2,
+        "worstBack": 3,
         "startBack": 6.2
       },
       "Glasses Up": {
@@ -241,8 +241,8 @@
           "text": "Glasses Up"
         },
         "prices": [],
-        "bestBack": 7.8,
-        "worstBack": 7.4,
+        "bestBack": 1000,
+        "worstBack": 6.8,
         "startBack": 7.6
       },
       "Ayr Poet": {
@@ -250,8 +250,8 @@
           "text": "Ayr Poet"
         },
         "prices": [],
-        "bestBack": 17.5,
-        "worstBack": 17,
+        "bestBack": 1000,
+        "worstBack": 8,
         "startBack": 17
       },
       "Kondo Isami": {
@@ -259,12 +259,12 @@
           "text": "Kondo Isami"
         },
         "prices": [],
-        "bestBack": 60,
-        "worstBack": 42,
+        "bestBack": 1000,
+        "worstBack": 40,
         "startBack": 46
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891908",
@@ -279,7 +279,7 @@
           "text": "Jolie Coeur Allen"
         },
         "prices": [],
-        "bestBack": 2.28,
+        "bestBack": 1000,
         "worstBack": 2.06,
         "startBack": 2.08
       },
@@ -289,7 +289,7 @@
         },
         "prices": [],
         "bestBack": 2.9,
-        "worstBack": 2.42,
+        "worstBack": 1.01,
         "startBack": 2.84
       },
       "A Day To Dream": {
@@ -297,8 +297,8 @@
           "text": "A Day To Dream"
         },
         "prices": [],
-        "bestBack": 11,
-        "worstBack": 9.8,
+        "bestBack": 360,
+        "worstBack": 9.2,
         "startBack": 9.8
       },
       "Fairmac": {
@@ -306,8 +306,8 @@
           "text": "Fairmac"
         },
         "prices": [],
-        "bestBack": 18.5,
-        "worstBack": 15.5,
+        "bestBack": 1000,
+        "worstBack": 10,
         "startBack": 16.5
       },
       "Baby Evie": {
@@ -315,8 +315,8 @@
           "text": "Baby Evie"
         },
         "prices": [],
-        "bestBack": 65,
-        "worstBack": 44,
+        "bestBack": 1000,
+        "worstBack": 29,
         "startBack": 44
       },
       "Thunder Gap": {
@@ -324,8 +324,8 @@
           "text": "Thunder Gap"
         },
         "prices": [],
-        "bestBack": 130,
-        "worstBack": 80,
+        "bestBack": 1000,
+        "worstBack": 55,
         "startBack": 80
       },
       "Inoue": {
@@ -333,7 +333,7 @@
           "text": "Inoue"
         },
         "prices": [],
-        "bestBack": 220,
+        "bestBack": 1000,
         "worstBack": 130,
         "startBack": 130
       },
@@ -342,8 +342,8 @@
           "text": "Raincloud"
         },
         "prices": [],
-        "bestBack": 350,
-        "worstBack": 210,
+        "bestBack": 1000,
+        "worstBack": 3.5,
         "startBack": 210
       },
       "Ready To Shine": {
@@ -371,7 +371,7 @@
         "prices": []
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891803",
@@ -386,8 +386,8 @@
           "text": "Strong Warrior"
         },
         "prices": [],
-        "bestBack": 2.38,
-        "worstBack": 2.28,
+        "bestBack": 2.8,
+        "worstBack": 2.2,
         "startBack": 2.38
       },
       "Hammer The Hammer": {
@@ -395,7 +395,7 @@
           "text": "Hammer The Hammer"
         },
         "prices": [],
-        "bestBack": 3.15,
+        "bestBack": 48,
         "worstBack": 3,
         "startBack": 3
       },
@@ -404,8 +404,8 @@
           "text": "Managing Director"
         },
         "prices": [],
-        "bestBack": 5.7,
-        "worstBack": 5.5,
+        "bestBack": 11,
+        "worstBack": 4.1,
         "startBack": 5.6
       },
       "Lexington Blitz": {
@@ -413,8 +413,8 @@
           "text": "Lexington Blitz"
         },
         "prices": [],
-        "bestBack": 10.5,
-        "worstBack": 10,
+        "bestBack": 16,
+        "worstBack": 2,
         "startBack": 10
       },
       "Motawahij": {
@@ -424,7 +424,7 @@
         "prices": []
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891915",
@@ -439,8 +439,8 @@
           "text": "Dynamite Kentucky"
         },
         "prices": [],
-        "bestBack": 5.9,
-        "worstBack": 5.9,
+        "bestBack": 11.5,
+        "worstBack": 2,
         "startBack": 5.9
       },
       "City Derby": {
@@ -448,8 +448,8 @@
           "text": "City Derby"
         },
         "prices": [],
-        "bestBack": 5.6,
-        "worstBack": 5.5,
+        "bestBack": 7.2,
+        "worstBack": 2.14,
         "startBack": 5.6
       },
       "Boomslang": {
@@ -457,8 +457,8 @@
           "text": "Boomslang"
         },
         "prices": [],
-        "bestBack": 6.2,
-        "worstBack": 5.9,
+        "bestBack": 17,
+        "worstBack": 2.52,
         "startBack": 6.2
       },
       "Starlyte": {
@@ -466,7 +466,7 @@
           "text": "Starlyte"
         },
         "prices": [],
-        "bestBack": 6.6,
+        "bestBack": 1000,
         "worstBack": 6.4,
         "startBack": 6.4
       },
@@ -475,8 +475,8 @@
           "text": "Shantou Champagne"
         },
         "prices": [],
-        "bestBack": 8.8,
-        "worstBack": 7.8,
+        "bestBack": 1000,
+        "worstBack": 5,
         "startBack": 8.8
       },
       "Dalileo": {
@@ -484,8 +484,8 @@
           "text": "Dalileo"
         },
         "prices": [],
-        "bestBack": 11,
-        "worstBack": 10,
+        "bestBack": 1000,
+        "worstBack": 9,
         "startBack": 10.5
       },
       "Our Laura B": {
@@ -493,8 +493,8 @@
           "text": "Our Laura B"
         },
         "prices": [],
-        "bestBack": 10.5,
-        "worstBack": 10,
+        "bestBack": 46,
+        "worstBack": 4,
         "startBack": 10
       },
       "Shantou Sunset": {
@@ -502,8 +502,8 @@
           "text": "Shantou Sunset"
         },
         "prices": [],
-        "bestBack": 18,
-        "worstBack": 16,
+        "bestBack": 24,
+        "worstBack": 3.45,
         "startBack": 17.5
       },
       "Robert Dores": {
@@ -511,8 +511,8 @@
           "text": "Robert Dores"
         },
         "prices": [],
-        "bestBack": 30,
-        "worstBack": 24,
+        "bestBack": 1000,
+        "worstBack": 7.2,
         "startBack": 28
       },
       "Monticello": {
@@ -520,7 +520,7 @@
           "text": "Monticello"
         },
         "prices": [],
-        "bestBack": 55,
+        "bestBack": 1000,
         "worstBack": 32,
         "startBack": 55
       },
@@ -549,7 +549,7 @@
         "prices": []
       }
     },
-    "status": " Going In-Play"
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891815",
@@ -557,7 +557,82 @@
     "hours": 15,
     "minutes": 40,
     "raceTime": "2024-07-22T14:40:00.000Z",
-    "raceStartTime": "2024-07-22T14:35:00.000Z"
+    "raceStartTime": "2024-07-22T14:35:00.000Z",
+    "results": {
+      "La Boo": {
+        "runnerName": {
+          "text": "La Boo"
+        },
+        "prices": [],
+        "bestBack": 4.3,
+        "worstBack": 3.1,
+        "startBack": 3.75
+      },
+      "Pinpoint": {
+        "runnerName": {
+          "text": "Pinpoint"
+        },
+        "prices": [],
+        "bestBack": 28,
+        "worstBack": 5,
+        "startBack": 5.5
+      },
+      "Zaphea": {
+        "runnerName": {
+          "text": "Zaphea"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 6.2,
+        "startBack": 6.6
+      },
+      "Classy Clarets": {
+        "runnerName": {
+          "text": "Classy Clarets"
+        },
+        "prices": [],
+        "bestBack": 10,
+        "worstBack": 2.14,
+        "startBack": 8
+      },
+      "Taygar": {
+        "runnerName": {
+          "text": "Taygar"
+        },
+        "prices": [],
+        "bestBack": 10,
+        "worstBack": 8.2,
+        "startBack": 9
+      },
+      "Lady Of The Garr": {
+        "runnerName": {
+          "text": "Lady Of The Garr"
+        },
+        "prices": [],
+        "bestBack": 12.5,
+        "worstBack": 1.61,
+        "startBack": 12
+      },
+      "Better": {
+        "runnerName": {
+          "text": "Better"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 13,
+        "startBack": 14
+      },
+      "Shatin Venture": {
+        "runnerName": {
+          "text": "Shatin Venture"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 17.5,
+        "startBack": 38
+      }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891921",
@@ -565,7 +640,61 @@
     "hours": 15,
     "minutes": 55,
     "raceTime": "2024-07-22T14:55:00.000Z",
-    "raceStartTime": "2024-07-22T14:50:00.000Z"
+    "raceStartTime": "2024-07-22T14:50:00.000Z",
+    "results": {
+      "The Gypsy Davey": {
+        "runnerName": {
+          "text": "The Gypsy Davey"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 1.12,
+        "startBack": 3.65
+      },
+      "Forcing Bull": {
+        "runnerName": {
+          "text": "Forcing Bull"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 3.85,
+        "startBack": 3.9
+      },
+      "Carcaci Castle": {
+        "runnerName": {
+          "text": "Carcaci Castle"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 2.76,
+        "startBack": 4.4
+      },
+      "Cuzco Du Mathan": {
+        "runnerName": {
+          "text": "Cuzco Du Mathan"
+        },
+        "prices": [],
+        "bestBack": 15.5,
+        "worstBack": 1.09,
+        "startBack": 7
+      },
+      "Toronet": {
+        "runnerName": {
+          "text": "Toronet"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 8.8,
+        "startBack": 9
+      },
+      "Lipa K": {
+        "runnerName": {
+          "text": "Lipa K"
+        },
+        "prices": []
+      }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891823",
@@ -573,7 +702,97 @@
     "hours": 16,
     "minutes": 15,
     "raceTime": "2024-07-22T15:15:00.000Z",
-    "raceStartTime": "2024-07-22T15:10:00.000Z"
+    "raceStartTime": "2024-07-22T15:10:00.000Z",
+    "results": {
+      "Novello Lad": {
+        "runnerName": {
+          "text": "Novello Lad"
+        },
+        "prices": [],
+        "bestBack": 55,
+        "worstBack": 3.4,
+        "startBack": 3.45
+      },
+      "Eternal Sunshine": {
+        "runnerName": {
+          "text": "Eternal Sunshine"
+        },
+        "prices": [],
+        "bestBack": 3.9,
+        "worstBack": 1.01,
+        "startBack": 3.9
+      },
+      "Ramon Di Loria": {
+        "runnerName": {
+          "text": "Ramon Di Loria"
+        },
+        "prices": [],
+        "bestBack": 32,
+        "worstBack": 2.62,
+        "startBack": 5.2
+      },
+      "Rosenpur": {
+        "runnerName": {
+          "text": "Rosenpur"
+        },
+        "prices": [],
+        "bestBack": 180,
+        "worstBack": 6,
+        "startBack": 12.5
+      },
+      "Wild Mountain": {
+        "runnerName": {
+          "text": "Wild Mountain"
+        },
+        "prices": [],
+        "bestBack": 75,
+        "worstBack": 6.2,
+        "startBack": 12.5
+      },
+      "Nazca": {
+        "runnerName": {
+          "text": "Nazca"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 15,
+        "startBack": 23
+      },
+      "Newyorkstateofmind": {
+        "runnerName": {
+          "text": "Newyorkstateofmind"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 12,
+        "startBack": 28
+      },
+      "Pipers Fort": {
+        "runnerName": {
+          "text": "Pipers Fort"
+        },
+        "prices": [],
+        "bestBack": 55,
+        "worstBack": 13.5,
+        "startBack": 40
+      },
+      "Earn Your Stripes": {
+        "runnerName": {
+          "text": "Earn Your Stripes"
+        },
+        "prices": [],
+        "bestBack": 55,
+        "worstBack": 21,
+        "startBack": 46
+      },
+      "Jkr Cobbler": {
+        "runnerName": {
+          "text": "Jkr Cobbler"
+        },
+        "prices": []
+      }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891928",
@@ -581,7 +800,91 @@
     "hours": 16,
     "minutes": 30,
     "raceTime": "2024-07-22T15:30:00.000Z",
-    "raceStartTime": "2024-07-22T15:25:00.000Z"
+    "raceStartTime": "2024-07-22T15:25:00.000Z",
+    "results": {
+      "Ilikedwayurthinkin": {
+        "runnerName": {
+          "text": "Ilikedwayurthinkin"
+        },
+        "prices": [],
+        "bestBack": 3.35,
+        "worstBack": 1.52,
+        "startBack": 2.68
+      },
+      "Cardamon Hill": {
+        "runnerName": {
+          "text": "Cardamon Hill"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 5.2,
+        "startBack": 5.5
+      },
+      "Elleon": {
+        "runnerName": {
+          "text": "Elleon"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 5.8,
+        "startBack": 7.6
+      },
+      "Wasdell Dundalk": {
+        "runnerName": {
+          "text": "Wasdell Dundalk"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 9.4,
+        "startBack": 10
+      },
+      "Motion In Limine": {
+        "runnerName": {
+          "text": "Motion In Limine"
+        },
+        "prices": [],
+        "bestBack": 48,
+        "worstBack": 1.37,
+        "startBack": 10.5
+      },
+      "Jelski": {
+        "runnerName": {
+          "text": "Jelski"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 6.2,
+        "startBack": 12.5
+      },
+      "No Regrets": {
+        "runnerName": {
+          "text": "No Regrets"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 4.5,
+        "startBack": 16.5
+      },
+      "Wheres Bunny": {
+        "runnerName": {
+          "text": "Wheres Bunny"
+        },
+        "prices": []
+      },
+      "Happy Du Mesnil": {
+        "runnerName": {
+          "text": "Happy Du Mesnil"
+        },
+        "prices": []
+      },
+      "Coqolino": {
+        "runnerName": {
+          "text": "Coqolino"
+        },
+        "prices": []
+      }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891830",
@@ -589,7 +892,124 @@
     "hours": 16,
     "minutes": 50,
     "raceTime": "2024-07-22T15:50:00.000Z",
-    "raceStartTime": "2024-07-22T15:45:00.000Z"
+    "raceStartTime": "2024-07-22T15:45:00.000Z",
+    "results": {
+      "Braes Of Doune": {
+        "runnerName": {
+          "text": "Braes Of Doune"
+        },
+        "prices": [],
+        "bestBack": 150,
+        "worstBack": 1.15,
+        "startBack": 4
+      },
+      "Pembrokeshire": {
+        "runnerName": {
+          "text": "Pembrokeshire"
+        },
+        "prices": [],
+        "bestBack": 9.2,
+        "worstBack": 2.4,
+        "startBack": 6.8
+      },
+      "Concert Boy": {
+        "runnerName": {
+          "text": "Concert Boy"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 5.7,
+        "startBack": 8.2
+      },
+      "Gobi Sunset": {
+        "runnerName": {
+          "text": "Gobi Sunset"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 8.4,
+        "startBack": 8.4
+      },
+      "Darker": {
+        "runnerName": {
+          "text": "Darker"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 10.5,
+        "startBack": 11.5
+      },
+      "End Zone": {
+        "runnerName": {
+          "text": "End Zone"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 2.6,
+        "startBack": 11.5
+      },
+      "Drakeholes": {
+        "runnerName": {
+          "text": "Drakeholes"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 7.4,
+        "startBack": 12.5
+      },
+      "Zachary": {
+        "runnerName": {
+          "text": "Zachary"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 6,
+        "startBack": 19.5
+      },
+      "Zebra Star": {
+        "runnerName": {
+          "text": "Zebra Star"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 18,
+        "startBack": 29
+      },
+      "Rhasidat": {
+        "runnerName": {
+          "text": "Rhasidat"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 21,
+        "startBack": 32
+      },
+      "Tarjamah": {
+        "runnerName": {
+          "text": "Tarjamah"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 32,
+        "startBack": 46
+      },
+      "Onthebunny": {
+        "runnerName": {
+          "text": "Onthebunny"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 60,
+        "startBack": 90
+      },
+      "The Gay Blade": {
+        "runnerName": {
+          "text": "The Gay Blade"
+        },
+        "prices": []
+      }
+    },
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891935",
@@ -597,7 +1017,109 @@
     "hours": 17,
     "minutes": 0,
     "raceTime": "2024-07-22T16:00:00.000Z",
-    "raceStartTime": "2024-07-22T15:55:00.000Z"
+    "raceStartTime": "2024-07-22T15:55:00.000Z",
+    "results": {
+      "Dr Sanderson": {
+        "runnerName": {
+          "text": "Dr Sanderson"
+        },
+        "prices": [],
+        "bestBack": 5.6,
+        "worstBack": 3.05,
+        "startBack": 3.15
+      },
+      "Breaking The Ice": {
+        "runnerName": {
+          "text": "Breaking The Ice"
+        },
+        "prices": [],
+        "bestBack": 6.6,
+        "worstBack": 3.55,
+        "startBack": 5.9
+      },
+      "Over Milk Wood": {
+        "runnerName": {
+          "text": "Over Milk Wood"
+        },
+        "prices": [],
+        "bestBack": 8.4,
+        "worstBack": 4.4,
+        "startBack": 6.2
+      },
+      "Judicial Review": {
+        "runnerName": {
+          "text": "Judicial Review"
+        },
+        "prices": [],
+        "bestBack": 60,
+        "worstBack": 6.4,
+        "startBack": 7
+      },
+      "The King Of May": {
+        "runnerName": {
+          "text": "The King Of May"
+        },
+        "prices": [],
+        "bestBack": 9,
+        "worstBack": 3.5,
+        "startBack": 8.8
+      },
+      "Going Mobile": {
+        "runnerName": {
+          "text": "Going Mobile"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 12,
+        "startBack": 14.5
+      },
+      "Bensini": {
+        "runnerName": {
+          "text": "Bensini"
+        },
+        "prices": [],
+        "bestBack": 24,
+        "worstBack": 3.1,
+        "startBack": 18
+      },
+      "Animore": {
+        "runnerName": {
+          "text": "Animore"
+        },
+        "prices": [],
+        "bestBack": 130,
+        "worstBack": 32,
+        "startBack": 75
+      },
+      "Karapiro Doug": {
+        "runnerName": {
+          "text": "Karapiro Doug"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 50,
+        "startBack": 200
+      },
+      "Into The Sunset": {
+        "runnerName": {
+          "text": "Into The Sunset"
+        },
+        "prices": []
+      },
+      "Sean Og": {
+        "runnerName": {
+          "text": "Sean Og"
+        },
+        "prices": []
+      },
+      "Grand Soufle": {
+        "runnerName": {
+          "text": "Grand Soufle"
+        },
+        "prices": []
+      }
+    },
+    "status": " In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230897834",
@@ -605,7 +1127,103 @@
     "hours": 17,
     "minutes": 10,
     "raceTime": "2024-07-22T16:10:00.000Z",
-    "raceStartTime": "2024-07-22T16:05:00.000Z"
+    "raceStartTime": "2024-07-22T16:05:00.000Z",
+    "results": {
+      "Cordouan": {
+        "runnerName": {
+          "text": "Cordouan"
+        },
+        "prices": [],
+        "bestBack": 4.3,
+        "worstBack": 2.94,
+        "startBack": 2.98
+      },
+      "Magnetic North": {
+        "runnerName": {
+          "text": "Magnetic North"
+        },
+        "prices": [],
+        "bestBack": 4.4,
+        "worstBack": 3.35,
+        "startBack": 3.4
+      },
+      "Autocrat": {
+        "runnerName": {
+          "text": "Autocrat"
+        },
+        "prices": [],
+        "bestBack": 7.4,
+        "worstBack": 5.7,
+        "startBack": 6
+      },
+      "Chica Power": {
+        "runnerName": {
+          "text": "Chica Power"
+        },
+        "prices": [],
+        "bestBack": 15.5,
+        "worstBack": 12,
+        "startBack": 15
+      },
+      "Dumb Love": {
+        "runnerName": {
+          "text": "Dumb Love"
+        },
+        "prices": [],
+        "bestBack": 16,
+        "worstBack": 12,
+        "startBack": 16
+      },
+      "Santa Catarina": {
+        "runnerName": {
+          "text": "Santa Catarina"
+        },
+        "prices": [],
+        "bestBack": 17,
+        "worstBack": 6.6,
+        "startBack": 17
+      },
+      "Quick Blessing": {
+        "runnerName": {
+          "text": "Quick Blessing"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 28,
+        "startBack": 29
+      },
+      "Girl Crush": {
+        "runnerName": {
+          "text": "Girl Crush"
+        },
+        "prices": [],
+        "bestBack": 75,
+        "worstBack": 32,
+        "startBack": 32
+      },
+      "Tasmanian Girl": {
+        "runnerName": {
+          "text": "Tasmanian Girl"
+        },
+        "prices": [],
+        "bestBack": 110,
+        "worstBack": 36,
+        "startBack": 46
+      },
+      "Edge Of Darkness": {
+        "runnerName": {
+          "text": "Edge Of Darkness"
+        },
+        "prices": []
+      },
+      "Lohengrin": {
+        "runnerName": {
+          "text": "Lohengrin"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891942",
@@ -613,7 +1231,100 @@
     "hours": 17,
     "minutes": 18,
     "raceTime": "2024-07-22T16:18:00.000Z",
-    "raceStartTime": "2024-07-22T16:13:00.000Z"
+    "raceStartTime": "2024-07-22T16:13:00.000Z",
+    "results": {
+      "Ran Amok": {
+        "runnerName": {
+          "text": "Ran Amok"
+        },
+        "prices": [],
+        "bestBack": 5.3,
+        "worstBack": 4.6,
+        "startBack": 4.7
+      },
+      "Johns Dragon": {
+        "runnerName": {
+          "text": "Johns Dragon"
+        },
+        "prices": [],
+        "bestBack": 6.6,
+        "worstBack": 6.2,
+        "startBack": 6.4
+      },
+      "Countess Ciara": {
+        "runnerName": {
+          "text": "Countess Ciara"
+        },
+        "prices": [],
+        "bestBack": 9.2,
+        "worstBack": 8,
+        "startBack": 8.6
+      },
+      "Balzarini": {
+        "runnerName": {
+          "text": "Balzarini"
+        },
+        "prices": [],
+        "bestBack": 10,
+        "worstBack": 8.8,
+        "startBack": 9.6
+      },
+      "Tolerance": {
+        "runnerName": {
+          "text": "Tolerance"
+        },
+        "prices": [],
+        "bestBack": 9.8,
+        "worstBack": 8.6,
+        "startBack": 9.8
+      },
+      "Bretton Wood": {
+        "runnerName": {
+          "text": "Bretton Wood"
+        },
+        "prices": [],
+        "bestBack": 15.5,
+        "worstBack": 11,
+        "startBack": 11.5
+      },
+      "Spirited Dancer": {
+        "runnerName": {
+          "text": "Spirited Dancer"
+        },
+        "prices": [],
+        "bestBack": 12,
+        "worstBack": 9.4,
+        "startBack": 11
+      },
+      "Ruff Justice": {
+        "runnerName": {
+          "text": "Ruff Justice"
+        },
+        "prices": [],
+        "bestBack": 11.5,
+        "worstBack": 9.4,
+        "startBack": 11.5
+      },
+      "Bantz": {
+        "runnerName": {
+          "text": "Bantz"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 17,
+        "startBack": 19.5
+      },
+      "Havana Dance": {
+        "runnerName": {
+          "text": "Havana Dance"
+        },
+        "prices": [],
+        "bestBack": 55,
+        "worstBack": 40,
+        "startBack": 55
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891836",
@@ -621,7 +1332,73 @@
     "hours": 17,
     "minutes": 25,
     "raceTime": "2024-07-22T16:25:00.000Z",
-    "raceStartTime": "2024-07-22T16:20:00.000Z"
+    "raceStartTime": "2024-07-22T16:20:00.000Z",
+    "results": {
+      "Helter Skelter": {
+        "runnerName": {
+          "text": "Helter Skelter"
+        },
+        "prices": [],
+        "bestBack": 4.5,
+        "worstBack": 4,
+        "startBack": 4.1
+      },
+      "Alpine Sierra": {
+        "runnerName": {
+          "text": "Alpine Sierra"
+        },
+        "prices": [],
+        "bestBack": 4.6,
+        "worstBack": 4,
+        "startBack": 4.6
+      },
+      "Hale End": {
+        "runnerName": {
+          "text": "Hale End"
+        },
+        "prices": [],
+        "bestBack": 6.8,
+        "worstBack": 6.8,
+        "startBack": 6.8
+      },
+      "Cisco Disco": {
+        "runnerName": {
+          "text": "Cisco Disco"
+        },
+        "prices": [],
+        "bestBack": 7.2,
+        "worstBack": 6.6,
+        "startBack": 6.8
+      },
+      "Wildfell": {
+        "runnerName": {
+          "text": "Wildfell"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 9,
+        "startBack": 9
+      },
+      "Hey Lyla": {
+        "runnerName": {
+          "text": "Hey Lyla"
+        },
+        "prices": [],
+        "bestBack": 9.6,
+        "worstBack": 8.2,
+        "startBack": 9.6
+      },
+      "Trais Fluors": {
+        "runnerName": {
+          "text": "Trais Fluors"
+        },
+        "prices": [],
+        "bestBack": 25,
+        "worstBack": 22,
+        "startBack": 24
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230897839",
@@ -629,7 +1406,127 @@
     "hours": 17,
     "minutes": 40,
     "raceTime": "2024-07-22T16:40:00.000Z",
-    "raceStartTime": "2024-07-22T16:35:00.000Z"
+    "raceStartTime": "2024-07-22T16:35:00.000Z",
+    "results": {
+      "Presence": {
+        "runnerName": {
+          "text": "Presence"
+        },
+        "prices": [],
+        "bestBack": 5.5,
+        "worstBack": 4.6,
+        "startBack": 4.8
+      },
+      "Thompson Gunner": {
+        "runnerName": {
+          "text": "Thompson Gunner"
+        },
+        "prices": [],
+        "bestBack": 5.8,
+        "worstBack": 5.4,
+        "startBack": 5.4
+      },
+      "Tanazadia": {
+        "runnerName": {
+          "text": "Tanazadia"
+        },
+        "prices": [],
+        "bestBack": 6.8,
+        "worstBack": 6,
+        "startBack": 6
+      },
+      "El Regalo": {
+        "runnerName": {
+          "text": "El Regalo"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 6,
+        "startBack": 7.4
+      },
+      "Redemptive Power": {
+        "runnerName": {
+          "text": "Redemptive Power"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 8.4,
+        "startBack": 8.4
+      },
+      "I Bid You Ajou": {
+        "runnerName": {
+          "text": "I Bid You Ajou"
+        },
+        "prices": [],
+        "bestBack": 19,
+        "worstBack": 12.5,
+        "startBack": 17
+      },
+      "Buckhead Betty": {
+        "runnerName": {
+          "text": "Buckhead Betty"
+        },
+        "prices": [],
+        "bestBack": 18.5,
+        "worstBack": 15.5,
+        "startBack": 17
+      },
+      "Step To Somewhere": {
+        "runnerName": {
+          "text": "Step To Somewhere"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 16,
+        "startBack": 19.5
+      },
+      "Pink Aurora": {
+        "runnerName": {
+          "text": "Pink Aurora"
+        },
+        "prices": [],
+        "bestBack": 29,
+        "worstBack": 22,
+        "startBack": 24
+      },
+      "Guest Star": {
+        "runnerName": {
+          "text": "Guest Star"
+        },
+        "prices": [],
+        "bestBack": 42,
+        "worstBack": 34,
+        "startBack": 36
+      },
+      "Thisoldheartofmine": {
+        "runnerName": {
+          "text": "Thisoldheartofmine"
+        },
+        "prices": [],
+        "bestBack": 48,
+        "worstBack": 32,
+        "startBack": 38
+      },
+      "Seurat": {
+        "runnerName": {
+          "text": "Seurat"
+        },
+        "prices": [],
+        "bestBack": 140,
+        "worstBack": 110,
+        "startBack": 110
+      },
+      "The Real Screamer": {
+        "runnerName": {
+          "text": "The Real Screamer"
+        },
+        "prices": [],
+        "bestBack": 1000,
+        "worstBack": 200,
+        "startBack": 200
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891949",
@@ -637,7 +1534,145 @@
     "hours": 17,
     "minutes": 50,
     "raceTime": "2024-07-22T16:50:00.000Z",
-    "raceStartTime": "2024-07-22T16:45:00.000Z"
+    "raceStartTime": "2024-07-22T16:45:00.000Z",
+    "results": {
+      "Star Of Mehmas": {
+        "runnerName": {
+          "text": "Star Of Mehmas"
+        },
+        "prices": [],
+        "bestBack": 2.78,
+        "worstBack": 2.46,
+        "startBack": 2.76
+      },
+      "Fleetwater": {
+        "runnerName": {
+          "text": "Fleetwater"
+        },
+        "prices": [],
+        "bestBack": 6.4,
+        "worstBack": 5.4,
+        "startBack": 6
+      },
+      "Dark Sorceress": {
+        "runnerName": {
+          "text": "Dark Sorceress"
+        },
+        "prices": [],
+        "bestBack": 9.8,
+        "worstBack": 8.2,
+        "startBack": 8.2
+      },
+      "Castro Aurum": {
+        "runnerName": {
+          "text": "Castro Aurum"
+        },
+        "prices": [],
+        "bestBack": 12,
+        "worstBack": 10.5,
+        "startBack": 10.5
+      },
+      "Yesterdays Gone": {
+        "runnerName": {
+          "text": "Yesterdays Gone"
+        },
+        "prices": [],
+        "bestBack": 11.5,
+        "worstBack": 10,
+        "startBack": 10.5
+      },
+      "Handle With Care": {
+        "runnerName": {
+          "text": "Handle With Care"
+        },
+        "prices": [],
+        "bestBack": 14,
+        "worstBack": 11.5,
+        "startBack": 11.5
+      },
+      "Ridgeway Redwing": {
+        "runnerName": {
+          "text": "Ridgeway Redwing"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 18.5,
+        "startBack": 22
+      },
+      "Heaven Knows": {
+        "runnerName": {
+          "text": "Heaven Knows"
+        },
+        "prices": [],
+        "bestBack": 30,
+        "worstBack": 23,
+        "startBack": 26
+      },
+      "Flaine": {
+        "runnerName": {
+          "text": "Flaine"
+        },
+        "prices": [],
+        "bestBack": 70,
+        "worstBack": 44,
+        "startBack": 44
+      },
+      "Puglia": {
+        "runnerName": {
+          "text": "Puglia"
+        },
+        "prices": [],
+        "bestBack": 95,
+        "worstBack": 60,
+        "startBack": 60
+      },
+      "Magna": {
+        "runnerName": {
+          "text": "Magna"
+        },
+        "prices": [],
+        "bestBack": 80,
+        "worstBack": 65,
+        "startBack": 65
+      },
+      "Nanna Western": {
+        "runnerName": {
+          "text": "Nanna Western"
+        },
+        "prices": [],
+        "bestBack": 100,
+        "worstBack": 90,
+        "startBack": 95
+      },
+      "La Mer Grise": {
+        "runnerName": {
+          "text": "La Mer Grise"
+        },
+        "prices": [],
+        "bestBack": 170,
+        "worstBack": 170,
+        "startBack": 170
+      },
+      "Kylie Of Lochalsh": {
+        "runnerName": {
+          "text": "Kylie Of Lochalsh"
+        },
+        "prices": []
+      },
+      "Little She": {
+        "runnerName": {
+          "text": "Little She"
+        },
+        "prices": []
+      },
+      "Dubai Magic": {
+        "runnerName": {
+          "text": "Dubai Magic"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891846",
@@ -645,7 +1680,118 @@
     "hours": 18,
     "minutes": 0,
     "raceTime": "2024-07-22T17:00:00.000Z",
-    "raceStartTime": "2024-07-22T16:55:00.000Z"
+    "raceStartTime": "2024-07-22T16:55:00.000Z",
+    "results": {
+      "Bonnies Boy": {
+        "runnerName": {
+          "text": "Bonnies Boy"
+        },
+        "prices": [],
+        "bestBack": 3.3,
+        "worstBack": 3.05,
+        "startBack": 3.1
+      },
+      "Sensorium": {
+        "runnerName": {
+          "text": "Sensorium"
+        },
+        "prices": [],
+        "bestBack": 3.8,
+        "worstBack": 3.35,
+        "startBack": 3.8
+      },
+      "Stirrup Cup": {
+        "runnerName": {
+          "text": "Stirrup Cup"
+        },
+        "prices": [],
+        "bestBack": 5.7,
+        "worstBack": 4.8,
+        "startBack": 5.3
+      },
+      "Kensington Hope": {
+        "runnerName": {
+          "text": "Kensington Hope"
+        },
+        "prices": [],
+        "bestBack": 18,
+        "worstBack": 14.5,
+        "startBack": 16
+      },
+      "Andalprofit": {
+        "runnerName": {
+          "text": "Andalprofit"
+        },
+        "prices": [],
+        "bestBack": 20,
+        "worstBack": 15,
+        "startBack": 16.5
+      },
+      "Novamay": {
+        "runnerName": {
+          "text": "Novamay"
+        },
+        "prices": [],
+        "bestBack": 28,
+        "worstBack": 19.5,
+        "startBack": 23
+      },
+      "The Voominator": {
+        "runnerName": {
+          "text": "The Voominator"
+        },
+        "prices": [],
+        "bestBack": 30,
+        "worstBack": 20,
+        "startBack": 23
+      },
+      "Causin A Commotion": {
+        "runnerName": {
+          "text": "Causin A Commotion"
+        },
+        "prices": [],
+        "bestBack": 38,
+        "worstBack": 29,
+        "startBack": 29
+      },
+      "Ocean Falls": {
+        "runnerName": {
+          "text": "Ocean Falls"
+        },
+        "prices": [],
+        "bestBack": 65,
+        "worstBack": 46,
+        "startBack": 55
+      },
+      "Solar Biricz": {
+        "runnerName": {
+          "text": "Solar Biricz"
+        },
+        "prices": [],
+        "bestBack": 70,
+        "worstBack": 55,
+        "startBack": 55
+      },
+      "Jeany May": {
+        "runnerName": {
+          "text": "Jeany May"
+        },
+        "prices": [],
+        "bestBack": 90,
+        "worstBack": 80,
+        "startBack": 90
+      },
+      "Indys Angel": {
+        "runnerName": {
+          "text": "Indys Angel"
+        },
+        "prices": [],
+        "bestBack": 150,
+        "worstBack": 110,
+        "startBack": 110
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230897844",
@@ -653,7 +1799,100 @@
     "hours": 18,
     "minutes": 10,
     "raceTime": "2024-07-22T17:10:00.000Z",
-    "raceStartTime": "2024-07-22T17:05:00.000Z"
+    "raceStartTime": "2024-07-22T17:05:00.000Z",
+    "results": {
+      "Jack Spriggins": {
+        "runnerName": {
+          "text": "Jack Spriggins"
+        },
+        "prices": [],
+        "bestBack": 3.6,
+        "worstBack": 3.3,
+        "startBack": 3.6
+      },
+      "Next Trick": {
+        "runnerName": {
+          "text": "Next Trick"
+        },
+        "prices": [],
+        "bestBack": 5.5,
+        "worstBack": 4.7,
+        "startBack": 5.1
+      },
+      "Dont Do Dramas": {
+        "runnerName": {
+          "text": "Dont Do Dramas"
+        },
+        "prices": [],
+        "bestBack": 5.3,
+        "worstBack": 4.7,
+        "startBack": 5.3
+      },
+      "Gregorina": {
+        "runnerName": {
+          "text": "Gregorina"
+        },
+        "prices": [],
+        "bestBack": 7.2,
+        "worstBack": 6.4,
+        "startBack": 6.4
+      },
+      "More Profit": {
+        "runnerName": {
+          "text": "More Profit"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 8.8,
+        "startBack": 9
+      },
+      "Nika Pika": {
+        "runnerName": {
+          "text": "Nika Pika"
+        },
+        "prices": [],
+        "bestBack": 28,
+        "worstBack": 18,
+        "startBack": 18
+      },
+      "Butterfly Bush": {
+        "runnerName": {
+          "text": "Butterfly Bush"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 19,
+        "startBack": 25
+      },
+      "The Crafty Girl": {
+        "runnerName": {
+          "text": "The Crafty Girl"
+        },
+        "prices": [],
+        "bestBack": 38,
+        "worstBack": 27,
+        "startBack": 30
+      },
+      "Share The Treasure": {
+        "runnerName": {
+          "text": "Share The Treasure"
+        },
+        "prices": []
+      },
+      "Alonzo": {
+        "runnerName": {
+          "text": "Alonzo"
+        },
+        "prices": []
+      },
+      "Spunog": {
+        "runnerName": {
+          "text": "Spunog"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891957",
@@ -661,7 +1900,97 @@
     "hours": 18,
     "minutes": 20,
     "raceTime": "2024-07-22T17:20:00.000Z",
-    "raceStartTime": "2024-07-22T17:15:00.000Z"
+    "raceStartTime": "2024-07-22T17:15:00.000Z",
+    "results": {
+      "Calumet": {
+        "runnerName": {
+          "text": "Calumet"
+        },
+        "prices": [],
+        "bestBack": 1.99,
+        "worstBack": 1.95,
+        "startBack": 1.99
+      },
+      "Glendower": {
+        "runnerName": {
+          "text": "Glendower"
+        },
+        "prices": [],
+        "bestBack": 4.3,
+        "worstBack": 4,
+        "startBack": 4
+      },
+      "Admired Hope": {
+        "runnerName": {
+          "text": "Admired Hope"
+        },
+        "prices": [],
+        "bestBack": 5.7,
+        "worstBack": 5.6,
+        "startBack": 5.7
+      },
+      "The Hun": {
+        "runnerName": {
+          "text": "The Hun"
+        },
+        "prices": [],
+        "bestBack": 26,
+        "worstBack": 19.5,
+        "startBack": 26
+      },
+      "Scottish Reel": {
+        "runnerName": {
+          "text": "Scottish Reel"
+        },
+        "prices": [],
+        "bestBack": 46,
+        "worstBack": 29,
+        "startBack": 30
+      },
+      "Upton": {
+        "runnerName": {
+          "text": "Upton"
+        },
+        "prices": [],
+        "bestBack": 80,
+        "worstBack": 55,
+        "startBack": 55
+      },
+      "Celtic John": {
+        "runnerName": {
+          "text": "Celtic John"
+        },
+        "prices": [],
+        "bestBack": 95,
+        "worstBack": 70,
+        "startBack": 90
+      },
+      "Lion Wait": {
+        "runnerName": {
+          "text": "Lion Wait"
+        },
+        "prices": [],
+        "bestBack": 120,
+        "worstBack": 60,
+        "startBack": 90
+      },
+      "Livealittlecrazy": {
+        "runnerName": {
+          "text": "Livealittlecrazy"
+        },
+        "prices": [],
+        "bestBack": 300,
+        "worstBack": 260,
+        "startBack": 300
+      },
+      "Izipizi": {
+        "runnerName": {
+          "text": "Izipizi"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891853",
@@ -669,7 +1998,118 @@
     "hours": 18,
     "minutes": 30,
     "raceTime": "2024-07-22T17:30:00.000Z",
-    "raceStartTime": "2024-07-22T17:25:00.000Z"
+    "raceStartTime": "2024-07-22T17:25:00.000Z",
+    "results": {
+      "Jack of Clubs": {
+        "runnerName": {
+          "text": "Jack of Clubs"
+        },
+        "prices": [],
+        "bestBack": 6.6,
+        "worstBack": 6.2,
+        "startBack": 6.4
+      },
+      "Golden Rainbow": {
+        "runnerName": {
+          "text": "Golden Rainbow"
+        },
+        "prices": [],
+        "bestBack": 7.2,
+        "worstBack": 6.8,
+        "startBack": 7
+      },
+      "Toptime": {
+        "runnerName": {
+          "text": "Toptime"
+        },
+        "prices": [],
+        "bestBack": 8,
+        "worstBack": 7.4,
+        "startBack": 7.6
+      },
+      "Variety Island": {
+        "runnerName": {
+          "text": "Variety Island"
+        },
+        "prices": [],
+        "bestBack": 8,
+        "worstBack": 7.6,
+        "startBack": 7.8
+      },
+      "Mrs Trump": {
+        "runnerName": {
+          "text": "Mrs Trump"
+        },
+        "prices": [],
+        "bestBack": 8.6,
+        "worstBack": 8.2,
+        "startBack": 8.2
+      },
+      "Lotus Rose": {
+        "runnerName": {
+          "text": "Lotus Rose"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 10,
+        "startBack": 10
+      },
+      "Opal Storm": {
+        "runnerName": {
+          "text": "Opal Storm"
+        },
+        "prices": [],
+        "bestBack": 13,
+        "worstBack": 12.5,
+        "startBack": 13
+      },
+      "Refuge": {
+        "runnerName": {
+          "text": "Refuge"
+        },
+        "prices": [],
+        "bestBack": 13,
+        "worstBack": 12,
+        "startBack": 13
+      },
+      "Exceed": {
+        "runnerName": {
+          "text": "Exceed"
+        },
+        "prices": [],
+        "bestBack": 24,
+        "worstBack": 21,
+        "startBack": 23
+      },
+      "Gimcrack Warrior": {
+        "runnerName": {
+          "text": "Gimcrack Warrior"
+        },
+        "prices": [],
+        "bestBack": 38,
+        "worstBack": 34,
+        "startBack": 34
+      },
+      "Golden Prosperity": {
+        "runnerName": {
+          "text": "Golden Prosperity"
+        },
+        "prices": [],
+        "bestBack": 40,
+        "worstBack": 30,
+        "startBack": 34
+      },
+      "Imperiousity": {
+        "runnerName": {
+          "text": "Imperiousity"
+        },
+        "prices": [],
+        "bestBack": 80,
+        "worstBack": 60,
+        "startBack": 65
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230897849",
@@ -677,7 +2117,79 @@
     "hours": 18,
     "minutes": 40,
     "raceTime": "2024-07-22T17:40:00.000Z",
-    "raceStartTime": "2024-07-22T17:35:00.000Z"
+    "raceStartTime": "2024-07-22T17:35:00.000Z",
+    "results": {
+      "Bear Profit": {
+        "runnerName": {
+          "text": "Bear Profit"
+        },
+        "prices": [],
+        "bestBack": 3.65,
+        "worstBack": 3.5,
+        "startBack": 3.55
+      },
+      "Come On The Lads": {
+        "runnerName": {
+          "text": "Come On The Lads"
+        },
+        "prices": [],
+        "bestBack": 4.6,
+        "worstBack": 4.5,
+        "startBack": 4.5
+      },
+      "Brewel Hill": {
+        "runnerName": {
+          "text": "Brewel Hill"
+        },
+        "prices": [],
+        "bestBack": 5.9,
+        "worstBack": 5.6,
+        "startBack": 5.6
+      },
+      "Sirjack Thomas": {
+        "runnerName": {
+          "text": "Sirjack Thomas"
+        },
+        "prices": [],
+        "bestBack": 6.4,
+        "worstBack": 5.6,
+        "startBack": 6.4
+      },
+      "Queenie St Clair": {
+        "runnerName": {
+          "text": "Queenie St Clair"
+        },
+        "prices": [],
+        "bestBack": 9.2,
+        "worstBack": 8,
+        "startBack": 8.6
+      },
+      "Simpsons Paradox": {
+        "runnerName": {
+          "text": "Simpsons Paradox"
+        },
+        "prices": [],
+        "bestBack": 18,
+        "worstBack": 17,
+        "startBack": 17.5
+      },
+      "Nibras Rainbow": {
+        "runnerName": {
+          "text": "Nibras Rainbow"
+        },
+        "prices": [],
+        "bestBack": 30,
+        "worstBack": 25,
+        "startBack": 26
+      },
+      "The Black Tiger": {
+        "runnerName": {
+          "text": "The Black Tiger"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891964",
@@ -685,7 +2197,88 @@
     "hours": 18,
     "minutes": 50,
     "raceTime": "2024-07-22T17:50:00.000Z",
-    "raceStartTime": "2024-07-22T17:45:00.000Z"
+    "raceStartTime": "2024-07-22T17:45:00.000Z",
+    "results": {
+      "Raheen Rode": {
+        "runnerName": {
+          "text": "Raheen Rode"
+        },
+        "prices": [],
+        "bestBack": 2.18,
+        "worstBack": 2.14,
+        "startBack": 2.14
+      },
+      "Houstonn": {
+        "runnerName": {
+          "text": "Houstonn"
+        },
+        "prices": [],
+        "bestBack": 2.48,
+        "worstBack": 2.46,
+        "startBack": 2.46
+      },
+      "Royal College": {
+        "runnerName": {
+          "text": "Royal College"
+        },
+        "prices": [],
+        "bestBack": 15.5,
+        "worstBack": 13,
+        "startBack": 15.5
+      },
+      "Glorious Landscape": {
+        "runnerName": {
+          "text": "Glorious Landscape"
+        },
+        "prices": [],
+        "bestBack": 21,
+        "worstBack": 18,
+        "startBack": 21
+      },
+      "King Affection": {
+        "runnerName": {
+          "text": "King Affection"
+        },
+        "prices": [],
+        "bestBack": 50,
+        "worstBack": 48,
+        "startBack": 48
+      },
+      "Dubai Harbour": {
+        "runnerName": {
+          "text": "Dubai Harbour"
+        },
+        "prices": [],
+        "bestBack": 100,
+        "worstBack": 100,
+        "startBack": 100
+      },
+      "Homme De Fer": {
+        "runnerName": {
+          "text": "Homme De Fer"
+        },
+        "prices": [],
+        "bestBack": 200,
+        "worstBack": 200,
+        "startBack": 200
+      },
+      "Be Like Pumpkin": {
+        "runnerName": {
+          "text": "Be Like Pumpkin"
+        },
+        "prices": [],
+        "bestBack": 350,
+        "worstBack": 240,
+        "startBack": 340
+      },
+      "Grey Moon": {
+        "runnerName": {
+          "text": "Grey Moon"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230891860",
@@ -693,7 +2286,106 @@
     "hours": 19,
     "minutes": 0,
     "raceTime": "2024-07-22T18:00:00.000Z",
-    "raceStartTime": "2024-07-22T17:55:00.000Z"
+    "raceStartTime": "2024-07-22T17:55:00.000Z",
+    "results": {
+      "Park Street": {
+        "runnerName": {
+          "text": "Park Street"
+        },
+        "prices": [],
+        "bestBack": 3.7,
+        "worstBack": 3.65,
+        "startBack": 3.65
+      },
+      "Gressington": {
+        "runnerName": {
+          "text": "Gressington"
+        },
+        "prices": [],
+        "bestBack": 5.3,
+        "worstBack": 5.3,
+        "startBack": 5.3
+      },
+      "Master Richard": {
+        "runnerName": {
+          "text": "Master Richard"
+        },
+        "prices": [],
+        "bestBack": 7.4,
+        "worstBack": 7.2,
+        "startBack": 7.2
+      },
+      "Tropez Power": {
+        "runnerName": {
+          "text": "Tropez Power"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 7.6,
+        "startBack": 7.6
+      },
+      "Ugo Gregory": {
+        "runnerName": {
+          "text": "Ugo Gregory"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 7.6,
+        "startBack": 7.6
+      },
+      "Secret World": {
+        "runnerName": {
+          "text": "Secret World"
+        },
+        "prices": [],
+        "bestBack": 19.5,
+        "worstBack": 18.5,
+        "startBack": 19.5
+      },
+      "Cliffcake": {
+        "runnerName": {
+          "text": "Cliffcake"
+        },
+        "prices": [],
+        "bestBack": 28,
+        "worstBack": 27,
+        "startBack": 28
+      },
+      "Capital Guarantee": {
+        "runnerName": {
+          "text": "Capital Guarantee"
+        },
+        "prices": [],
+        "bestBack": 27,
+        "worstBack": 26,
+        "startBack": 26
+      },
+      "Enola Grey": {
+        "runnerName": {
+          "text": "Enola Grey"
+        },
+        "prices": [],
+        "bestBack": 36,
+        "worstBack": 32,
+        "startBack": 32
+      },
+      "Golden Sands": {
+        "runnerName": {
+          "text": "Golden Sands"
+        },
+        "prices": [],
+        "bestBack": 44,
+        "worstBack": 44,
+        "startBack": 44
+      },
+      "Distinction": {
+        "runnerName": {
+          "text": "Distinction"
+        },
+        "prices": []
+      }
+    },
+    "status": " Going In-Play"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/horse-racing/market/1.230897854",
