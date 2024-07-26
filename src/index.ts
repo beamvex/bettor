@@ -121,7 +121,11 @@ const mainFunc = async () => {
         }
 
         if (race.page) {
-          await playRace(browser, race);
+          const raceData = await playRace(browser, race);
+
+          raceData.name;
+
+          raceData.results.map((result) => {});
         }
       });
 

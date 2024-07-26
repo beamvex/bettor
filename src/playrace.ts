@@ -118,6 +118,7 @@ export const playRace = async (
     chosenPrice,
     race,
     results,
+    name,
   };
 
   if (!race.results) {
@@ -130,6 +131,18 @@ export const playRace = async (
 
   // process.stdout.write(cursorTo(0, 0));
 
+  race.status = status;
+
+  return output;
+};
+
+export const printRaceDetails = (
+  name: string,
+  results,
+  race,
+  winner,
+  status
+) => {
   process.stdout.write(eraseLine);
   process.stdout.write(
     c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(125)))) +
@@ -290,8 +303,4 @@ export const playRace = async (
 
   process.stdout.write(eraseLine + "\n\r");
   process.stdout.write(eraseLine + "\n\r");
-
-  race.status = status;
-
-  return output;
 };
