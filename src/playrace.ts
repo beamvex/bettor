@@ -168,6 +168,29 @@ export const playRace = async (
 
   });
 
+  if (headerLine.length > 0) {
+    headerLine += ","
+  }
+  headerLine += "status";
+
+  if (headerLine.length > 0) {
+    headerLine += ","
+  }
+  headerLine += "suspended"
+
+  if (outLine.length > 0) {
+    outLine += ","
+  }
+
+  outLine += status;
+
+  if (outLine.length > 0) {
+    outLine += ","
+  }
+
+  outLine += isSuspendned;
+
+
   const basePath = createNestedFoldersByDate("./data/");
 
   const filename = (`${basePath}/${name.replace(":", "_").trim()}.csv`)
