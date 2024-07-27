@@ -173,11 +173,24 @@ export const addMinutes = (date: Date, minutes: number): Date => {
   return new Date(date.getTime() + minutes * 60000);
 };
 
-export function appendLineSync(filePath, content) {
+/**
+ * Appends data to a file synchronously. If the file does not exist, writes a first line before appending the data.
+ * @param filePath - The path to the file.
+ * @param data - The data to append.
+ * @param firstLine - The first line to write if the file does not exist.
+ */
+export function appendToFileSync(filePath: string, data: string, firstLine: string): void {
   try {
-    fs.appendFileSync(filePath, content);
-    console.log("Line appended successfully!");
-  } catch (err) {
-    console.error("Error appending to file:", err);
+    if (!fs.existsSync(filePath)) {
+      // File does not exist, write the first line
+      fs.writeFileSync(filePath, firstLine + '\n', 'utf8');
+      //console.log(`File ${filePath} created with the first line.`);
+    }
+
+    // Append the additional data
+    fs.appendFileSync(filePath, data + "\n", 'utf8');
+    //console.log(`Data successfully appended to ${filePath}`);
+  } catch (error) {
+    console.error(`Failed to append data to ${filePath}:`, error);
   }
 }

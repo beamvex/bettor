@@ -101,40 +101,7 @@
     "hours": 12,
     "minutes": 1,
     "raceTime": "2024-07-27T11:01:00.000Z",
-    "raceStartTime": "2024-07-27T10:56:00.000Z",
-    "results": {
-      "Aero Title": {
-        "runnerName": {
-          "text": "Aero Title"
-        },
-        "prices": []
-      },
-      "Piemans Fairy": {
-        "runnerName": {
-          "text": "Piemans Fairy"
-        },
-        "prices": []
-      },
-      "Puttfor Mim": {
-        "runnerName": {
-          "text": "Puttfor Mim"
-        },
-        "prices": []
-      },
-      "Longslip Sue": {
-        "runnerName": {
-          "text": "Longslip Sue"
-        },
-        "prices": []
-      },
-      "Cowgate Rebel": {
-        "runnerName": {
-          "text": "Cowgate Rebel"
-        },
-        "prices": []
-      }
-    },
-    "status": " Closed"
+    "raceStartTime": "2024-07-27T10:56:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107862",
@@ -142,40 +109,7 @@
     "hours": 12,
     "minutes": 4,
     "raceTime": "2024-07-27T11:04:00.000Z",
-    "raceStartTime": "2024-07-27T10:59:00.000Z",
-    "results": {
-      "Skirk Axel": {
-        "runnerName": {
-          "text": "Skirk Axel"
-        },
-        "prices": []
-      },
-      "Kanturk Rankin": {
-        "runnerName": {
-          "text": "Kanturk Rankin"
-        },
-        "prices": []
-      },
-      "Individual Man": {
-        "runnerName": {
-          "text": "Individual Man"
-        },
-        "prices": []
-      },
-      "Jaguar Comanche": {
-        "runnerName": {
-          "text": "Jaguar Comanche"
-        },
-        "prices": []
-      },
-      "Daleroad Tess": {
-        "runnerName": {
-          "text": "Daleroad Tess"
-        },
-        "prices": []
-      }
-    },
-    "status": " Closed"
+    "raceStartTime": "2024-07-27T10:59:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110851",
@@ -183,64 +117,7 @@
     "hours": 12,
     "minutes": 9,
     "raceTime": "2024-07-27T11:09:00.000Z",
-    "raceStartTime": "2024-07-27T11:04:00.000Z",
-    "results": {
-      "Liberty Port": {
-        "runnerName": {
-          "text": "Liberty Port"
-        },
-        "prices": [],
-        "bestBack": 10,
-        "worstBack": 10,
-        "startBack": 10
-      },
-      "Sugar Girl Katie": {
-        "runnerName": {
-          "text": "Sugar Girl Katie"
-        },
-        "prices": [],
-        "bestBack": 4.2,
-        "worstBack": 3.6,
-        "startBack": 4.2
-      },
-      "Jive Bunny": {
-        "runnerName": {
-          "text": "Jive Bunny"
-        },
-        "prices": [],
-        "bestBack": 12.5,
-        "worstBack": 11,
-        "startBack": 12.5
-      },
-      "Outdoor Ranger": {
-        "runnerName": {
-          "text": "Outdoor Ranger"
-        },
-        "prices": [],
-        "bestBack": 4.7,
-        "worstBack": 4,
-        "startBack": 4
-      },
-      "Milton Beau": {
-        "runnerName": {
-          "text": "Milton Beau"
-        },
-        "prices": [],
-        "bestBack": 5.8,
-        "worstBack": 5.5,
-        "startBack": 5.5
-      },
-      "Elderberry Fire": {
-        "runnerName": {
-          "text": "Elderberry Fire"
-        },
-        "prices": [],
-        "bestBack": 5.8,
-        "worstBack": 5.7,
-        "startBack": 5.8
-      }
-    },
-    "status": " Closed"
+    "raceStartTime": "2024-07-27T11:04:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110286",
@@ -248,64 +125,7 @@
     "hours": 12,
     "minutes": 12,
     "raceTime": "2024-07-27T11:12:00.000Z",
-    "raceStartTime": "2024-07-27T11:07:00.000Z",
-    "results": {
-      "Eileens Run": {
-        "runnerName": {
-          "text": "Eileens Run"
-        },
-        "prices": [],
-        "bestBack": 3.7,
-        "worstBack": 3.4,
-        "startBack": 3.55
-      },
-      "Causeway Jill": {
-        "runnerName": {
-          "text": "Causeway Jill"
-        },
-        "prices": [],
-        "bestBack": 14.5,
-        "worstBack": 8.8,
-        "startBack": 8.8
-      },
-      "Calico Jess": {
-        "runnerName": {
-          "text": "Calico Jess"
-        },
-        "prices": [],
-        "bestBack": 7.2,
-        "worstBack": 6.2,
-        "startBack": 6.8
-      },
-      "Spot On Ruby": {
-        "runnerName": {
-          "text": "Spot On Ruby"
-        },
-        "prices": [],
-        "bestBack": 5.9,
-        "worstBack": 5.4,
-        "startBack": 5.8
-      },
-      "Savana Sakari": {
-        "runnerName": {
-          "text": "Savana Sakari"
-        },
-        "prices": [],
-        "bestBack": 5.6,
-        "worstBack": 5.4,
-        "startBack": 5.4
-      },
-      "Popa Sully": {
-        "runnerName": {
-          "text": "Popa Sully"
-        },
-        "prices": [],
-        "bestBack": 7.6,
-        "worstBack": 5.7,
-        "startBack": 5.7
-      }
-    },
-    "status": " Closed"
+    "raceStartTime": "2024-07-27T11:07:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107008",
@@ -313,55 +133,7 @@
     "hours": 12,
     "minutes": 18,
     "raceTime": "2024-07-27T11:18:00.000Z",
-    "raceStartTime": "2024-07-27T11:13:00.000Z",
-    "results": {
-      "Ravestock Buck": {
-        "runnerName": {
-          "text": "Ravestock Buck"
-        },
-        "prices": [],
-        "bestBack": 3.15,
-        "worstBack": 2.22,
-        "startBack": 2.42
-      },
-      "Young Endova": {
-        "runnerName": {
-          "text": "Young Endova"
-        },
-        "prices": [],
-        "bestBack": 17,
-        "worstBack": 3.8,
-        "startBack": 9.8
-      },
-      "Lazlos Babe": {
-        "runnerName": {
-          "text": "Lazlos Babe"
-        },
-        "prices": [],
-        "bestBack": 7.6,
-        "worstBack": 3.5,
-        "startBack": 4.1
-      },
-      "Time For Baileys": {
-        "runnerName": {
-          "text": "Time For Baileys"
-        },
-        "prices": [],
-        "bestBack": 6.4,
-        "worstBack": 3.05,
-        "startBack": 3.7
-      },
-      "Langston Sioux": {
-        "runnerName": {
-          "text": "Langston Sioux"
-        },
-        "prices": [],
-        "bestBack": 3.5,
-        "worstBack": 2.02,
-        "startBack": 2.36
-      }
-    },
-    "status": ""
+    "raceStartTime": "2024-07-27T11:13:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107864",
@@ -369,55 +141,7 @@
     "hours": 12,
     "minutes": 21,
     "raceTime": "2024-07-27T11:21:00.000Z",
-    "raceStartTime": "2024-07-27T11:16:00.000Z",
-    "results": {
-      "Ballymac Wade": {
-        "runnerName": {
-          "text": "Ballymac Wade"
-        },
-        "prices": [],
-        "bestBack": 2.74,
-        "worstBack": 2,
-        "startBack": 2.22
-      },
-      "Tis Roundthebend": {
-        "runnerName": {
-          "text": "Tis Roundthebend"
-        },
-        "prices": [],
-        "bestBack": 8,
-        "worstBack": 3.85,
-        "startBack": 4.6
-      },
-      "Trappers Sky": {
-        "runnerName": {
-          "text": "Trappers Sky"
-        },
-        "prices": [],
-        "bestBack": 6,
-        "worstBack": 3.55,
-        "startBack": 4.7
-      },
-      "Keefill Iris": {
-        "runnerName": {
-          "text": "Keefill Iris"
-        },
-        "prices": [],
-        "bestBack": 5.2,
-        "worstBack": 4,
-        "startBack": 4.5
-      },
-      "Bambis Angel": {
-        "runnerName": {
-          "text": "Bambis Angel"
-        },
-        "prices": [],
-        "bestBack": 7.2,
-        "worstBack": 3.35,
-        "startBack": 3.35
-      }
-    },
-    "status": ""
+    "raceStartTime": "2024-07-27T11:16:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110853",
@@ -425,64 +149,7 @@
     "hours": 12,
     "minutes": 26,
     "raceTime": "2024-07-27T11:26:00.000Z",
-    "raceStartTime": "2024-07-27T11:21:00.000Z",
-    "results": {
-      "Winterfield Hope": {
-        "runnerName": {
-          "text": "Winterfield Hope"
-        },
-        "prices": [],
-        "bestBack": 5.7,
-        "worstBack": 2.94,
-        "startBack": 2.94
-      },
-      "Kelseys Princess": {
-        "runnerName": {
-          "text": "Kelseys Princess"
-        },
-        "prices": [],
-        "bestBack": 6,
-        "worstBack": 3.2,
-        "startBack": 3.2
-      },
-      "Memory Token": {
-        "runnerName": {
-          "text": "Memory Token"
-        },
-        "prices": [],
-        "bestBack": 6.8,
-        "worstBack": 3.3,
-        "startBack": 3.3
-      },
-      "Farloe Bono": {
-        "runnerName": {
-          "text": "Farloe Bono"
-        },
-        "prices": [],
-        "bestBack": 13.5,
-        "worstBack": 4.6,
-        "startBack": 4.6
-      },
-      "Outdoor Bono": {
-        "runnerName": {
-          "text": "Outdoor Bono"
-        },
-        "prices": [],
-        "bestBack": 2.98,
-        "worstBack": 2.84,
-        "startBack": 2.86
-      },
-      "Remarkable Hank": {
-        "runnerName": {
-          "text": "Remarkable Hank"
-        },
-        "prices": [],
-        "bestBack": 4.3,
-        "worstBack": 2.36,
-        "startBack": 2.4
-      }
-    },
-    "status": ""
+    "raceStartTime": "2024-07-27T11:21:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110288",
@@ -490,55 +157,7 @@
     "hours": 12,
     "minutes": 29,
     "raceTime": "2024-07-27T11:29:00.000Z",
-    "raceStartTime": "2024-07-27T11:24:00.000Z",
-    "results": {
-      "Blonnys Star": {
-        "runnerName": {
-          "text": "Blonnys Star"
-        },
-        "prices": [],
-        "bestBack": 5.8,
-        "worstBack": 4.1,
-        "startBack": 5.4
-      },
-      "Fireguard": {
-        "runnerName": {
-          "text": "Fireguard"
-        },
-        "prices": [],
-        "bestBack": 5.2,
-        "worstBack": 4.8,
-        "startBack": 4.8
-      },
-      "Budgearnie": {
-        "runnerName": {
-          "text": "Budgearnie"
-        },
-        "prices": [],
-        "bestBack": 2.22,
-        "worstBack": 2.06,
-        "startBack": 2.06
-      },
-      "Selker Bay Billy": {
-        "runnerName": {
-          "text": "Selker Bay Billy"
-        },
-        "prices": [],
-        "bestBack": 3.15,
-        "worstBack": 2.16,
-        "startBack": 3.15
-      },
-      "Lemon Vinnie": {
-        "runnerName": {
-          "text": "Lemon Vinnie"
-        },
-        "prices": [],
-        "bestBack": 5.6,
-        "worstBack": 4,
-        "startBack": 5.6
-      }
-    },
-    "status": ""
+    "raceStartTime": "2024-07-27T11:24:00.000Z"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107010",
@@ -546,7 +165,9 @@
     "hours": 12,
     "minutes": 34,
     "raceTime": "2024-07-27T11:34:00.000Z",
-    "raceStartTime": "2024-07-27T11:29:00.000Z"
+    "raceStartTime": "2024-07-27T11:29:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107866",
@@ -554,7 +175,9 @@
     "hours": 12,
     "minutes": 38,
     "raceTime": "2024-07-27T11:38:00.000Z",
-    "raceStartTime": "2024-07-27T11:33:00.000Z"
+    "raceStartTime": "2024-07-27T11:33:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110855",
@@ -562,7 +185,9 @@
     "hours": 12,
     "minutes": 42,
     "raceTime": "2024-07-27T11:42:00.000Z",
-    "raceStartTime": "2024-07-27T11:37:00.000Z"
+    "raceStartTime": "2024-07-27T11:37:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110291",
@@ -570,7 +195,9 @@
     "hours": 12,
     "minutes": 46,
     "raceTime": "2024-07-27T11:46:00.000Z",
-    "raceStartTime": "2024-07-27T11:41:00.000Z"
+    "raceStartTime": "2024-07-27T11:41:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107012",
@@ -578,7 +205,9 @@
     "hours": 12,
     "minutes": 51,
     "raceTime": "2024-07-27T11:51:00.000Z",
-    "raceStartTime": "2024-07-27T11:46:00.000Z"
+    "raceStartTime": "2024-07-27T11:46:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107868",

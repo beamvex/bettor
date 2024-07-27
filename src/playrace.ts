@@ -3,6 +3,7 @@ import * as c from "ansi-colors";
 import { BrowserContext } from "playwright";
 import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import {
+  appendToFileSync,
   createNestedFoldersByDate,
   findIndexDifference,
   writeJsonToFile,
@@ -59,7 +60,7 @@ export const playRace = async (
 
   let isSuspendned = false;
 
-  const suspended = await page1.$("div.suspended-overlay-container");
+  const suspended = await page1.$("div.suspended");
 
   if (suspended) {
     isSuspendned = true;
@@ -145,7 +146,35 @@ export const playRace = async (
 
   // process.stdout.write(cursorTo(0, 0));
 
-  printRaceDetails(name, results, race, winner, status, isSuspendned);
+  //printRaceDetails(name, results, race, winner, status, isSuspendned);
+
+  let headerLine = "";
+  let outLine = "";
+
+  results.map((result) => {
+
+    if (headerLine.length > 0) {
+      headerLine += ","
+    }
+    headerLine += result.runnerName.text;
+
+    if (outLine.length > 0) {
+      outLine += ","
+    }
+    if (result.prices[2]) {
+      outLine += result.prices[2].prices.price;
+    }
+
+
+  });
+
+  const basePath = createNestedFoldersByDate("./data/");
+
+  const filename = (`${basePath}/${name.replace(":", "_").trim()}.csv`)
+
+  appendToFileSync(filename, outLine, headerLine);
+
+  //console.log(JSON.stringify(results, null, 2));
 
   race.status = status;
 
@@ -161,10 +190,14 @@ export const printRaceDetails = (
   isSuspendned
 ) => {
   process.stdout.write(eraseLine);
+  let topBar = c.bgGreenBright;
+  if (isSuspendned) {
+    topBar = c.bgRedBright
+  }
   process.stdout.write(
-    c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(125)))) +
-    c.bgGreenBright(c.bold(status.padEnd(10))) +
-    c.bgGreenBright(c.bold(String(isSuspendned).padEnd(10))) +
+    topBar(c.bold(name.padEnd(125))) +
+    topBar(c.bold(status.padEnd(10))) +
+    topBar(c.bold(String(isSuspendned).padEnd(10))) +
     "\r\n"
   );
 
