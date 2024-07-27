@@ -179,16 +179,20 @@ export const addMinutes = (date: Date, minutes: number): Date => {
  * @param data - The data to append.
  * @param firstLine - The first line to write if the file does not exist.
  */
-export function appendToFileSync(filePath: string, data: string, firstLine: string): void {
+export function appendToFileSync(
+  filePath: string,
+  data: string,
+  firstLine: string
+): void {
   try {
     if (!fs.existsSync(filePath)) {
       // File does not exist, write the first line
-      fs.writeFileSync(filePath, firstLine + '\n', 'utf8');
+      fs.writeFileSync(filePath, firstLine + "\n", "utf8");
       //console.log(`File ${filePath} created with the first line.`);
     }
 
     // Append the additional data
-    fs.appendFileSync(filePath, data + "\n", 'utf8');
+    fs.appendFileSync(filePath, data + "\n", "utf8");
     //console.log(`Data successfully appended to ${filePath}`);
   } catch (error) {
     console.error(`Failed to append data to ${filePath}:`, error);
@@ -201,7 +205,7 @@ export function appendToFileSync(filePath: string, data: string, firstLine: stri
  * @returns True if the string can be converted to a number, false otherwise.
  */
 function canBeNumber(value: string): boolean {
-  if (typeof value !== 'string') {
+  if (typeof value !== "string") {
     return false;
   }
 
@@ -219,17 +223,17 @@ function canBeNumber(value: string): boolean {
  */
 export function readCSVSync(filePath: string): object[] {
   // Read the file content
-  const fileContent = fs.readFileSync(filePath, 'utf8');
+  const fileContent = fs.readFileSync(filePath, "utf8");
 
   // Split the content by line
-  const lines = fileContent.split('\n');
+  const lines = fileContent.split("\n");
 
   // Get the headers (first line)
-  const headers = lines[0].split(',');
+  const headers = lines[0].split(",");
 
   // Process each line except the first one (headers)
-  const records = lines.slice(1).map(line => {
-    const values = line.split(',');
+  const records = lines.slice(1).map((line) => {
+    const values = line.split(",");
     const record: { [key: string]: string | number } = {};
 
     headers.forEach((header, index) => {
@@ -241,11 +245,9 @@ export function readCSVSync(filePath: string): object[] {
         } else {
           record[header.trim()] = values[index].trim();
         }
-
       } else {
         record[header.trim()] = "";
       }
-
     });
 
     return record;
@@ -261,36 +263,59 @@ export function readCSVSync(filePath: string): object[] {
  */
 function convertToCSV(data: object[]): string {
   if (data.length === 0) {
-    return '';
+    return "";
   }
 
   // Extract headers
   const headers = Object.keys(data[0]);
 
   // Convert each object to a CSV row
-  const rows = data.map(obj =>
-    headers.map(header => {
-      const value = obj[header as keyof typeof obj];
-      return typeof value === 'string' ? `"${(value as string).replace(/"/g, '""')}"` : value;
-    }).join(',')
+  const rows = data.map((obj) =>
+    headers
+      .map((header) => {
+        const value = obj[header as keyof typeof obj];
+        return typeof value === "string"
+          ? `"${(value as string).replace(/"/g, '""')}"`
+          : value;
+      })
+      .join(",")
   );
 
   // Join headers and rows
-  return [headers.join(','), ...rows].join('\n');
+  return [headers.join(","), ...rows].join("\n");
 }
 
 /**
-* Writes an array of objects to a CSV file synchronously.
-* @param filePath - The path to the CSV file.
-* @param data - The array of objects to write.
-*/
+ * Writes an array of objects to a CSV file synchronously.
+ * @param filePath - The path to the CSV file.
+ * @param data - The array of objects to write.
+ */
 export function writeCSVSync(filePath: string, data: object[]): void {
   const csvContent = convertToCSV(data);
 
   try {
-    fs.writeFileSync(filePath, csvContent, 'utf8');
+    fs.writeFileSync(filePath, csvContent, "utf8");
     console.log(`CSV successfully written to ${filePath}`);
   } catch (error) {
     console.error(`Failed to write CSV to ${filePath}:`, error);
   }
+}
+
+// Function to read all JSON files from a folder and parse them into an array of objects
+export function readFilesFromFolderCallback(
+  folderPath: string,
+  callback: (file: string) => void
+): void {
+  const jsonObjects: object[] = [];
+
+  // Read all files in the folder
+  const files = fs.readdirSync(folderPath);
+
+  // Filter JSON files and read them
+  files.forEach((file) => {
+    if (path.extname(file) === ".csv") {
+      const filePath = path.join(folderPath, file);
+      callback(filePath);
+    }
+  });
 }

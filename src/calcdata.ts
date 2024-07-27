@@ -1,11 +1,28 @@
-import { readCSVSync, writeCSVSync } from "./utils";
+import {
+  readCSVSync,
+  readFilesFromFolderCallback,
+  writeCSVSync,
+} from "./utils";
 
 export function calcData() {
+  readFilesFromFolderCallback("data/2024/07/27/", (file) => {
+    if (file.indexOf("_calced.csv") === -1) {
+      const inData = readCSVSync(file);
 
-    const inData = readCSVSync("data/2024/07/27/18_53 Central Park.csv");
+      inData.map((row) => {
+        let totelPercent = 0;
 
+        Object.keys(row).map((key) => {
+          if (key !== "status" && key !== "suspended") {
+            const value = row[key];
+            totelPercent += 100 / value;
+          }
+        });
 
+        row["totalPercent"] = totelPercent.toFixed(2);
+      });
 
-    writeCSVSync("data/2024/07/27/18_53 Central Park_calced.csv", inData);
-
+      writeCSVSync(file.replace(".csv", "_calced.csv"), inData);
+    }
+  });
 }
