@@ -57,9 +57,14 @@ export const playRace = async (
     return e.textContent;
   });
 
-  const status = await page1.locator("div.market-status").evaluate((e) => {
-    return e.textContent;
-  });
+  let status = "";
+  const element = await page1.$("div.market-status");
+
+  if (element) {
+    status = await page1.locator("div.market-status").evaluate((e) => {
+      return e.textContent;
+    });
+  }
 
   let winner = "";
 
@@ -130,6 +135,8 @@ export const playRace = async (
   //writeJsonToFile(folder, `${race.text.replace(":", "_")}.json`, output);
 
   // process.stdout.write(cursorTo(0, 0));
+
+  printRaceDetails(name, results, race, winner, status);
 
   race.status = status;
 

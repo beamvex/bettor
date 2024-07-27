@@ -27,8 +27,8 @@ const getRacesToMonitor = (
     if (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
-      e.raceTime.getTime() > addMinutes(startTime, -30).getTime() &&
-      e.raceTime.getTime() < addMinutes(startTime, 30).getTime()
+      e.raceTime.getTime() > addMinutes(startTime, -10).getTime() &&
+      e.raceTime.getTime() < addMinutes(startTime, 10).getTime()
     ) {
       return true;
     }
@@ -48,12 +48,12 @@ const mainFunc = async () => {
 
   const page = browser.pages()[0] ?? (await browser.newPage());
 
-  let races = readJsonFileSync(basePath + "/.cached.json");
+  let races = readJsonFileSync(basePath + "/.cachedg.json");
 
   if (!races) {
     races = (await getRaces(browser)).races;
 
-    writeJsonFileSync(basePath + "/.cached.json", races);
+    writeJsonFileSync(basePath + "/.cachedg.json", races);
   }
 
   let nextRace; // = getNextRace(races, now);
