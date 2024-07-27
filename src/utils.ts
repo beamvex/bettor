@@ -194,3 +194,103 @@ export function appendToFileSync(filePath: string, data: string, firstLine: stri
     console.error(`Failed to append data to ${filePath}:`, error);
   }
 }
+
+/**
+ * Checks if a string can be converted to a number.
+ * @param value - The string to check.
+ * @returns True if the string can be converted to a number, false otherwise.
+ */
+function canBeNumber(value: string): boolean {
+  if (typeof value !== 'string') {
+    return false;
+  }
+
+  // Attempt to convert the string to a number
+  const number = Number(value);
+
+  // Check if the result is a valid number
+  return !isNaN(number);
+}
+
+/**
+ * Reads and parses a CSV file synchronously.
+ * @param filePath - The path to the CSV file.
+ * @returns An array of objects representing the CSV rows.
+ */
+export function readCSVSync(filePath: string): object[] {
+  // Read the file content
+  const fileContent = fs.readFileSync(filePath, 'utf8');
+
+  // Split the content by line
+  const lines = fileContent.split('\n');
+
+  // Get the headers (first line)
+  const headers = lines[0].split(',');
+
+  // Process each line except the first one (headers)
+  const records = lines.slice(1).map(line => {
+    const values = line.split(',');
+    const record: { [key: string]: string | number } = {};
+
+    headers.forEach((header, index) => {
+      if (values[index]) {
+        const value = values[index].trim();
+
+        if (canBeNumber(value)) {
+          record[header.trim()] = Number(value);
+        } else {
+          record[header.trim()] = values[index].trim();
+        }
+
+      } else {
+        record[header.trim()] = "";
+      }
+
+    });
+
+    return record;
+  });
+
+  return records;
+}
+
+/**
+ * Converts an array of objects to a CSV formatted string.
+ * @param data - The array of objects to convert.
+ * @returns The CSV formatted string.
+ */
+function convertToCSV(data: object[]): string {
+  if (data.length === 0) {
+    return '';
+  }
+
+  // Extract headers
+  const headers = Object.keys(data[0]);
+
+  // Convert each object to a CSV row
+  const rows = data.map(obj =>
+    headers.map(header => {
+      const value = obj[header as keyof typeof obj];
+      return typeof value === 'string' ? `"${(value as string).replace(/"/g, '""')}"` : value;
+    }).join(',')
+  );
+
+  // Join headers and rows
+  return [headers.join(','), ...rows].join('\n');
+}
+
+/**
+* Writes an array of objects to a CSV file synchronously.
+* @param filePath - The path to the CSV file.
+* @param data - The array of objects to write.
+*/
+export function writeCSVSync(filePath: string, data: object[]): void {
+  const csvContent = convertToCSV(data);
+
+  try {
+    fs.writeFileSync(filePath, csvContent, 'utf8');
+    console.log(`CSV successfully written to ${filePath}`);
+  } catch (error) {
+    console.error(`Failed to write CSV to ${filePath}:`, error);
+  }
+}
