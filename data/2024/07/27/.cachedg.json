@@ -227,7 +227,7 @@
     "raceTime": "2024-07-27T11:59:00.000Z",
     "raceStartTime": "2024-07-27T11:54:00.000Z",
     "results": {},
-    "status": ""
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110293",
@@ -237,7 +237,7 @@
     "raceTime": "2024-07-27T12:03:00.000Z",
     "raceStartTime": "2024-07-27T11:58:00.000Z",
     "results": {},
-    "status": ""
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107014",
@@ -247,7 +247,7 @@
     "raceTime": "2024-07-27T12:08:00.000Z",
     "raceStartTime": "2024-07-27T12:03:00.000Z",
     "results": {},
-    "status": ""
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107870",
@@ -257,7 +257,7 @@
     "raceTime": "2024-07-27T12:12:00.000Z",
     "raceStartTime": "2024-07-27T12:07:00.000Z",
     "results": {},
-    "status": ""
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110859",
@@ -265,7 +265,9 @@
     "hours": 13,
     "minutes": 17,
     "raceTime": "2024-07-27T12:17:00.000Z",
-    "raceStartTime": "2024-07-27T12:12:00.000Z"
+    "raceStartTime": "2024-07-27T12:12:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107016",
@@ -273,7 +275,9 @@
     "hours": 13,
     "minutes": 26,
     "raceTime": "2024-07-27T12:26:00.000Z",
-    "raceStartTime": "2024-07-27T12:21:00.000Z"
+    "raceStartTime": "2024-07-27T12:21:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107872",
@@ -281,7 +285,9 @@
     "hours": 13,
     "minutes": 29,
     "raceTime": "2024-07-27T12:29:00.000Z",
-    "raceStartTime": "2024-07-27T12:24:00.000Z"
+    "raceStartTime": "2024-07-27T12:24:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110861",
@@ -289,7 +295,9 @@
     "hours": 13,
     "minutes": 33,
     "raceTime": "2024-07-27T12:33:00.000Z",
-    "raceStartTime": "2024-07-27T12:28:00.000Z"
+    "raceStartTime": "2024-07-27T12:28:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107018",
@@ -297,7 +305,9 @@
     "hours": 13,
     "minutes": 42,
     "raceTime": "2024-07-27T12:42:00.000Z",
-    "raceStartTime": "2024-07-27T12:37:00.000Z"
+    "raceStartTime": "2024-07-27T12:37:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107874",
@@ -305,7 +315,9 @@
     "hours": 13,
     "minutes": 47,
     "raceTime": "2024-07-27T12:47:00.000Z",
-    "raceStartTime": "2024-07-27T12:42:00.000Z"
+    "raceStartTime": "2024-07-27T12:42:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110863",
@@ -313,7 +325,9 @@
     "hours": 13,
     "minutes": 51,
     "raceTime": "2024-07-27T12:51:00.000Z",
-    "raceStartTime": "2024-07-27T12:46:00.000Z"
+    "raceStartTime": "2024-07-27T12:46:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114026",
@@ -321,7 +335,9 @@
     "hours": 13,
     "minutes": 57,
     "raceTime": "2024-07-27T12:57:00.000Z",
-    "raceStartTime": "2024-07-27T12:52:00.000Z"
+    "raceStartTime": "2024-07-27T12:52:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107020",
@@ -329,7 +345,9 @@
     "hours": 13,
     "minutes": 59,
     "raceTime": "2024-07-27T12:59:00.000Z",
-    "raceStartTime": "2024-07-27T12:54:00.000Z"
+    "raceStartTime": "2024-07-27T12:54:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107876",
@@ -337,7 +355,9 @@
     "hours": 14,
     "minutes": 3,
     "raceTime": "2024-07-27T13:03:00.000Z",
-    "raceStartTime": "2024-07-27T12:58:00.000Z"
+    "raceStartTime": "2024-07-27T12:58:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231110865",
@@ -345,7 +365,9 @@
     "hours": 14,
     "minutes": 7,
     "raceTime": "2024-07-27T13:07:00.000Z",
-    "raceStartTime": "2024-07-27T13:02:00.000Z"
+    "raceStartTime": "2024-07-27T13:02:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107022",
@@ -353,7 +375,9 @@
     "hours": 14,
     "minutes": 14,
     "raceTime": "2024-07-27T13:14:00.000Z",
-    "raceStartTime": "2024-07-27T13:09:00.000Z"
+    "raceStartTime": "2024-07-27T13:09:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114028",
@@ -361,7 +385,9 @@
     "hours": 14,
     "minutes": 16,
     "raceTime": "2024-07-27T13:16:00.000Z",
-    "raceStartTime": "2024-07-27T13:11:00.000Z"
+    "raceStartTime": "2024-07-27T13:11:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231107878",
@@ -369,7 +395,9 @@
     "hours": 14,
     "minutes": 18,
     "raceTime": "2024-07-27T13:18:00.000Z",
-    "raceStartTime": "2024-07-27T13:13:00.000Z"
+    "raceStartTime": "2024-07-27T13:13:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111383",
@@ -377,7 +405,9 @@
     "hours": 14,
     "minutes": 23,
     "raceTime": "2024-07-27T13:23:00.000Z",
-    "raceStartTime": "2024-07-27T13:18:00.000Z"
+    "raceStartTime": "2024-07-27T13:18:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114266",
@@ -385,7 +415,9 @@
     "hours": 14,
     "minutes": 29,
     "raceTime": "2024-07-27T13:29:00.000Z",
-    "raceStartTime": "2024-07-27T13:24:00.000Z"
+    "raceStartTime": "2024-07-27T13:24:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114030",
@@ -393,7 +425,9 @@
     "hours": 14,
     "minutes": 33,
     "raceTime": "2024-07-27T13:33:00.000Z",
-    "raceStartTime": "2024-07-27T13:28:00.000Z"
+    "raceStartTime": "2024-07-27T13:28:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113415",
@@ -401,7 +435,9 @@
     "hours": 14,
     "minutes": 36,
     "raceTime": "2024-07-27T13:36:00.000Z",
-    "raceStartTime": "2024-07-27T13:31:00.000Z"
+    "raceStartTime": "2024-07-27T13:31:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111385",
@@ -409,7 +445,9 @@
     "hours": 14,
     "minutes": 41,
     "raceTime": "2024-07-27T13:41:00.000Z",
-    "raceStartTime": "2024-07-27T13:36:00.000Z"
+    "raceStartTime": "2024-07-27T13:36:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114268",
@@ -417,7 +455,9 @@
     "hours": 14,
     "minutes": 48,
     "raceTime": "2024-07-27T13:48:00.000Z",
-    "raceStartTime": "2024-07-27T13:43:00.000Z"
+    "raceStartTime": "2024-07-27T13:43:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114032",
@@ -425,7 +465,9 @@
     "hours": 14,
     "minutes": 52,
     "raceTime": "2024-07-27T13:52:00.000Z",
-    "raceStartTime": "2024-07-27T13:47:00.000Z"
+    "raceStartTime": "2024-07-27T13:47:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113417",
@@ -433,7 +475,9 @@
     "hours": 14,
     "minutes": 54,
     "raceTime": "2024-07-27T13:54:00.000Z",
-    "raceStartTime": "2024-07-27T13:49:00.000Z"
+    "raceStartTime": "2024-07-27T13:49:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111387",
@@ -441,7 +485,9 @@
     "hours": 15,
     "minutes": 1,
     "raceTime": "2024-07-27T14:01:00.000Z",
-    "raceStartTime": "2024-07-27T13:56:00.000Z"
+    "raceStartTime": "2024-07-27T13:56:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114270",
@@ -449,7 +495,9 @@
     "hours": 15,
     "minutes": 7,
     "raceTime": "2024-07-27T14:07:00.000Z",
-    "raceStartTime": "2024-07-27T14:02:00.000Z"
+    "raceStartTime": "2024-07-27T14:02:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114034",
@@ -457,7 +505,9 @@
     "hours": 15,
     "minutes": 11,
     "raceTime": "2024-07-27T14:11:00.000Z",
-    "raceStartTime": "2024-07-27T14:06:00.000Z"
+    "raceStartTime": "2024-07-27T14:06:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113419",
@@ -465,7 +515,9 @@
     "hours": 15,
     "minutes": 13,
     "raceTime": "2024-07-27T14:13:00.000Z",
-    "raceStartTime": "2024-07-27T14:08:00.000Z"
+    "raceStartTime": "2024-07-27T14:08:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111389",
@@ -473,7 +525,9 @@
     "hours": 15,
     "minutes": 19,
     "raceTime": "2024-07-27T14:19:00.000Z",
-    "raceStartTime": "2024-07-27T14:14:00.000Z"
+    "raceStartTime": "2024-07-27T14:14:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114272",
@@ -481,7 +535,9 @@
     "hours": 15,
     "minutes": 26,
     "raceTime": "2024-07-27T14:26:00.000Z",
-    "raceStartTime": "2024-07-27T14:21:00.000Z"
+    "raceStartTime": "2024-07-27T14:21:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114036",
@@ -489,7 +545,9 @@
     "hours": 15,
     "minutes": 29,
     "raceTime": "2024-07-27T14:29:00.000Z",
-    "raceStartTime": "2024-07-27T14:24:00.000Z"
+    "raceStartTime": "2024-07-27T14:24:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113421",
@@ -497,7 +555,9 @@
     "hours": 15,
     "minutes": 32,
     "raceTime": "2024-07-27T14:32:00.000Z",
-    "raceStartTime": "2024-07-27T14:27:00.000Z"
+    "raceStartTime": "2024-07-27T14:27:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111391",
@@ -673,7 +733,9 @@
     "hours": 17,
     "minutes": 18,
     "raceTime": "2024-07-27T16:18:00.000Z",
-    "raceStartTime": "2024-07-27T16:13:00.000Z"
+    "raceStartTime": "2024-07-27T16:13:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114048",
@@ -681,7 +743,9 @@
     "hours": 17,
     "minutes": 21,
     "raceTime": "2024-07-27T16:21:00.000Z",
-    "raceStartTime": "2024-07-27T16:16:00.000Z"
+    "raceStartTime": "2024-07-27T16:16:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113433",
@@ -689,7 +753,9 @@
     "hours": 17,
     "minutes": 24,
     "raceTime": "2024-07-27T16:24:00.000Z",
-    "raceStartTime": "2024-07-27T16:19:00.000Z"
+    "raceStartTime": "2024-07-27T16:19:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111403",
@@ -697,7 +763,9 @@
     "hours": 17,
     "minutes": 31,
     "raceTime": "2024-07-27T16:31:00.000Z",
-    "raceStartTime": "2024-07-27T16:26:00.000Z"
+    "raceStartTime": "2024-07-27T16:26:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114286",
@@ -705,7 +773,9 @@
     "hours": 17,
     "minutes": 37,
     "raceTime": "2024-07-27T16:37:00.000Z",
-    "raceStartTime": "2024-07-27T16:32:00.000Z"
+    "raceStartTime": "2024-07-27T16:32:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114050",
@@ -713,7 +783,9 @@
     "hours": 17,
     "minutes": 39,
     "raceTime": "2024-07-27T16:39:00.000Z",
-    "raceStartTime": "2024-07-27T16:34:00.000Z"
+    "raceStartTime": "2024-07-27T16:34:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113435",
@@ -721,7 +793,9 @@
     "hours": 17,
     "minutes": 43,
     "raceTime": "2024-07-27T16:43:00.000Z",
-    "raceStartTime": "2024-07-27T16:38:00.000Z"
+    "raceStartTime": "2024-07-27T16:38:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231111405",
@@ -729,7 +803,9 @@
     "hours": 17,
     "minutes": 49,
     "raceTime": "2024-07-27T16:49:00.000Z",
-    "raceStartTime": "2024-07-27T16:44:00.000Z"
+    "raceStartTime": "2024-07-27T16:44:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114052",
@@ -737,7 +813,9 @@
     "hours": 17,
     "minutes": 54,
     "raceTime": "2024-07-27T16:54:00.000Z",
-    "raceStartTime": "2024-07-27T16:49:00.000Z"
+    "raceStartTime": "2024-07-27T16:49:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114288",
@@ -745,7 +823,9 @@
     "hours": 17,
     "minutes": 56,
     "raceTime": "2024-07-27T16:56:00.000Z",
-    "raceStartTime": "2024-07-27T16:51:00.000Z"
+    "raceStartTime": "2024-07-27T16:51:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231113437",
@@ -753,7 +833,9 @@
     "hours": 18,
     "minutes": 2,
     "raceTime": "2024-07-27T17:02:00.000Z",
-    "raceStartTime": "2024-07-27T16:57:00.000Z"
+    "raceStartTime": "2024-07-27T16:57:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114304",
@@ -761,7 +843,9 @@
     "hours": 18,
     "minutes": 8,
     "raceTime": "2024-07-27T17:08:00.000Z",
-    "raceStartTime": "2024-07-27T17:03:00.000Z"
+    "raceStartTime": "2024-07-27T17:03:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114982",
@@ -769,7 +853,9 @@
     "hours": 18,
     "minutes": 11,
     "raceTime": "2024-07-27T17:11:00.000Z",
-    "raceStartTime": "2024-07-27T17:06:00.000Z"
+    "raceStartTime": "2024-07-27T17:06:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114306",
@@ -777,7 +863,9 @@
     "hours": 18,
     "minutes": 26,
     "raceTime": "2024-07-27T17:26:00.000Z",
-    "raceStartTime": "2024-07-27T17:21:00.000Z"
+    "raceStartTime": "2024-07-27T17:21:00.000Z",
+    "results": {},
+    "status": " Closed"
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114984",
@@ -785,7 +873,9 @@
     "hours": 18,
     "minutes": 29,
     "raceTime": "2024-07-27T17:29:00.000Z",
-    "raceStartTime": "2024-07-27T17:24:00.000Z"
+    "raceStartTime": "2024-07-27T17:24:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114487",
@@ -793,7 +883,9 @@
     "hours": 18,
     "minutes": 31,
     "raceTime": "2024-07-27T17:31:00.000Z",
-    "raceStartTime": "2024-07-27T17:26:00.000Z"
+    "raceStartTime": "2024-07-27T17:26:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114732",
@@ -801,7 +893,9 @@
     "hours": 18,
     "minutes": 37,
     "raceTime": "2024-07-27T17:37:00.000Z",
-    "raceStartTime": "2024-07-27T17:32:00.000Z"
+    "raceStartTime": "2024-07-27T17:32:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231115871",
@@ -809,7 +903,9 @@
     "hours": 18,
     "minutes": 39,
     "raceTime": "2024-07-27T17:39:00.000Z",
-    "raceStartTime": "2024-07-27T17:34:00.000Z"
+    "raceStartTime": "2024-07-27T17:34:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114308",
@@ -817,7 +913,9 @@
     "hours": 18,
     "minutes": 42,
     "raceTime": "2024-07-27T17:42:00.000Z",
-    "raceStartTime": "2024-07-27T17:37:00.000Z"
+    "raceStartTime": "2024-07-27T17:37:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231114986",

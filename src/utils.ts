@@ -87,9 +87,9 @@ export function createNestedFoldersByDate(basePath: string): string {
   if (!fs.existsSync(folderPath)) {
     // Create the directory
     fs.mkdirSync(folderPath, { recursive: true });
-    console.log(`Folder created at: ${folderPath}`);
+    //console.log(`Folder created at: ${folderPath}`);
   } else {
-    console.log(`Folder already exists at: ${folderPath}`);
+    //console.log(`Folder already exists at: ${folderPath}`);
   }
 
   return folderPath;
