@@ -1,6 +1,10 @@
 {
   "compilerOptions": {
-    "lib": ["es2020", "dom"],
-    "outDir": "dist/"
-  }
+    "lib": [
+      "es2020",
+      "dom"
+    ],
+    "outDir": "dist/",
+    "rootDir": "src/"
+  },
 }

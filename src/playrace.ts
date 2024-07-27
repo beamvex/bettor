@@ -57,6 +57,15 @@ export const playRace = async (
     return e.textContent;
   });
 
+  let isSuspendned = false;
+
+  const suspended = await page1.$("div.suspended-overlay-container");
+
+  if (suspended) {
+    isSuspendned = true;
+  }
+
+
   let status = "";
   const element = await page1.$("div.market-status");
 
@@ -136,7 +145,7 @@ export const playRace = async (
 
   // process.stdout.write(cursorTo(0, 0));
 
-  printRaceDetails(name, results, race, winner, status);
+  printRaceDetails(name, results, race, winner, status, isSuspendned);
 
   race.status = status;
 
@@ -148,13 +157,15 @@ export const printRaceDetails = (
   results,
   race,
   winner,
-  status
+  status,
+  isSuspendned
 ) => {
   process.stdout.write(eraseLine);
   process.stdout.write(
     c.whiteBright(c.bgGreenBright(c.bold(name.padEnd(125)))) +
-      c.bgGreenBright(c.bold(status.padEnd(10))) +
-      "\r\n"
+    c.bgGreenBright(c.bold(status.padEnd(10))) +
+    c.bgGreenBright(c.bold(String(isSuspendned).padEnd(10))) +
+    "\r\n"
   );
 
   process.stdout.write(eraseLine + "\n\r");
