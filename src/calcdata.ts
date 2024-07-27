@@ -9,6 +9,8 @@ export function calcData() {
     if (file.indexOf("_calced.csv") === -1) {
       const inData = readCSVSync(file);
 
+      let startRow;
+
       inData.map((row) => {
         let totelPercent = 0;
 
