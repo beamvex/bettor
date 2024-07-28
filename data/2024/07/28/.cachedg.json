@@ -491,7 +491,7 @@
           "text": "Velvet Pablo"
         },
         "prices": [],
-        "bestBack": 8.2,
+        "bestBack": 9.4,
         "worstBack": 8.2,
         "startBack": 8.2
       },
@@ -500,8 +500,8 @@
           "text": "Easy Creed"
         },
         "prices": [],
-        "bestBack": 2.16,
-        "worstBack": 2.16,
+        "bestBack": 2.24,
+        "worstBack": 2.14,
         "startBack": 2.16
       },
       "Headford Tadgh": {
@@ -510,7 +510,7 @@
         },
         "prices": [],
         "bestBack": 3.65,
-        "worstBack": 3.65,
+        "worstBack": 3.4,
         "startBack": 3.65
       },
       "Easy Ride Bo": {
@@ -518,8 +518,8 @@
           "text": "Easy Ride Bo"
         },
         "prices": [],
-        "bestBack": 8.2,
-        "worstBack": 8.2,
+        "bestBack": 8.6,
+        "worstBack": 8,
         "startBack": 8.2
       },
       "Ivy Hill Sancho": {
@@ -528,14 +528,14 @@
         },
         "prices": [],
         "bestBack": 22,
-        "worstBack": 22,
+        "worstBack": 16.5,
         "startBack": 22
       }
     },
     "status": "",
-    "totalPercent": 102.62925501816245,
+    "totalPercent": 102.9486477329055,
     "startTotalPercent": 102.62925501816245,
-    "bestTotalPercent": 102.62925501816245
+    "bestTotalPercent": 98.8517768113689
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231147838",

@@ -150,7 +150,7 @@ export const playRace = async (
     let outLine = "";
 
     headerLine += "TP, SP, BP";
-    outLine += `${race.totalPercent}, ${race.startTotalPercent}, ${race.bestTotalPercent}`;
+    outLine += `${race.totalPercent?.toFixed(2)}, ${race.startTotalPercent?.toFixed(2)}, ${race.bestTotalPercent?.toFixed(2)}`;
 
     results.map((result) => {
       if (headerLine.length > 0) {
