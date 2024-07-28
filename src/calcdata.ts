@@ -1,5 +1,6 @@
 import {
     endsWith,
+    findIndexDifference,
     readCSVSync,
     readFilesFromFolderCallback,
     writeCSVSync,
@@ -17,12 +18,14 @@ export function calcData() {
         console.log(c.greenBright(file));
 
         inData.map((row, i) => {
-            if (i === inData.length - 3) {
+            if (i === inData.length - 5) {
                 Object.keys(row).map((key, j) => {
                     if (endsWith(key, ' SP')) {
                         const SP = row[key];
                         const BP = row[key.replace(" SP", " BP")]
-                        console.log(key, SP, BP, BP - SP)
+                        const CP = row[key.replace(" SP", "")]
+
+                        console.log(key, c.blueBright(CP), SP, BP, c.redBright(findIndexDifference(BP, SP).toFixed(0)), c.redBright(findIndexDifference(CP, SP).toFixed(0)))
                     }
 
                 })
