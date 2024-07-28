@@ -319,3 +319,31 @@ export function readFilesFromFolderCallback(
     }
   });
 }
+
+/**
+ * Checks if a string ends with a given substring.
+ * @param str - The string to check.
+ * @param searchString - The substring to look for at the end of `str`.
+ * @param position - Optional. The position in `str` at which to end the search. Defaults to `str.length`.
+ * @returns True if `str` ends with `searchString`, false otherwise.
+ */
+export function endsWith(str: string, searchString: string, position?: number): boolean {
+  const strLength = str.length;
+  const searchStringLength = searchString.length;
+
+  // Default position is the end of the string
+  if (position === undefined || position > strLength) {
+    position = strLength;
+  }
+
+  // Calculate the start position of the search string within the main string
+  const start = position - searchStringLength;
+
+  // If start is negative, searchString is longer than the part of str we are checking
+  if (start < 0) {
+    return false;
+  }
+
+  // Check if the substring from start to the end of str matches searchString
+  return str.substring(start, position) === searchString;
+}

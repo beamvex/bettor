@@ -1,30 +1,41 @@
 import {
-  readCSVSync,
-  readFilesFromFolderCallback,
-  writeCSVSync,
+    endsWith,
+    readCSVSync,
+    readFilesFromFolderCallback,
+    writeCSVSync,
 } from "./utils";
+import * as c from "ansi-colors";
+
 
 export function calcData() {
-  readFilesFromFolderCallback("data/2024/07/27/", (file) => {
-    if (file.indexOf("_calced.csv") === -1) {
-      const inData = readCSVSync(file);
 
-      let startRow;
 
-      inData.map((row) => {
-        let totelPercent = 0;
+    readFilesFromFolderCallback("data/2024/07/28/", (file) => {
 
-        Object.keys(row).map((key) => {
-          if (key !== "status" && key !== "suspended") {
-            const value = row[key];
-            totelPercent += 100 / value;
-          }
+        const inData = readCSVSync(file);
+
+        console.log(c.greenBright(file));
+
+        inData.map((row, i) => {
+            if (i === inData.length - 3) {
+                Object.keys(row).map((key, j) => {
+                    if (endsWith(key, ' SP')) {
+                        const SP = row[key];
+                        const BP = row[key.replace(" SP", " BP")]
+                        console.log(key, SP, BP, BP - SP)
+                    }
+
+                })
+
+            }
         });
 
-        row["totalPercent"] = totelPercent.toFixed(2);
-      });
+    });
 
-      writeCSVSync(file.replace(".csv", "_calced.csv"), inData);
-    }
-  });
+
+
+
 }
+
+
+calcData();
