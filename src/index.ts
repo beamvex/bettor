@@ -124,17 +124,15 @@ const mainFunc = async () => {
         if (race.page) {
           const raceData = await playRace(browser, race);
 
-          process.stdout.write(ansiEscapes.eraseLine)
+          process.stdout.write(ansiEscapes.eraseLine);
           console.log(raceData.name);
 
-          basePath + "/.cachedg.json"
+          basePath + "/.cachedg.json";
         }
       });
 
       // save state
       writeJsonFileSync(basePath + "/.cachedg.json", races);
-
-      calcData();
 
       m = 0;
     }

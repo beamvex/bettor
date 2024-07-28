@@ -66,7 +66,6 @@ export const playRace = async (
     isSuspendned = true;
   }
 
-
   let status = "";
   const element = await page1.$("div.market-status");
 
@@ -146,62 +145,149 @@ export const playRace = async (
 
   // process.stdout.write(cursorTo(0, 0));
 
-  //printRaceDetails(name, results, race, winner, status, isSuspendned);
+  if (calcRaceDetails(results, race, winner)) {
+    let headerLine = "";
+    let outLine = "";
 
-  let headerLine = "";
-  let outLine = "";
+    results.map((result) => {
+      if (headerLine.length > 0) {
+        headerLine += ",";
+      }
+      headerLine += result.runnerName.text;
 
-  results.map((result) => {
+      if (outLine.length > 0) {
+        outLine += ",";
+      }
+      if (result.prices[2]) {
+        outLine += result.prices[2].prices.price;
+      } else {
+        outLine += 0;
+      }
+    });
+
+    results.map((result) => {
+      if (headerLine.length > 0) {
+        headerLine += ",";
+      }
+      headerLine += result.runnerName.text + "SP";
+
+      if (outLine.length > 0) {
+        outLine += ",";
+      }
+      if (result.startBack) {
+        outLine += result.startBack;
+      } else {
+        outLine += 0;
+      }
+    });
+
+    results.map((result) => {
+      if (headerLine.length > 0) {
+        headerLine += ",";
+      }
+      headerLine += result.runnerName.text + "BP";
+
+      if (outLine.length > 0) {
+        outLine += ",";
+      }
+      if (result.bestBack) {
+        outLine += result.bestBack;
+      } else {
+        outLine += 0;
+      }
+    });
 
     if (headerLine.length > 0) {
-      headerLine += ","
+      headerLine += ",";
     }
-    headerLine += result.runnerName.text;
+    headerLine += "status";
+
+    if (headerLine.length > 0) {
+      headerLine += ",";
+    }
+    headerLine += "suspended";
 
     if (outLine.length > 0) {
-      outLine += ","
-    }
-    if (result.prices[2]) {
-      outLine += result.prices[2].prices.price;
+      outLine += ",";
     }
 
+    outLine += status;
 
-  });
+    if (outLine.length > 0) {
+      outLine += ",";
+    }
 
-  if (headerLine.length > 0) {
-    headerLine += ","
+    outLine += isSuspendned;
+
+    const basePath = createNestedFoldersByDate("./data/");
+
+    const filename = `${basePath}/${name.replace(":", "_").trim()}.csv`;
+
+    appendToFileSync(filename, outLine, headerLine);
   }
-  headerLine += "status";
-
-  if (headerLine.length > 0) {
-    headerLine += ","
-  }
-  headerLine += "suspended"
-
-  if (outLine.length > 0) {
-    outLine += ","
-  }
-
-  outLine += status;
-
-  if (outLine.length > 0) {
-    outLine += ","
-  }
-
-  outLine += isSuspendned;
-
-
-  const basePath = createNestedFoldersByDate("./data/");
-
-  const filename = (`${basePath}/${name.replace(":", "_").trim()}.csv`)
-
-  appendToFileSync(filename, outLine, headerLine);
-
   //console.log(JSON.stringify(results, null, 2));
 
   race.status = status;
 
   return output;
+};
+
+export const calcRaceDetails = (
+  results: IRunner[],
+  race: IRaceTime,
+  winner
+): boolean => {
+  let totelPercent = 0;
+  let bestTotalPercent = 0;
+  let startTotalPercent = 0;
+
+  results.map((e) => {
+    const backPrice = e.prices[2]?.prices.price;
+
+    if (backPrice) {
+      const backPercent = backPrice ? 100 / Number(backPrice) : 0;
+      totelPercent += backPercent;
+    }
+  });
+
+  if (totelPercent < 103) {
+    results.map((e) => {
+      const runnerName = e.runnerName?.text;
+
+      const runner: IRunner = race.results[runnerName] ?? {
+        runnerName: { text: runnerName },
+        prices: [],
+      };
+
+      const backPrice = e.prices[2]?.prices.price;
+
+      if (backPrice) {
+        if (!runner.bestBack || Number(backPrice) > runner.bestBack) {
+          runner.bestBack = Number(backPrice);
+        }
+
+        if (!runner.worstBack || Number(backPrice) < runner.worstBack) {
+          runner.worstBack = Number(backPrice);
+        }
+
+        if (!runner.startBack) {
+          runner.startBack = Number(backPrice);
+        }
+
+        const bestPercent = backPrice ? 100 / runner.bestBack : 0;
+        bestTotalPercent += bestPercent;
+
+        const startPercent = runner.startBack ? 100 / runner.startBack : 0;
+        startTotalPercent += startPercent;
+      }
+    });
+
+    race.startTotalPercent = startTotalPercent;
+    race.bestTotalPercent = bestTotalPercent;
+
+    return true;
+  }
+  return false;
 };
 
 export const printRaceDetails = (
@@ -215,13 +301,13 @@ export const printRaceDetails = (
   process.stdout.write(eraseLine);
   let topBar = c.bgGreenBright;
   if (isSuspendned) {
-    topBar = c.bgRedBright
+    topBar = c.bgRedBright;
   }
   process.stdout.write(
     topBar(c.bold(name.padEnd(125))) +
-    topBar(c.bold(status.padEnd(10))) +
-    topBar(c.bold(String(isSuspendned).padEnd(10))) +
-    "\r\n"
+      topBar(c.bold(status.padEnd(10))) +
+      topBar(c.bold(String(isSuspendned).padEnd(10))) +
+      "\r\n"
   );
 
   process.stdout.write(eraseLine + "\n\r");
