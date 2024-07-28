@@ -169,7 +169,7 @@ export const playRace = async (
       if (headerLine.length > 0) {
         headerLine += ",";
       }
-      headerLine += result.runnerName.text + "SP";
+      headerLine += result.runnerName.text + " SP";
 
       if (outLine.length > 0) {
         outLine += ",";
@@ -185,7 +185,7 @@ export const playRace = async (
       if (headerLine.length > 0) {
         headerLine += ",";
       }
-      headerLine += result.runnerName.text + "BP";
+      headerLine += result.runnerName.text + " BP";
 
       if (outLine.length > 0) {
         outLine += ",";
@@ -241,6 +241,9 @@ export const calcRaceDetails = (
   let bestTotalPercent = 0;
   let startTotalPercent = 0;
 
+  if (!race.results) {
+    race.results = {};
+  }
   results.map((e) => {
     const backPrice = e.prices[2]?.prices.price;
 
@@ -258,6 +261,8 @@ export const calcRaceDetails = (
         runnerName: { text: runnerName },
         prices: [],
       };
+
+      race.results[runnerName] = runner;
 
       const backPrice = e.prices[2]?.prices.price;
 

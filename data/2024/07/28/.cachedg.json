@@ -291,7 +291,7 @@
     "raceTime": "2024-07-28T13:18:00.000Z",
     "raceStartTime": "2024-07-28T13:13:00.000Z",
     "results": {},
-    "status": "",
+    "status": " Closed",
     "startTotalPercent": 0,
     "bestTotalPercent": 0
   },
@@ -302,8 +302,56 @@
     "minutes": 23,
     "raceTime": "2024-07-28T13:23:00.000Z",
     "raceStartTime": "2024-07-28T13:18:00.000Z",
-    "results": {},
-    "status": ""
+    "results": {
+      "Lossies Ace": {
+        "runnerName": {
+          "text": "Lossies Ace"
+        },
+        "prices": [],
+        "bestBack": 2.74,
+        "worstBack": 2.74,
+        "startBack": 2.74
+      },
+      "A Day Late": {
+        "runnerName": {
+          "text": "A Day Late"
+        },
+        "prices": [],
+        "bestBack": 5.4,
+        "worstBack": 5.4,
+        "startBack": 5.4
+      },
+      "Punk Rock Hippy": {
+        "runnerName": {
+          "text": "Punk Rock Hippy"
+        },
+        "prices": [],
+        "bestBack": 5.6,
+        "worstBack": 5.6,
+        "startBack": 5.6
+      },
+      "Candolim Cracker": {
+        "runnerName": {
+          "text": "Candolim Cracker"
+        },
+        "prices": [],
+        "bestBack": 19.5,
+        "worstBack": 19.5,
+        "startBack": 19.5
+      },
+      "Matts Syd": {
+        "runnerName": {
+          "text": "Matts Syd"
+        },
+        "prices": [],
+        "bestBack": 4.2,
+        "worstBack": 4.2,
+        "startBack": 4.2
+      }
+    },
+    "status": " Closed",
+    "startTotalPercent": 0,
+    "bestTotalPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231148127",
