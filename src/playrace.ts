@@ -166,6 +166,15 @@ export const playRace = async (
     });
 
     results.map((result) => {
+      const runnerName = result.runnerName?.text;
+
+      const runner: IRunner = race.results[runnerName] ?? {
+        runnerName: { text: runnerName },
+        prices: [],
+      };
+
+      race.results[runnerName] = runner;
+
       if (headerLine.length > 0) {
         headerLine += ",";
       }
@@ -174,14 +183,23 @@ export const playRace = async (
       if (outLine.length > 0) {
         outLine += ",";
       }
-      if (result.startBack) {
-        outLine += result.startBack;
+      if (runner.startBack) {
+        outLine += runner.startBack;
       } else {
         outLine += 0;
       }
     });
 
     results.map((result) => {
+      const runnerName = result.runnerName?.text;
+
+      const runner: IRunner = race.results[runnerName] ?? {
+        runnerName: { text: runnerName },
+        prices: [],
+      };
+
+      race.results[runnerName] = runner;
+
       if (headerLine.length > 0) {
         headerLine += ",";
       }
@@ -190,8 +208,8 @@ export const playRace = async (
       if (outLine.length > 0) {
         outLine += ",";
       }
-      if (result.bestBack) {
-        outLine += result.bestBack;
+      if (runner.bestBack) {
+        outLine += runner.bestBack;
       } else {
         outLine += 0;
       }

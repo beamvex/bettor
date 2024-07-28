@@ -360,8 +360,65 @@
     "minutes": 31,
     "raceTime": "2024-07-28T13:31:00.000Z",
     "raceStartTime": "2024-07-28T13:26:00.000Z",
-    "results": {},
-    "status": ""
+    "results": {
+      "Pelorus Jack": {
+        "runnerName": {
+          "text": "Pelorus Jack"
+        },
+        "prices": [],
+        "bestBack": 1.98,
+        "worstBack": 1.76,
+        "startBack": 1.98
+      },
+      "Kilgarran Juliet": {
+        "runnerName": {
+          "text": "Kilgarran Juliet"
+        },
+        "prices": [],
+        "bestBack": 19.5,
+        "worstBack": 16,
+        "startBack": 16.5
+      },
+      "Da Butcher Said": {
+        "runnerName": {
+          "text": "Da Butcher Said"
+        },
+        "prices": [],
+        "bestBack": 20,
+        "worstBack": 19.5,
+        "startBack": 19.5
+      },
+      "Geelo Dobbie": {
+        "runnerName": {
+          "text": "Geelo Dobbie"
+        },
+        "prices": [],
+        "bestBack": 6.6,
+        "worstBack": 4.6,
+        "startBack": 4.6
+      },
+      "Mystical Sofia": {
+        "runnerName": {
+          "text": "Mystical Sofia"
+        },
+        "prices": [],
+        "bestBack": 11,
+        "worstBack": 10,
+        "startBack": 11
+      },
+      "No Escape": {
+        "runnerName": {
+          "text": "No Escape"
+        },
+        "prices": [],
+        "bestBack": 10.5,
+        "worstBack": 9.6,
+        "startBack": 10
+      }
+    },
+    "status": " Closed",
+    "startTotalPercent": 0,
+    "bestTotalPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231147836",
@@ -369,7 +426,9 @@
     "hours": 14,
     "minutes": 41,
     "raceTime": "2024-07-28T13:41:00.000Z",
-    "raceStartTime": "2024-07-28T13:36:00.000Z"
+    "raceStartTime": "2024-07-28T13:36:00.000Z",
+    "results": {},
+    "status": ""
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231148129",
