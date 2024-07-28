@@ -1,6 +1,7 @@
 import { Locator, Page } from "playwright";
 
 export interface IRaceTime {
+  totalPercent?: number;
   bestTotalPercent?: number;
   startTotalPercent?: number;
   href: string;

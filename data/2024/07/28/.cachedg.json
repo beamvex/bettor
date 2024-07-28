@@ -427,8 +427,56 @@
     "minutes": 41,
     "raceTime": "2024-07-28T13:41:00.000Z",
     "raceStartTime": "2024-07-28T13:36:00.000Z",
-    "results": {},
-    "status": ""
+    "results": {
+      "Swift Yurt": {
+        "runnerName": {
+          "text": "Swift Yurt"
+        },
+        "prices": [],
+        "bestBack": 6.2,
+        "worstBack": 5.7,
+        "startBack": 6.2
+      },
+      "Uniform Lady": {
+        "runnerName": {
+          "text": "Uniform Lady"
+        },
+        "prices": [],
+        "bestBack": 7.6,
+        "worstBack": 6,
+        "startBack": 6
+      },
+      "Im Justa Pealing": {
+        "runnerName": {
+          "text": "Im Justa Pealing"
+        },
+        "prices": [],
+        "bestBack": 5.1,
+        "worstBack": 4.4,
+        "startBack": 4.6
+      },
+      "Gingers Shelby": {
+        "runnerName": {
+          "text": "Gingers Shelby"
+        },
+        "prices": [],
+        "bestBack": 3.7,
+        "worstBack": 3.6,
+        "startBack": 3.65
+      },
+      "Ingrids Wish": {
+        "runnerName": {
+          "text": "Ingrids Wish"
+        },
+        "prices": [],
+        "bestBack": 4.8,
+        "worstBack": 4.2,
+        "startBack": 4.8
+      }
+    },
+    "status": " Closed",
+    "startTotalPercent": 0,
+    "bestTotalPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231148129",
@@ -436,7 +484,58 @@
     "hours": 14,
     "minutes": 49,
     "raceTime": "2024-07-28T13:49:00.000Z",
-    "raceStartTime": "2024-07-28T13:44:00.000Z"
+    "raceStartTime": "2024-07-28T13:44:00.000Z",
+    "results": {
+      "Velvet Pablo": {
+        "runnerName": {
+          "text": "Velvet Pablo"
+        },
+        "prices": [],
+        "bestBack": 8.2,
+        "worstBack": 8.2,
+        "startBack": 8.2
+      },
+      "Easy Creed": {
+        "runnerName": {
+          "text": "Easy Creed"
+        },
+        "prices": [],
+        "bestBack": 2.16,
+        "worstBack": 2.16,
+        "startBack": 2.16
+      },
+      "Headford Tadgh": {
+        "runnerName": {
+          "text": "Headford Tadgh"
+        },
+        "prices": [],
+        "bestBack": 3.65,
+        "worstBack": 3.65,
+        "startBack": 3.65
+      },
+      "Easy Ride Bo": {
+        "runnerName": {
+          "text": "Easy Ride Bo"
+        },
+        "prices": [],
+        "bestBack": 8.2,
+        "worstBack": 8.2,
+        "startBack": 8.2
+      },
+      "Ivy Hill Sancho": {
+        "runnerName": {
+          "text": "Ivy Hill Sancho"
+        },
+        "prices": [],
+        "bestBack": 22,
+        "worstBack": 22,
+        "startBack": 22
+      }
+    },
+    "status": "",
+    "totalPercent": 102.62925501816245,
+    "startTotalPercent": 102.62925501816245,
+    "bestTotalPercent": 102.62925501816245
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231147838",
