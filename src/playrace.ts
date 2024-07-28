@@ -145,7 +145,7 @@ export const playRace = async (
 
   // process.stdout.write(cursorTo(0, 0));
 
-  if (calcRaceDetails(results, race, winner)) {
+  if (calcRaceDetails(results, race, winner) && !isSuspendned) {
     let headerLine = "";
     let outLine = "";
 
