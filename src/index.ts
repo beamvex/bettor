@@ -11,7 +11,7 @@ import {
   readJsonFileSync,
   writeJsonFileSync,
 } from "./utils";
-import { statusBar } from "./statusbar";
+import { statusBar } from "./statusbar";  
 
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
