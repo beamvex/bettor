@@ -11,7 +11,7 @@ import * as c from "ansi-colors";
 export function calcData() {
 
 
-    readFilesFromFolderCallback("data/2024/07/28/", (file) => {
+    readFilesFromFolderCallback("data/2024/07/29/", (file) => {
 
         const inData = readCSVSync(file);
 
