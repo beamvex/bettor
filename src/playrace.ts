@@ -149,8 +149,8 @@ export const playRace = async (
     let headerLine = "";
     let outLine = "";
 
-    headerLine += "TP, SP, BP";
-    outLine += `${race.totalPercent?.toFixed(2)}, ${race.startTotalPercent?.toFixed(2)}, ${race.bestTotalPercent?.toFixed(2)}`;
+    headerLine += "TP, SP, BP, WB";
+    outLine += `${race.totalPercent?.toFixed(2)}, ${race.startTotalPercent?.toFixed(2)}, ${race.bestTotalPercent?.toFixed(2)}, ${race.withBuyPercent?.toFixed(2)}`;
 
     results.map((result) => {
       if (headerLine.length > 0) {
@@ -218,6 +218,31 @@ export const playRace = async (
       }
     });
 
+    results.map((result) => {
+      const runnerName = result.runnerName?.text;
+
+      const runner: IRunner = race.results[runnerName] ?? {
+        runnerName: { text: runnerName },
+        prices: [],
+      };
+
+      race.results[runnerName] = runner;
+
+      if (headerLine.length > 0) {
+        headerLine += ",";
+      }
+      headerLine += result.runnerName.text + " WB";
+
+      if (outLine.length > 0) {
+        outLine += ",";
+      }
+      if (runner.buyBack) {
+        outLine += runner.buyBack;
+      } else {
+        outLine += 0;
+      }
+    });
+
     if (headerLine.length > 0) {
       headerLine += ",";
     }
@@ -261,6 +286,7 @@ export const calcRaceDetails = (
   let totelPercent = 0;
   let bestTotalPercent = 0;
   let startTotalPercent = 0;
+  let withBuyPercent = 0;
 
   if (!race.results) {
     race.results = {};
@@ -275,6 +301,7 @@ export const calcRaceDetails = (
   });
 
   if (totelPercent < 103) {
+    let first = false;
     results.map((e) => {
       const runnerName = e.runnerName?.text;
 
@@ -288,6 +315,8 @@ export const calcRaceDetails = (
       const backPrice = e.prices[2]?.prices.price;
 
       if (backPrice) {
+        runner.currentBack = Number(backPrice);
+
         if (!runner.bestBack || Number(backPrice) > runner.bestBack) {
           runner.bestBack = Number(backPrice);
         }
@@ -297,6 +326,7 @@ export const calcRaceDetails = (
         }
 
         if (!runner.startBack) {
+          first = true;
           runner.startBack = Number(backPrice);
         }
 
@@ -308,9 +338,37 @@ export const calcRaceDetails = (
       }
     });
 
+    if (first) {
+      const startPrices = Object.keys(race.results).map((key) => {
+        return { name: key, startBack: race.results[key].startBack };
+      });
+
+      const ordered = startPrices.sort((a, b) => a.startBack - b.startBack);
+
+      const top = ordered.slice(0, 3);
+
+      top.map((t) => {
+        race.results[t.name].buyBack = race.results[t.name].startBack;
+      });
+    }
+
+    Object.keys(race.results).map((key) => {
+      const runner = race.results[key];
+
+      const buyPercent =
+        runner.buyBack > 0
+          ? 100 / runner.buyBack
+          : runner.startBack > 0
+            ? 100 / runner.startBack
+            : 0;
+
+      withBuyPercent += buyPercent;
+    });
+
     race.totalPercent = totelPercent;
     race.startTotalPercent = startTotalPercent;
     race.bestTotalPercent = bestTotalPercent;
+    race.withBuyPercent = withBuyPercent;
 
     return true;
   }

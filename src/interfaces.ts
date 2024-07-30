@@ -1,6 +1,7 @@
 import { Locator, Page } from "playwright";
 
 export interface IRaceTime {
+  withBuyPercent?: number;
   totalPercent?: number;
   bestTotalPercent?: number;
   startTotalPercent?: number;
@@ -34,6 +35,8 @@ export interface IRunner {
   bestBack?: number;
   worstBack?: number;
   startBack?: number;
+  buyBack?: number;
+  currentBack?: number;
 }
 
 export interface IPlayRaceOutput {

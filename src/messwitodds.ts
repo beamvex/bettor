@@ -77,10 +77,11 @@ var newLine = 0;
 
 sequence.map((e) => {
   process.stdout.write(mxFr1.format(e).padStart(10));
+  process.stdout.write(",");
   process.stdout.write(mxFr1.format(100 / e).padStart(10));
   process.stdout.write("%");
   newLine++;
-  if (newLine % 10 === 0) {
+  if (newLine % 1 === 0) {
     process.stdout.write("\r\n");
   }
 });
