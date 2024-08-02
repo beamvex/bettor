@@ -30,7 +30,9 @@ export function calcData() {
                 const arr = [];
 
                 Object.keys(row).map((key) => {
-                    arr.push({ price: row[key], key });
+                    if (endsWith(key, ' SP')) {
+                        arr.push({ price: row[key], key });
+                    }
                 });
 
                 const sorted = arr.sort((a, b) => b.price - a.price);
@@ -55,14 +57,20 @@ export function calcData() {
 
                         console.log(elm.key, c.blueBright(SP), c.yellowBright(BP), c.magentaBright(CP), BP > SP ? c.greenBright((BP - SP).toFixed(2)) : c.redBright("0"));
 
+                        if (j < sorted.length - 1) {
+                            TSPP += SPP
+                            BTSPP += bettorSPP
+                            FTPP += FPP
 
-                        TSPP += SPP
-                        BTSPP += bettorSPP
-                        FTPP += FPP
+                            const BPP = (100 / BP);
 
-                        const BPP = (100 / BP);
+                            TBPP += SPP;
+                        } else {
+                            //TSPP += SPP
+                            const BPP = (100 / BP);
 
-                        TBPP += BPP;
+                            TBPP += BPP;
+                        }
 
                     }
 
