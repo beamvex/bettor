@@ -343,7 +343,7 @@ export const calcRaceDetails = (
         return { name: key, startBack: race.results[key].startBack };
       });
 
-      const ordered = startPrices.sort((a, b) => a.startBack - b.startBack);
+      const ordered = startPrices.sort((a, b) => b.startBack - a.startBack);
 
       const top = ordered.slice(0, 3);
 
@@ -390,9 +390,9 @@ export const printRaceDetails = (
   }
   process.stdout.write(
     topBar(c.bold(name.padEnd(125))) +
-      topBar(c.bold(status.padEnd(10))) +
-      topBar(c.bold(String(isSuspendned).padEnd(10))) +
-      "\r\n"
+    topBar(c.bold(status.padEnd(10))) +
+    topBar(c.bold(String(isSuspendned).padEnd(10))) +
+    "\r\n"
   );
 
   process.stdout.write(eraseLine + "\n\r");

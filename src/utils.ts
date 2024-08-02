@@ -34,7 +34,7 @@ const filePath = path.join(__dirname, "data.json");
 export function findInSequence(num: number, steps: number): number | null {
   let low = 0;
   let high = ODDS_SEQUENCE.length - 1;
-  
+
   while (low <= high) {
     const mid = Math.floor((low + high) / 2);
     if (ODDS_SEQUENCE[mid] <= num) {
@@ -43,9 +43,9 @@ export function findInSequence(num: number, steps: number): number | null {
       high = mid - 1;
     }
   }
-  
+
   let targetIndex = low + steps;
-  
+
   if (targetIndex >= 0 && targetIndex < ODDS_SEQUENCE.length) {
     return ODDS_SEQUENCE[targetIndex];
   } else {
@@ -204,10 +204,10 @@ export const addMinutes = (date: Date, minutes: number): Date => {
 export function appendToFileSync(
   filePath: string,
   data: string,
-  firstLine: string
+  firstLine: string, blat: boolean = false
 ): void {
   try {
-    if (!fs.existsSync(filePath)) {
+    if (!fs.existsSync(filePath) || blat) {
       // File does not exist, write the first line
       fs.writeFileSync(filePath, firstLine + "\n", "utf8");
       //console.log(`File ${filePath} created with the first line.`);
