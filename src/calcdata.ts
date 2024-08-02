@@ -1,6 +1,7 @@
 import {
     endsWith,
     findIndexDifference,
+    findInSequence,
     readCSVSync,
     readFilesFromFolderCallback,
     writeCSVSync,
@@ -19,16 +20,25 @@ export function calcData() {
 
         inData.map((row, i) => {
             if (i === inData.length - 5) {
+                let TSPP = 0;
+                let BTSPP = 0;
                 Object.keys(row).map((key, j) => {
                     if (endsWith(key, ' SP')) {
                         const SP = row[key];
                         const BP = row[key.replace(" SP", " BP")]
                         const CP = row[key.replace(" SP", "")]
-
-                        console.log(key, c.blueBright(CP), SP, BP, c.redBright(findIndexDifference(BP, SP).toFixed(0)), c.redBright(findIndexDifference(CP, SP).toFixed(0)))
+//  SP, BP, c.redBright(findIndexDifference(BP, SP).toFixed(0)), c.redBright(findIndexDifference(CP, SP).toFixed(0))
+                        const SPP = (100/SP);
+                        const bettorSP = findInSequence(SP, 1);
+                        const bettorSPP = (100/bettorSP);
+                        console.log(key, c.blueBright(SP), c.yellow(SPP.toFixed(2)), c.greenBright(String(bettorSP)), c.yellowBright(bettorSPP.toFixed(2)) );
+                        TSPP += SPP
+                        BTSPP += bettorSPP
                     }
 
                 })
+
+                console.log(TSPP.toFixed(2), BTSPP.toFixed(2))
 
             }
         });

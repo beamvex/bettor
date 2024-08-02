@@ -31,6 +31,28 @@ export const ODDS_SEQUENCE: number[] = [
 
 const filePath = path.join(__dirname, "data.json");
 
+export function findInSequence(num: number, steps: number): number | null {
+  let low = 0;
+  let high = ODDS_SEQUENCE.length - 1;
+  
+  while (low <= high) {
+    const mid = Math.floor((low + high) / 2);
+    if (ODDS_SEQUENCE[mid] <= num) {
+      low = mid + 1;
+    } else {
+      high = mid - 1;
+    }
+  }
+  
+  let targetIndex = low + steps;
+  
+  if (targetIndex >= 0 && targetIndex < ODDS_SEQUENCE.length) {
+    return ODDS_SEQUENCE[targetIndex];
+  } else {
+    return null;
+  }
+}
+
 // Function to read JSON file
 export function readJsonFileSync(file: string): any {
   try {
