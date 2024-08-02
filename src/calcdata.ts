@@ -22,23 +22,42 @@ export function calcData() {
             if (i === inData.length - 5) {
                 let TSPP = 0;
                 let BTSPP = 0;
-                Object.keys(row).map((key, j) => {
-                    if (endsWith(key, ' SP')) {
-                        const SP = row[key];
-                        const BP = row[key.replace(" SP", " BP")]
-                        const CP = row[key.replace(" SP", "")]
+                let FTPP = 0;
+
+                const arr = [];
+
+                Object.keys(row).map((key) => {
+                    arr.push({price: row[key], key});
+                });
+
+                const sorted = arr.sort((a,b)=>b.price - a.price);
+
+                sorted.map((elm, j) => {
+                    if (endsWith(elm.key, ' SP')) {
+                        const SP = elm.price;
+                        const BP = row[elm.key.replace(" SP", " BP")]
+                        const CP = row[elm.key.replace(" SP", "")]
 //  SP, BP, c.redBright(findIndexDifference(BP, SP).toFixed(0)), c.redBright(findIndexDifference(CP, SP).toFixed(0))
                         const SPP = (100/SP);
-                        const bettorSP = findInSequence(SP, 1);
+
+                        const TP = findInSequence(SP, 5 );
+
+                        const bettorSP = SP<5 ? TP :SP;
                         const bettorSPP = (100/bettorSP);
-                        console.log(key, c.blueBright(SP), c.yellow(SPP.toFixed(2)), c.greenBright(String(bettorSP)), c.yellowBright(bettorSPP.toFixed(2)) );
+
+                        const color = BP >= bettorSP ? c.bgGreenBright: c.bgRedBright;
+
+                        const FP = BP >= bettorSP ? TP :CP;
+                        const FPP= (100/FP);
+                        console.log(elm.key, c.blueBright(SP), c.yellow(SPP.toFixed(2)), c.magentaBright(String(bettorSP)), c.yellowBright(bettorSPP.toFixed(2)), color(String(BP)), c.cyanBright(FP) );
                         TSPP += SPP
                         BTSPP += bettorSPP
+                        FTPP += FPP
                     }
 
                 })
 
-                console.log(TSPP.toFixed(2), BTSPP.toFixed(2))
+                console.log(TSPP.toFixed(2), BTSPP.toFixed(2), FTPP.toFixed(2))
 
             }
         });
