@@ -11,7 +11,7 @@ import {
   readJsonFileSync,
   writeJsonFileSync,
 } from "./utils";
-import { statusBar } from "./statusbar";  
+import { statusBar } from "./statusbar";
 
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
@@ -162,12 +162,14 @@ const mainFunc = async () => {
 
     const remainTime = getRemainTime(nextRace.raceTime, now);
     statusBar(
-      `\t\tWaiting...\t${c.redBright(getTimeString(now))}\tNext Race: ${c.green(
-        nextRace.text
-      )} in ${c.cyanBright(remainTime)} at ${c.blue(
-        c.underline(nextRace.href)
-      )}`
-    );
+      `\t\tWaiting...\t${c.redBright(getTimeString(now))}`);
+    /*
+    \tNext Race: ${c.green(
+      nextRace.text
+    )} in ${c.cyanBright(remainTime)} at ${c.blue(
+      c.underline(nextRace.href)
+    )}`
+  );*/
 
     return false;
   });
