@@ -17,12 +17,12 @@ export const getRaceData = async (
     return e.textContent;
   });
 
-  let isSuspendned = false;
+  let isSuspended = false;
 
   const suspended = await page1.$("div.suspended");
 
   if (suspended) {
-    isSuspendned = true;
+    isSuspended = true;
   }
 
   let status = "";
@@ -88,7 +88,7 @@ export const getRaceData = async (
 
   const output = {
     winner,
-    isSuspendned,
+    isSuspended,
     race,
     results,
     name,

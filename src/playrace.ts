@@ -86,6 +86,7 @@ export const calcRaceDetails = (
   });
 
   race.totalBackPercent = totalBackPercent;
+  race.totalLayPercent = totalLayPercent;
 
   return true;
 };
