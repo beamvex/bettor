@@ -41,9 +41,8 @@ export interface IRunner {
 
 export interface IPlayRaceOutput {
   winner?: string;
-  chosen: IRunner;
-  chosenPrice: number;
   race: IRaceTime;
   results: IRunner[];
   name?: string;
+  isSuspended?: boolean;
 }

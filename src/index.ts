@@ -122,7 +122,7 @@ const mainFunc = async () => {
         }
 
         if (race.page) {
-          const raceData = await playRace(browser, race);
+          const raceData = await playRace(race);
 
           process.stdout.write(ansiEscapes.eraseLine);
           console.log(raceData.name);
@@ -144,16 +144,6 @@ const mainFunc = async () => {
       if (i > 5) {
         i = 0;
       }
-      /*
-      if (now.getTime() > nextRace.raceStartTime.getTime()) {
-        nextRace.page = page;
-
-        await nextRace.page.goto(nextRace.href);
-
-        nextRace = getNextRace(races, now);
-
-        process.stdout.write(ansiEscapes.clearScreen);
-      }*/
     }
 
     if (!nextRace) {
@@ -161,15 +151,7 @@ const mainFunc = async () => {
     }
 
     const remainTime = getRemainTime(nextRace.raceTime, now);
-    statusBar(
-      `\t\tWaiting...\t${c.redBright(getTimeString(now))}`);
-    /*
-    \tNext Race: ${c.green(
-      nextRace.text
-    )} in ${c.cyanBright(remainTime)} at ${c.blue(
-      c.underline(nextRace.href)
-    )}`
-  );*/
+    statusBar(`\t\tWaiting...\t${c.redBright(getTimeString(now))}`);
 
     return false;
   });
