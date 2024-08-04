@@ -93,7 +93,12 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
       const backIdx = findNumberIndex(Number(back));
       const layIdx = findNumberIndex(Number(lay));
 
-      console.log(result.runnerName.text, back, lay, layIdx - backIdx);
+      console.log(
+        result.runnerName.text,
+        c.greenBright(String(back)),
+        c.magentaBright(String(lay)),
+        layIdx - backIdx
+      );
     });
 
     process.stdout.write(eraseLine);

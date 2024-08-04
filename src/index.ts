@@ -65,11 +65,18 @@ const mainFunc = async () => {
 
   let i = 0;
   let m = 0;
+  let count = 0;
 
   await mainLooper(async (): Promise<boolean> => {
     now = new Date();
 
     const monitor = getRacesToMonitor(races, now);
+
+    if (count > 0 && monitor.length !== count) {
+      process.stdout.write(ansiEscapes.clearScreen);
+    }
+
+    count = monitor.length;
 
     m++;
 
