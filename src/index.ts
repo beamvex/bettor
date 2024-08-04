@@ -15,8 +15,6 @@ import { statusBar } from "./statusbar";
 
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
-import { BrowserContext } from "playwright";
-import { calcData } from "./calcdata";
 
 const CHROME_HOME = "chrome://new-tab-page/";
 

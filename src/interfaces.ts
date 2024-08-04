@@ -1,10 +1,9 @@
 import { Locator, Page } from "playwright";
 
 export interface IRaceTime {
-  withBuyPercent?: number;
-  totalPercent?: number;
-  bestTotalPercent?: number;
-  startTotalPercent?: number;
+  totalBackPercent?: number;
+  totalLayPercent?: number;
+
   href: string;
   text: string;
   hours: number;
@@ -45,4 +44,5 @@ export interface IPlayRaceOutput {
   results: IRunner[];
   name?: string;
   isSuspended?: boolean;
+  status?: string;
 }

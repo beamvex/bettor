@@ -82,6 +82,8 @@ export const getRaceData = async (
     };
   });
 
+  race.status = status;
+
   const results: IRunner[] = await Promise.all(unresolvedPromises);
 
   const output = {
@@ -90,6 +92,7 @@ export const getRaceData = async (
     race,
     results,
     name,
+    status,
   };
 
   if (!race.results) {
