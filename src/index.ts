@@ -122,9 +122,6 @@ const mainFunc = async () => {
         if (race.page) {
           const raceData = await playRace(race);
 
-          process.stdout.write(ansiEscapes.eraseLine);
-          console.log(raceData.name);
-
           basePath + "/.cachedg.json";
         }
       });
