@@ -18,10 +18,10 @@
     "minutes": 9,
     "raceTime": "2024-08-04T14:09:00.000Z",
     "raceStartTime": "2024-08-04T14:04:00.000Z",
-    "status": "",
+    "status": " Closed",
     "results": {},
-    "totalBackPercent": 103.16289087022392,
-    "totalLayPercent": 97.53066135974453
+    "totalBackPercent": 0,
+    "totalLayPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231398026",
@@ -30,10 +30,10 @@
     "minutes": 11,
     "raceTime": "2024-08-04T14:11:00.000Z",
     "raceStartTime": "2024-08-04T14:06:00.000Z",
-    "status": "",
+    "status": " Closed",
     "results": {},
-    "totalBackPercent": 108.12164888251844,
-    "totalLayPercent": 95.5356741766916
+    "totalBackPercent": 0,
+    "totalLayPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231397520",
@@ -41,7 +41,11 @@
     "hours": 15,
     "minutes": 19,
     "raceTime": "2024-08-04T14:19:00.000Z",
-    "raceStartTime": "2024-08-04T14:14:00.000Z"
+    "raceStartTime": "2024-08-04T14:14:00.000Z",
+    "status": " Closed",
+    "results": {},
+    "totalBackPercent": 0,
+    "totalLayPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231398543",
@@ -49,7 +53,11 @@
     "hours": 15,
     "minutes": 27,
     "raceTime": "2024-08-04T14:27:00.000Z",
-    "raceStartTime": "2024-08-04T14:22:00.000Z"
+    "raceStartTime": "2024-08-04T14:22:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 103.92617908407382,
+    "totalLayPercent": 97.86558406308964
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231398028",
@@ -57,7 +65,11 @@
     "hours": 15,
     "minutes": 29,
     "raceTime": "2024-08-04T14:29:00.000Z",
-    "raceStartTime": "2024-08-04T14:24:00.000Z"
+    "raceStartTime": "2024-08-04T14:24:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 103.71489621489621,
+    "totalLayPercent": 95.8408392328932
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231397522",

@@ -31,7 +31,16 @@ export const ODDS_SEQUENCE: number[] = [
 
 const filePath = path.join(__dirname, "data.json");
 
-export function findInSequence(num: number, steps: number): number | null {
+/**
+ * Finds the index of a number in the ODDS_SEQUENCE array.
+ * @param value - The number to find.
+ * @returns The index of the number in the sequence, or -1 if not found.
+ */
+export function findNumberIndex(value: number): number {
+  return ODDS_SEQUENCE.indexOf(value);
+}
+
+export function findNextInSequence(num: number, steps: number): number | null {
   let low = 0;
   let high = ODDS_SEQUENCE.length - 1;
 
@@ -204,7 +213,8 @@ export const addMinutes = (date: Date, minutes: number): Date => {
 export function appendToFileSync(
   filePath: string,
   data: string,
-  firstLine: string, blat: boolean = false
+  firstLine: string,
+  blat: boolean = false
 ): void {
   try {
     if (!fs.existsSync(filePath) || blat) {
@@ -349,7 +359,11 @@ export function readFilesFromFolderCallback(
  * @param position - Optional. The position in `str` at which to end the search. Defaults to `str.length`.
  * @returns True if `str` ends with `searchString`, false otherwise.
  */
-export function endsWith(str: string, searchString: string, position?: number): boolean {
+export function endsWith(
+  str: string,
+  searchString: string,
+  position?: number
+): boolean {
   const strLength = str.length;
   const searchStringLength = searchString.length;
 

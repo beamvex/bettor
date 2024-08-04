@@ -6,6 +6,7 @@ import {
   appendToFileSync,
   createNestedFoldersByDate,
   findIndexDifference,
+  findNumberIndex,
   writeJsonToFile,
 } from "./utils";
 import { cursorTo, eraseEndLine, eraseLine } from "./ansi";
@@ -39,6 +40,30 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
 
       if (result.prices[3]) {
         outLine.push(String(result.prices[3].prices.price));
+      } else {
+        outLine.push("0");
+      }
+    });
+
+    raceOutput.results.map((result) => {
+      headerLine.push(result.runnerName.text + " BI");
+
+      if (result.prices[2]) {
+        outLine.push(
+          String(findNumberIndex(Number(result.prices[2].prices.price)))
+        );
+      } else {
+        outLine.push("0");
+      }
+    });
+
+    raceOutput.results.map((result) => {
+      headerLine.push(result.runnerName.text + " LI");
+
+      if (result.prices[3]) {
+        outLine.push(
+          String(findNumberIndex(Number(result.prices[3].prices.price)))
+        );
       } else {
         outLine.push("0");
       }
