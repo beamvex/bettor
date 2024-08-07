@@ -3,7 +3,7 @@ import { Locator, Page } from "playwright";
 export interface IRaceTime {
   totalBackPercent?: number;
   totalLayPercent?: number;
-
+  totalIdealPercent?: number;
   href: string;
   text: string;
   hours: number;

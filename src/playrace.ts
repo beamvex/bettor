@@ -6,6 +6,7 @@ import {
   appendToFileSync,
   createNestedFoldersByDate,
   findIndexDifference,
+  findNextInSequence,
   findNumberIndex,
   writeJsonToFile,
 } from "./utils";
@@ -106,7 +107,8 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
     console.log(
       "",
       race.totalBackPercent.toFixed(2),
-      race.totalLayPercent.toFixed(2)
+      race.totalLayPercent.toFixed(2),
+      race.totalIdealPercent.toFixed(2)
     );
   }
 
@@ -119,6 +121,7 @@ export const calcRaceDetails = (
 ): boolean => {
   let totalBackPercent = 0;
   let totalLayPercent = 0;
+  let totalIdealPercent = 0;
 
   if (!race.results) {
     race.results = {};
@@ -127,9 +130,16 @@ export const calcRaceDetails = (
     const backPrice = e.prices[2]?.prices.price;
     const layPrice = e.prices[3]?.prices.price;
 
+    const idealBack = findNextInSequence(Number(backPrice), 1);
+
     if (backPrice) {
       const backPercent = backPrice ? 100 / Number(backPrice) : 0;
       totalBackPercent += backPercent;
+
+      const idealBack = findNextInSequence(Number(backPrice), 1);
+
+      const idealPercent = backPrice ? 100 / Number(idealBack) : 0;
+      totalIdealPercent += idealPercent;
     }
 
     if (layPrice) {
@@ -140,6 +150,7 @@ export const calcRaceDetails = (
 
   race.totalBackPercent = totalBackPercent;
   race.totalLayPercent = totalLayPercent;
+  race.totalIdealPercent = totalIdealPercent;
 
   return true;
 };
