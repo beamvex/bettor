@@ -1,4 +1,3 @@
-import * as c from "ansi-colors";
 import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import { findNextInSequence } from "./utils";
 import { getRaceData } from "./getracedata";

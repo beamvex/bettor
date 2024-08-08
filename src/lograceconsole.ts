@@ -1,3 +1,5 @@
+import * as c from "ansi-colors";
+
 import { eraseLine } from "./ansi";
 import { IPlayRaceOutput, IRaceTime } from "./interfaces";
 import { findNumberIndex } from "./utils";
