@@ -957,7 +957,12 @@
     "hours": 20,
     "minutes": 52,
     "raceTime": "2024-08-08T19:52:00.000Z",
-    "raceStartTime": "2024-08-08T19:47:00.000Z"
+    "raceStartTime": "2024-08-08T19:47:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 0,
+    "totalLayPercent": 0,
+    "totalIdealPercent": 0
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552402",
@@ -965,7 +970,12 @@
     "hours": 20,
     "minutes": 54,
     "raceTime": "2024-08-08T19:54:00.000Z",
-    "raceStartTime": "2024-08-08T19:49:00.000Z"
+    "raceStartTime": "2024-08-08T19:49:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 103.02756087565753,
+    "totalLayPercent": 98.9213244450956,
+    "totalIdealPercent": 99.14503809162804
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552164",
@@ -973,7 +983,12 @@
     "hours": 20,
     "minutes": 59,
     "raceTime": "2024-08-08T19:59:00.000Z",
-    "raceStartTime": "2024-08-08T19:54:00.000Z"
+    "raceStartTime": "2024-08-08T19:54:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 101.37505154762403,
+    "totalLayPercent": 98.0680726995033,
+    "totalIdealPercent": 97.98585407153803
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552729",
@@ -981,7 +996,12 @@
     "hours": 21,
     "minutes": 2,
     "raceTime": "2024-08-08T20:02:00.000Z",
-    "raceStartTime": "2024-08-08T19:57:00.000Z"
+    "raceStartTime": "2024-08-08T19:57:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 101.74604474900293,
+    "totalLayPercent": 98.50625359684895,
+    "totalIdealPercent": 97.60058749023096
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552200",
@@ -989,7 +1009,12 @@
     "hours": 21,
     "minutes": 4,
     "raceTime": "2024-08-08T20:04:00.000Z",
-    "raceStartTime": "2024-08-08T19:59:00.000Z"
+    "raceStartTime": "2024-08-08T19:59:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 101.94269155741053,
+    "totalLayPercent": 98.65924714122059,
+    "totalIdealPercent": 98.27070796540104
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552443",
@@ -997,7 +1022,12 @@
     "hours": 21,
     "minutes": 9,
     "raceTime": "2024-08-08T20:09:00.000Z",
-    "raceStartTime": "2024-08-08T20:04:00.000Z"
+    "raceStartTime": "2024-08-08T20:04:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 101.62806670074113,
+    "totalLayPercent": 97.18882498682721,
+    "totalIdealPercent": 97.50989039059408
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552404",
@@ -1005,7 +1035,12 @@
     "hours": 21,
     "minutes": 11,
     "raceTime": "2024-08-08T20:11:00.000Z",
-    "raceStartTime": "2024-08-08T20:06:00.000Z"
+    "raceStartTime": "2024-08-08T20:06:00.000Z",
+    "status": "",
+    "results": {},
+    "totalBackPercent": 102.03842940685045,
+    "totalLayPercent": 97.03160958881783,
+    "totalIdealPercent": 98.41776157565631
   },
   {
     "href": "https://www.betfair.com/exchange/plus/greyhound-racing/market/1.231552166",

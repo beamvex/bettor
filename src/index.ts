@@ -133,6 +133,16 @@ const mainFunc = async () => {
         }
       });
 
+      if (browser.pages().length > 1) {
+        await ayncMap(browser.pages(), async (tab) => {
+          const taburl = tab.url();
+
+          if (taburl === CHROME_HOME) {
+            await tab.close();
+          }
+        });
+      }
+
       // save state
       writeJsonFileSync(basePath + "/.cachedg.json", races);
 
