@@ -26,8 +26,8 @@ const getRacesToMonitor = (
     if (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
-      e.raceTime.getTime() > addMinutes(startTime, -10).getTime() &&
-      e.raceTime.getTime() < addMinutes(startTime, 10).getTime()
+      e.raceTime.getTime() > addMinutes(startTime, -3).getTime() &&
+      e.raceTime.getTime() < addMinutes(startTime, 3).getTime()
     ) {
       return true;
     }
