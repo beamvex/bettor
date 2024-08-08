@@ -19,6 +19,7 @@ export interface IPrice {
   price: string;
   size: string;
   type: string;
+  pressed: boolean;
 }
 
 export interface IRunnerPrices {

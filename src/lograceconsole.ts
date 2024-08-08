@@ -24,7 +24,8 @@ export const logRaceToConole = (
       result.runnerName.text,
       c.greenBright(String(back)),
       c.magentaBright(String(lay)),
-      layIdx - backIdx
+      layIdx - backIdx,
+      result.prices[2] ? result.prices[2].prices.pressed : false
     );
   });
 

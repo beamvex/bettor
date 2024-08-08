@@ -1,16 +1,32 @@
 import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import { findNextInSequence } from "./utils";
 import { getRaceData } from "./getracedata";
-import { writeRaceData } from "./writedata";
 import { logRaceToConole } from "./lograceconsole";
 
 export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
   const raceOutput = await getRaceData(race);
 
   if (calcRaceDetails(raceOutput.results, race) && !raceOutput.isSuspended) {
-    writeRaceData(race, raceOutput);
-
     logRaceToConole(race, raceOutput);
+
+    const page = race.page;
+
+    let backAll = false;
+
+    raceOutput.results.map((result) => {
+      const pressed = result.prices[2]
+        ? result.prices[2].prices.pressed
+        : false;
+
+      if (!pressed) {
+        backAll = true;
+      }
+    });
+
+    // Find the button by class name and click it
+    if (backAll) {
+      await page.locator(".rh-back-all").click();
+    }
   }
 
   return raceOutput;

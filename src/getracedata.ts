@@ -64,10 +64,12 @@ export const getRaceData = async (
         prices: await priceButtonLoc.evaluate((element) => {
           if (element instanceof HTMLElement) {
             const lables = element.getElementsByTagName("label");
+            const button = element.getElementsByTagName("button");
             return {
               price: lables[0].innerText,
               size: lables[1].innerText,
               type: element.getAttribute("type"),
+              pressed: button[0].getAttribute("is-pressed") === "true",
             };
           }
         }),
