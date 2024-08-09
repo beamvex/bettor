@@ -14,9 +14,9 @@ export const mainLooper = async (callback: () => Promise<boolean>) => {
 
 export const ayncMap = async <T>(
   toMap: T[],
-  callback: (element: T) => Promise<T | void>
-): Promise<T[]> => {
-  const result: T[] = [];
+  callback: (element: T) => Promise<void | Record<string, any>>
+): Promise<Record<string, any>[]> => {
+  const result: Record<string, any>[] = [];
 
   const wrapper = async (resolve, index) => {
     const finished = index >= toMap.length;

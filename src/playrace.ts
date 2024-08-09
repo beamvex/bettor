@@ -2,6 +2,7 @@ import { IPlayRaceOutput, IRaceTime, IRunner } from "./interfaces";
 import { findNextInSequence } from "./utils";
 import { getRaceData } from "./getracedata";
 import { logRaceToConole } from "./lograceconsole";
+import { ayncMap } from "./looper";
 
 export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
   const raceOutput = await getRaceData(race);
@@ -9,23 +10,76 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
   if (calcRaceDetails(raceOutput.results, race) && !raceOutput.isSuspended) {
     logRaceToConole(race, raceOutput);
 
-    const page = race.page;
+    if (raceOutput.status.trim() !== "Closed") {
+      const page = race.page;
 
-    let backAll = false;
+      let backAll = false;
 
-    raceOutput.results.map((result) => {
-      const pressed = result.prices[2]
-        ? result.prices[2].prices.pressed
-        : false;
+      let highest = 0;
 
-      if (!pressed) {
-        backAll = true;
+      raceOutput.results.map((result) => {
+        const pressed = result.prices[2]
+          ? result.prices[2].prices.pressed
+          : false;
+
+        const backPrice = result.prices[2]?.prices.price;
+
+        const idealBack = findNextInSequence(Number(backPrice), 1);
+
+        if (idealBack > highest) {
+          highest = idealBack;
+        }
+
+        if (!pressed) {
+          backAll = true;
+        }
+      });
+
+      // Find the button by class name and click it
+      if (backAll) {
+        console.log(raceOutput.status, raceOutput.isSuspended);
+        await page.locator(".rh-back-all").click();
       }
-    });
 
-    // Find the button by class name and click it
-    if (backAll) {
-      await page.locator(".rh-back-all").click();
+      const runners = await page.locator(`betslip-editable-bet`).all();
+
+      const results = await ayncMap(runners, async (runner) => {
+        const divLoc = await runner.locator(`div`).all();
+
+        const runnerName = await divLoc[0].evaluate((element) => {
+          if (element instanceof HTMLElement) {
+            const raw = element.innerText;
+
+            const runnerName = raw.substring(raw.indexOf(" ") + 1);
+
+            return runnerName;
+          }
+        });
+
+        let runnerData;
+
+        raceOutput.results.map((result) => {
+          if (result.runnerName.text === runnerName) {
+            runnerData = result;
+          }
+        });
+
+        if (runnerData) {
+          const backPrice = runnerData.prices[2]?.prices.price;
+
+          const idealBack = findNextInSequence(Number(backPrice), 1);
+
+          const idealPercent = backPrice ? highest / Number(idealBack) : 0;
+
+          const inputLoc = await runner.locator(`input`).all();
+          await inputLoc[0].fill(idealBack.toString());
+          await inputLoc[1].fill(idealPercent.toFixed(2));
+        }
+
+        return {
+          runnerName,
+        };
+      });
     }
   }
 
