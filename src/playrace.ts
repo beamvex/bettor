@@ -7,7 +7,7 @@ import { ayncMap } from "./looper";
 export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
   const raceOutput = await getRaceData(race);
 
-  if (calcRaceDetails(raceOutput.results, race) && !raceOutput.isSuspended) {
+  if (calcRaceDetails(raceOutput.results, race)) {
     logRaceToConole(race, raceOutput);
 
     if (raceOutput.status.trim() !== "Closed") {
@@ -81,6 +81,20 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
         };
       });
     }
+
+    const footer = race.page.locator("div.ssc-fbtm").first();
+    const children = await footer.locator("div.bettorTable").all();
+
+    if (children.length === 0) {
+      await footer.evaluate((element) => {
+        const newDiv = document.createElement("div");
+        newDiv.className = "bettorTable";
+        newDiv.textContent = "This is a new div";
+        element.appendChild(newDiv);
+      });
+    }
+
+    console.log(children);
   }
 
   return raceOutput;
