@@ -15,8 +15,9 @@ import { statusBar } from "./statusbar";
 
 import * as ansiEscapes from "./ansi";
 import { playRace } from "./playrace";
+import { bfracesurl } from "./constants";
 
-const CHROME_HOME = "chrome://new-tab-page/";
+const CHROME_HOME = bfracesurl;
 
 const getRacesToMonitor = (
   races: IRaceTime[],
@@ -26,8 +27,8 @@ const getRacesToMonitor = (
     if (
       (!e.status || (e.status && e.status.trim() !== "Closed")) &&
       e.raceTime &&
-      e.raceTime.getTime() > addMinutes(startTime, -23).getTime() &&
-      e.raceTime.getTime() < addMinutes(startTime, 23).getTime()
+      e.raceTime.getTime() > addMinutes(startTime, -6).getTime() &&
+      e.raceTime.getTime() < addMinutes(startTime, 6).getTime()
     ) {
       return true;
     }
