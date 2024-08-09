@@ -7,6 +7,8 @@ import { ayncMap } from "./looper";
 export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
   const raceOutput = await getRaceData(race);
 
+  const tableData: Record<string, string>[] = [];
+
   if (calcRaceDetails(raceOutput.results, race)) {
     logRaceToConole(race, raceOutput);
 
@@ -33,6 +35,12 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
         if (!pressed) {
           backAll = true;
         }
+
+        const tr: Record<string, string> = {};
+
+        tr.name = result.runnerName.text;
+
+        tableData.push(tr);
       });
 
       // Find the button by class name and click it
@@ -86,45 +94,86 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
     const footer = race.page.locator("div.ssc-fbtm").first();
 
     if (footer) {
-      await footer.evaluate((element) => {
-        function createTable(div) {
-          // Create a table element
-          const table = document.createElement("table");
-          table.setAttribute("id", "myTable"); // Set an ID for the table
+      await footer.evaluate((element, data) => {
+        function createOrUpdateTable(
+          data,
+          parentElement,
+          tableId = "dynamicTable"
+        ) {
+          if (!Array.isArray(data) || data.length === 0) {
+            console.error("Invalid data provided. Must be a non-empty array.");
+            return;
+          }
 
-          // Create a header row
-          const headerRow = document.createElement("tr");
+          // Ensure the parentElement exists
+          if (!parentElement || !(parentElement instanceof HTMLElement)) {
+            console.error("Invalid parent element provided.");
+            return;
+          }
 
-          const headers = ["Name", "Age", "Occupation"];
-          headers.forEach((headerText) => {
-            const header = document.createElement("th");
-            header.textContent = headerText;
-            headerRow.appendChild(header);
+          let table: HTMLTableElement = parentElement.querySelector(
+            `#${tableId}`
+          );
+
+          // If the table doesn't exist, create it
+          if (!table) {
+            table = document.createElement("table");
+            table.setAttribute("id", tableId);
+            parentElement.appendChild(table);
+          }
+
+          // Get the headers from the data (keys of the first object)
+          const headers = Object.keys(data[0]);
+
+          // Update or create the header row
+          let headerRow = table.querySelector("tr");
+          if (!headerRow) {
+            headerRow = document.createElement("tr");
+            table.appendChild(headerRow);
+          }
+
+          // Adjust the number of header cells to match the data
+          while (headerRow.cells.length > headers.length) {
+            headerRow.deleteCell(-1);
+          }
+          while (headerRow.cells.length < headers.length) {
+            const headerCell = document.createElement("th");
+            headerRow.appendChild(headerCell);
+          }
+
+          // Update the header cells' content
+          headers.forEach((headerText, i) => {
+            headerRow.cells[i].textContent = headerText;
           });
 
-          table.appendChild(headerRow);
-
-          // Create some data rows
-          const data = [
-            { name: "John Doe", age: "30", occupation: "Engineer" },
-            { name: "Jane Smith", age: "25", occupation: "Designer" },
-            { name: "Emily Johnson", age: "35", occupation: "Manager" },
-          ];
-
-          data.forEach((item) => {
+          // Adjust the number of rows to match the data
+          while (table.rows.length - 1 > data.length) {
+            table.deleteRow(-1);
+          }
+          while (table.rows.length - 1 < data.length) {
             const row = document.createElement("tr");
-
-            Object.values(item).forEach((text) => {
-              const cell = document.createElement("td");
-              cell.textContent = text;
-              row.appendChild(cell);
-            });
-
             table.appendChild(row);
-          });
+          }
 
-          // Append the table to the body or a specific element
-          div.appendChild(table);
+          // Update or create cells for each row and adjust columns
+          data.forEach((item, rowIndex) => {
+            let row = table.rows[rowIndex + 1];
+
+            // Adjust the number of cells to match the headers
+            while (row.cells.length > headers.length) {
+              row.deleteCell(-1);
+            }
+            while (row.cells.length < headers.length) {
+              const cell = document.createElement("td");
+              row.appendChild(cell);
+            }
+
+            // Update the cells with the corresponding data
+            headers.forEach((key, cellIndex) => {
+              row.cells[cellIndex].textContent =
+                item[key] !== undefined ? item[key] : "";
+            });
+          });
         }
 
         let newDiv;
@@ -143,11 +192,11 @@ export const playRace = async (race: IRaceTime): Promise<IPlayRaceOutput> => {
         let table = document.getElementById("myTable");
 
         if (!table) {
-          createTable(newDiv);
+          createOrUpdateTable(data, newDiv);
         }
 
         //newDiv.textContent = "";
-      });
+      }, tableData);
     }
   }
 
