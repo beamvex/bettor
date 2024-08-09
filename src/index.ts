@@ -73,6 +73,10 @@ const mainFunc = async () => {
 
     const monitor = getRacesToMonitor(races, now);
 
+    if (monitor.length > 1 && monitor[0].page) {
+      await monitor[0].page.bringToFront();
+    }
+
     if (count > 0 && monitor.length !== count) {
       process.stdout.write(ansiEscapes.clearScreen);
     }
